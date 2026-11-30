@@ -7,6 +7,140 @@
   "source_commit": "67d7ffd815fea925f0fc50ece3cb8dfc53424aae",
   "releases": [
     {
+      "tag": "openketupamk-v1.0.3",
+      "name": "KetupaMK-AI-Fabric-1.0.3 · Windows / Linux",
+      "prerelease": true,
+      "release_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.3",
+      "original_published_at": "2026-11-25T02:29:33Z",
+      "qualification_scope": "Publication metadata and integrity only; privacy maintenance does not add physical or target-OS acceptance.",
+      "assets": [
+        {
+          "name": "Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe",
+          "size_bytes": 415121713,
+          "sha256": "b7e64ed111e7fde9a582dce89340a957aee0552d52ce9f7d256a074c35d320f3",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe",
+          "github_asset_id": 812257499
+        },
+        {
+          "name": "ketupa-ai-fabric-linux-1.0.3-x64.tar.gz",
+          "size_bytes": 343306611,
+          "sha256": "4e5957dc8ef78963db1459c8db484e785c2f23f7b07962721b84e2523be38f30",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux-1.0.3-x64.tar.gz",
+          "github_asset_id": 812288190
+        },
+        {
+          "name": "ketupa-ai-fabric-linux_1.0.3_amd64.deb",
+          "size_bytes": 343121768,
+          "sha256": "7dca77ddeb7b93ab21b08324d5e64f2c3be4b2e20f4b246479fe737f1ce2ec80",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux_1.0.3_amd64.deb",
+          "github_asset_id": 812307694
+        }
+      ]
+    },
+    {
+      "tag": "openketupamk-kernel-legacy-v1.0.2",
+      "name": "KetupaMK 1.0.2 · Legacy Linux / 旧版 Linux 兼容环境",
+      "prerelease": true,
+      "distribution_kind": "linux-compatibility",
+      "publication_date": "2026-11-18",
+      "release_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-kernel-legacy-v1.0.2",
+      "acceptance_summary": "releases/legacy-rocky8-20261120-acceptance.json",
+      "assets": [
+        {
+          "name": "ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm",
+          "size_bytes": 175102763,
+          "sha256": "5696e1d5473cbaf4ce860aac8f349629c3fdf5ed14e49a48978b3b1efd715567",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm",
+          "github_asset_id": 812325282
+        },
+        {
+          "name": "ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run",
+          "size_bytes": 175339517,
+          "sha256": "8b44bb9c25721a26b29b41e51fdedd15af6af1551700e47df62621597630a474",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run",
+          "github_asset_id": 812335183
+        },
+        {
+          "name": "ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz",
+          "size_bytes": 175338564,
+          "sha256": "19b6782846094ea98b8ca2e0dc097cb0f632f11652ffb2f16e57161f2229c0c8",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz",
+          "github_asset_id": 812343691
+        },
+        {
+          "name": "ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb",
+          "size_bytes": 176312478,
+          "sha256": "ac56b44781c678a828f5ddd0071a7af733e80e908499d2d97aaff255ed484d11",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb",
+          "github_asset_id": 812354054
+        }
+      ],
+      "original_published_at": "2026-11-18T10:30:31Z",
+      "qualification_scope": "Publication metadata and integrity only; privacy maintenance does not add physical or target-OS acceptance."
+    },
+    {
+      "tag": "openketupamk-v1.0.0",
+      "name": "KetupaMK 1.0.0 · Windows / Linux x64",
+      "prerelease": false,
+      "original_published_at": "2026-10-19T01:46:40Z",
+      "release_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.0",
+      "assets": [
+        {
+          "name": "openketupa-1.0.0-linux-amd64.deb",
+          "size_bytes": 406197362,
+          "sha256": "eff49049854f9bf0c05dc882845723249643298838e511c07f9e5c26a02709a6",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-linux-amd64.deb",
+          "github_asset_id": 764301576
+        },
+        {
+          "name": "openketupa-1.0.0-Linux-x64.tar.gz",
+          "size_bytes": 406318440,
+          "sha256": "f4e9329a2c93983bd3f8451f8cdc40879166932a67065782081399e2b1c1f5c2",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-Linux-x64.tar.gz",
+          "github_asset_id": 764250463
+        },
+        {
+          "name": "openketupa-1.0.0-Windows-x64-Setup.exe",
+          "size_bytes": 249535202,
+          "sha256": "36a1e125251c0fea72551139a6447649472e63253a3cef822c22e880acf9a114",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-Windows-x64-Setup.exe",
+          "github_asset_id": 764204889
+        }
+      ],
+      "qualification_scope": "Publication metadata and integrity only; privacy maintenance does not add physical or target-OS acceptance."
+    },
+    {
+      "tag": "openketupamk-runtime-v1.0.0",
+      "name": "KetupaMK Runtime 1.0.0 · Windows / Linux x64",
+      "prerelease": false,
+      "original_published_at": "2026-10-19T01:46:39Z",
+      "release_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-runtime-v1.0.0",
+      "assets": [
+        {
+          "name": "ketupa-runtime-1.0.0-Linux-x64.tar.gz",
+          "size_bytes": 416263560,
+          "sha256": "af2376192647540cf9cb1372cf00ce11fc9638462b98fc164044a9be4b222abf",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Linux-x64.tar.gz",
+          "github_asset_id": 764246645
+        },
+        {
+          "name": "ketupa-runtime-1.0.0-Windows-x64-Setup.exe",
+          "size_bytes": 249536057,
+          "sha256": "fc4084dfadc2a053ad4aad5caf063223bbe9391d7c393a9164bba0402bed12e3",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Windows-x64-Setup.exe",
+          "github_asset_id": 764205448
+        },
+        {
+          "name": "ketupa-runtime-installer_1.0.0_amd64.deb",
+          "size_bytes": 416135430,
+          "sha256": "86abc52706891df20aaa7e3450ccb6530f5d40374241757d3873b58ecc00123f",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-installer_1.0.0_amd64.deb",
+          "github_asset_id": 764299075
+        }
+      ],
+      "qualification_scope": "Publication metadata and integrity only; privacy maintenance does not add physical or target-OS acceptance."
+    },
+    {
       "tag": "openketupamk-v1.0.2",
       "name": "KetupaMK 1.0.2 · Preview · Windows / Linux x64",
       "prerelease": true,
@@ -15,54 +149,55 @@
       "assets": [
         {
           "name": "openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe",
-          "size_bytes": 283267771,
-          "sha256": "84c279a66ba9d5a2a8fdd86927a8753e689f4bac13b1274298340eadf1de4b4c",
+          "size_bytes": 283267621,
+          "sha256": "9324f9dd1570a5235d1f5ca0d2d2c027f5694946cdb5779039d2ebf00f83cadd",
           "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe",
-          "github_asset_id": 764126669
-        },
-        {
-          "name": "openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb",
-          "size_bytes": 176315356,
-          "sha256": "e0ecf61d1544d5aacaaf8ea14e34eb54914b55bed9cf5be84867e17d0da98bdc",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb",
-          "github_asset_id": 771997441
-        },
-        {
-          "name": "openketupa-ai-fabric-linux_1.0.2_amd64.deb",
-          "size_bytes": 174845486,
-          "sha256": "eb3a0a3458ee923095524599f2ac474626e69fd2730335d16e783cf0e920ee06",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux_1.0.2_amd64.deb",
-          "github_asset_id": 764069043
-        },
-        {
-          "name": "openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz",
-          "size_bytes": 175341549,
-          "sha256": "de0c8d083e6a3568b07bca81ba4ceafa3bd58d943949a740968c6c134cb96511",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz",
-          "github_asset_id": 772016181
-        },
-        {
-          "name": "openketupa-ai-fabric-linux-1.0.2-x64.tar.gz",
-          "size_bytes": 174930640,
-          "sha256": "2a58be86b30ceacf2541318338fc247824dd269251fcfd2e1980b2484a164a56",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux-1.0.2-x64.tar.gz",
-          "github_asset_id": 764060506
+          "github_asset_id": 812370505
         },
         {
           "name": "openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm",
-          "size_bytes": 176280667,
-          "sha256": "4c69b3dcb13fe9c7162d321adc50bcb30731e71cc78b6027e4e687bc6d8d91af",
+          "size_bytes": 175102763,
+          "sha256": "5696e1d5473cbaf4ce860aac8f349629c3fdf5ed14e49a48978b3b1efd715567",
           "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm",
-          "github_asset_id": 771988771
+          "github_asset_id": 812395370
         },
         {
           "name": "openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run",
-          "size_bytes": 175342502,
-          "sha256": "c4c8d178cda9fb3156b2c122312e753c9f2215fc4a8211d0d7aeec53a7486adc",
+          "size_bytes": 175339517,
+          "sha256": "8b44bb9c25721a26b29b41e51fdedd15af6af1551700e47df62621597630a474",
           "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run",
-          "github_asset_id": 772006109
+          "github_asset_id": 812403851
+        },
+        {
+          "name": "openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz",
+          "size_bytes": 175338564,
+          "sha256": "19b6782846094ea98b8ca2e0dc097cb0f632f11652ffb2f16e57161f2229c0c8",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz",
+          "github_asset_id": 812413039
+        },
+        {
+          "name": "openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb",
+          "size_bytes": 176312478,
+          "sha256": "ac56b44781c678a828f5ddd0071a7af733e80e908499d2d97aaff255ed484d11",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb",
+          "github_asset_id": 812422160
+        },
+        {
+          "name": "openketupa-ai-fabric-linux-1.0.2-x64.tar.gz",
+          "size_bytes": 174953800,
+          "sha256": "5057589a0730f1f283b64b1d2f4546fcf3c48b04e1dd00fd30134715deb9a921",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux-1.0.2-x64.tar.gz",
+          "github_asset_id": 812433959
+        },
+        {
+          "name": "openketupa-ai-fabric-linux_1.0.2_amd64.deb",
+          "size_bytes": 174840410,
+          "sha256": "ab643326b660f3aa9952589979e83184c8e70c9a5c634d86f472d4221afa886b",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux_1.0.2_amd64.deb",
+          "github_asset_id": 812444448
         }
-      ]
+      ],
+      "qualification_scope": "Publication metadata and integrity only; privacy maintenance does not add physical or target-OS acceptance."
     },
     {
       "tag": "openketupamk-v1.0.1",
@@ -79,80 +214,21 @@
           "github_asset_id": 764195955
         },
         {
-          "name": "ketupa-ai-fabric-linux_1.0.1_amd64.deb",
-          "size_bytes": 173148458,
-          "sha256": "1a660823c403987c823d923239953fd8cb35d4e8c497de301a60d87d59483a63",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux_1.0.1_amd64.deb",
-          "github_asset_id": 764251447
-        },
-        {
           "name": "ketupa-ai-fabric-linux-1.0.1-x64.tar.gz",
           "size_bytes": 173252347,
           "sha256": "0aef98c69b2650f4bd22efef075da9eff42c3a4993c48315b30437efe7800a8f",
           "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux-1.0.1-x64.tar.gz",
           "github_asset_id": 764227108
+        },
+        {
+          "name": "ketupa-ai-fabric-linux_1.0.1_amd64.deb",
+          "size_bytes": 173148458,
+          "sha256": "1a660823c403987c823d923239953fd8cb35d4e8c497de301a60d87d59483a63",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux_1.0.1_amd64.deb",
+          "github_asset_id": 764251447
         }
-      ]
-    },
-    {
-      "tag": "openketupamk-v1.0.0",
-      "name": "KetupaMK 1.0.0 · Windows / Linux x64",
-      "prerelease": false,
-      "original_published_at": "2026-10-19T01:46:40Z",
-      "release_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.0",
-      "assets": [
-        {
-          "name": "openketupa-1.0.0-Windows-x64-Setup.exe",
-          "size_bytes": 249535202,
-          "sha256": "36a1e125251c0fea72551139a6447649472e63253a3cef822c22e880acf9a114",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-Windows-x64-Setup.exe",
-          "github_asset_id": 764204889
-        },
-        {
-          "name": "openketupa-1.0.0-linux-amd64.deb",
-          "size_bytes": 406197362,
-          "sha256": "eff49049854f9bf0c05dc882845723249643298838e511c07f9e5c26a02709a6",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-linux-amd64.deb",
-          "github_asset_id": 764301576
-        },
-        {
-          "name": "openketupa-1.0.0-Linux-x64.tar.gz",
-          "size_bytes": 406318440,
-          "sha256": "f4e9329a2c93983bd3f8451f8cdc40879166932a67065782081399e2b1c1f5c2",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-Linux-x64.tar.gz",
-          "github_asset_id": 764250463
-        }
-      ]
-    },
-    {
-      "tag": "openketupamk-runtime-v1.0.0",
-      "name": "KetupaMK Runtime 1.0.0 · Windows / Linux x64",
-      "prerelease": false,
-      "original_published_at": "2026-10-19T01:46:39Z",
-      "release_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-runtime-v1.0.0",
-      "assets": [
-        {
-          "name": "ketupa-runtime-1.0.0-Windows-x64-Setup.exe",
-          "size_bytes": 249536057,
-          "sha256": "fc4084dfadc2a053ad4aad5caf063223bbe9391d7c393a9164bba0402bed12e3",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Windows-x64-Setup.exe",
-          "github_asset_id": 764205448
-        },
-        {
-          "name": "ketupa-runtime-installer_1.0.0_amd64.deb",
-          "size_bytes": 416135430,
-          "sha256": "86abc52706891df20aaa7e3450ccb6530f5d40374241757d3873b58ecc00123f",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-installer_1.0.0_amd64.deb",
-          "github_asset_id": 764299075
-        },
-        {
-          "name": "ketupa-runtime-1.0.0-Linux-x64.tar.gz",
-          "size_bytes": 416263560,
-          "sha256": "af2376192647540cf9cb1372cf00ce11fc9638462b98fc164044a9be4b222abf",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Linux-x64.tar.gz",
-          "github_asset_id": 764246645
-        }
-      ]
+      ],
+      "qualification_scope": "Publication metadata and integrity only; privacy maintenance does not add physical or target-OS acceptance."
     },
     {
       "tag": "openketupamk-beta",
@@ -161,13 +237,6 @@
       "original_published_at": "2026-10-19T01:46:42Z",
       "release_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-beta",
       "assets": [
-        {
-          "name": "openketupa-Beta-Windows-x64-Setup.exe",
-          "size_bytes": 298557952,
-          "sha256": "3d465816ef0dea51dd38741c99f8b2a18c3974cce15f833db0f2063f00d70cbe",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-Windows-x64-Setup.exe",
-          "github_asset_id": 764206269
-        },
         {
           "name": "openketupa-Beta-linux-amd64.deb",
           "size_bytes": 223294128,
@@ -181,48 +250,18 @@
           "sha256": "29d467fdc37b4751086568561c05ddc1e18ce61dbce2842d38fc85fa71352696",
           "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-linux-x64.tar.gz",
           "github_asset_id": 762643538
+        },
+        {
+          "name": "openketupa-Beta-Windows-x64-Setup.exe",
+          "size_bytes": 298557952,
+          "sha256": "42d7f64d6324338c61e7314db8f7e0894f160b0ba4c013058f4268ebc29f9f75",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-Windows-x64-Setup.exe",
+          "github_asset_id": 812356861
         }
-      ]
-    },
-    {
-      "tag": "openketupamk-kernel-legacy-v1.0.2",
-      "name": "KetupaMK 1.0.2 · Legacy Linux / 旧版 Linux 兼容环境",
-      "prerelease": true,
-      "distribution_kind": "linux-compatibility",
-      "publication_date": "2026-11-18",
-      "release_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-kernel-legacy-v1.0.2",
-      "acceptance_summary": "releases/legacy-rocky8-20261120-acceptance.json",
-      "assets": [
-        {
-          "name": "ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb",
-          "size_bytes": 176315356,
-          "sha256": "e0ecf61d1544d5aacaaf8ea14e34eb54914b55bed9cf5be84867e17d0da98bdc",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb",
-          "github_asset_id": 771963158
-        },
-        {
-          "name": "ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz",
-          "size_bytes": 175341549,
-          "sha256": "de0c8d083e6a3568b07bca81ba4ceafa3bd58d943949a740968c6c134cb96511",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz",
-          "github_asset_id": 771979446
-        },
-        {
-          "name": "ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm",
-          "size_bytes": 176280667,
-          "sha256": "4c69b3dcb13fe9c7162d321adc50bcb30731e71cc78b6027e4e687bc6d8d91af",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm",
-          "github_asset_id": 771955357
-        },
-        {
-          "name": "ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run",
-          "size_bytes": 175342502,
-          "sha256": "c4c8d178cda9fb3156b2c122312e753c9f2215fc4a8211d0d7aeec53a7486adc",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run",
-          "github_asset_id": 771971082
-        }
-      ]
+      ],
+      "qualification_scope": "Publication metadata and integrity only; privacy maintenance does not add physical or target-OS acceptance."
     }
   ],
-  "synchronized_on": "2026-11-20"
+  "synchronized_on": "2026-11-30",
+  "privacy_revision": "releases/privacy-revision-20261130.json"
 }

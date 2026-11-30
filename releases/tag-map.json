@@ -1,17 +1,28 @@
 {
   "schema_version": 1,
   "repository": "Shallot-2009/KetupaMK-AI-Fabric",
-  "recorded_on": "2026-11-18",
+  "recorded_on": "2026-11-30",
   "default_branch": "main",
+  "historical_source": "7b09ba6ac87a80b62b7eef65d5c5136bb297e2ec:releases/tag-map.json",
   "tags": [
     {
-      "tag": "openketupamk-v1.0.2",
-      "commit": "c53e6494f4cec19004964d2cb7502fefc5175e09",
+      "tag": "legacy-v0.0.3",
+      "commit": "9a3abf48c0da57efc498573ca872acabad03fa05",
+      "kind": "foundation"
+    },
+    {
+      "tag": "openketupamk-beta",
+      "commit": "f6e37747ba1c9a82bd66b8408ca2e162ffdb983f",
       "kind": "product"
     },
     {
-      "tag": "openketupamk-v1.0.1",
-      "commit": "fd53347e31aeca8f7babf0ff33b270fd92ae359e",
+      "tag": "openketupamk-kernel-legacy-v1.0.2",
+      "commit": "51b623dae788a8d12e960ead6fe7681a733c6452",
+      "kind": "product"
+    },
+    {
+      "tag": "openketupamk-runtime-v1.0.0",
+      "commit": "f6e37747ba1c9a82bd66b8408ca2e162ffdb983f",
       "kind": "product"
     },
     {
@@ -20,24 +31,19 @@
       "kind": "product"
     },
     {
-      "tag": "openketupamk-runtime-v1.0.0",
-      "commit": "f6e37747ba1c9a82bd66b8408ca2e162ffdb983f",
-      "kind": "runtime"
+      "tag": "openketupamk-v1.0.1",
+      "commit": "fd53347e31aeca8f7babf0ff33b270fd92ae359e",
+      "kind": "product"
     },
     {
-      "tag": "openketupamk-beta",
-      "commit": "f6e37747ba1c9a82bd66b8408ca2e162ffdb983f",
-      "kind": "beta"
+      "tag": "openketupamk-v1.0.2",
+      "commit": "c53e6494f4cec19004964d2cb7502fefc5175e09",
+      "kind": "product"
     },
     {
-      "tag": "legacy-v0.0.3",
-      "commit": "b5f44c111fef3d32b5cdeb3c18d4af40e5c81306",
-      "kind": "foundation"
-    },
-    {
-      "tag": "openketupamk-kernel-legacy-v1.0.2",
-      "commit": "ccda02a3736c577a5da10b0fe76fcece6332c4ec",
-      "kind": "linux-compatibility"
+      "tag": "openketupamk-v1.0.3",
+      "commit": "ba22201bb147aff0fdc41cf2d4bfb93abb3e4f5f",
+      "kind": "product"
     }
   ]
 }

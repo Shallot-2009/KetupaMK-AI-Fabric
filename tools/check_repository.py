@@ -14,6 +14,9 @@ from urllib.parse import unquote, urlsplit
 
 
 ROOT = Path(__file__).resolve().parents[1]
+from publication_privacy import resolved_ref, verify_current_publication
+HISTORICAL_RELEASE_SNAPSHOT = '7b09ba6ac87a80b62b7eef65d5c5136bb297e2ec'
+PRIVACY_SOURCE_MANIFEST_SHA256 = 'f886c196c9bb0868f2b3cc5bae297d8945633e42423231f31b2f0696785f0be1'
 FOUNDATION_COMMIT = 'b5f44c111fef3d32b5cdeb3c18d4af40e5c81306'
 FOUNDATION_TREE = 'ea29d263d3a6c98b62ef9cb17c326523e5cc383b'
 DISTRIBUTION_COMMIT = '67d7ffd815fea925f0fc50ece3cb8dfc53424aae'
@@ -53,7 +56,7 @@ def require(condition, message):
 
 
 def git(*args):
-    return subprocess.check_output(['git', *args], cwd=ROOT)
+    return subprocess.check_output(['git', *[resolved_ref(ROOT, value) for value in args]], cwd=ROOT)
 
 
 def read_json(path):
@@ -83,7 +86,7 @@ def verify_foundation():
     require(manifest['original_tree'] == FOUNDATION_TREE, 'Foundation tree baseline changed')
     require(git('rev-parse', FOUNDATION_COMMIT + '^{tree}').decode().strip() == FOUNDATION_TREE,
             'Original foundation Git tree missing or changed; fetch full history')
-    require(git('rev-parse', 'legacy-v0.0.3^{commit}').decode().strip() == FOUNDATION_COMMIT,
+    require(git('rev-parse', 'legacy-v0.0.3^{commit}').decode().strip() == resolved_ref(ROOT, FOUNDATION_COMMIT),
             'Foundation tag target changed')
     require(manifest['file_count'] == len(manifest['files']) == 111, 'Foundation file count changed')
     actual = {p.relative_to(ROOT / ARCHIVE).as_posix() for p in (ROOT / ARCHIVE).rglob('*') if p.is_file() or p.is_symlink()}
@@ -100,7 +103,7 @@ def verify_foundation():
         require(original[row['original_path']] == (row['mode'], 'blob', row['git_blob']), 'Original blob metadata changed')
         verify_file(row, 'archived_path')
     for source in [FOUNDATION_COMMIT, DISTRIBUTION_COMMIT]:
-        require(subprocess.run(['git', 'merge-base', '--is-ancestor', source, 'HEAD'], cwd=ROOT).returncode == 0,
+        require(subprocess.run(['git', 'merge-base', '--is-ancestor', resolved_ref(ROOT, source), 'HEAD'], cwd=ROOT).returncode == 0,
                 'Original repository history is no longer reachable: ' + source)
     return 111
 
@@ -157,8 +160,19 @@ def verify_licenses(all_files):
     return len(PUBLIC_LIC)
 
 
+def checksum_map_at(commit, path):
+    result = {}
+    for line in git('show', commit + ':' + path).decode('utf-8').splitlines():
+        digest, name = line.split('  ', 1)
+        require(bool(re.fullmatch(r'[0-9a-f]{64}', digest)) and name not in result, 'Invalid historical checksum record')
+        result[name] = digest
+    return result
+
+
 def verify_releases():
-    manifest = read_json('releases/manifest.json')
+    historical = (ROOT / 'releases/manifest.before-privacy-20261130.json').read_bytes()
+    require(hashlib.sha256(historical).hexdigest() == PRIVACY_SOURCE_MANIFEST_SHA256, 'Pre-privacy release snapshot changed')
+    manifest = json.loads(historical)
     require(manifest['repository'] == REPOSITORY, 'Release repository identity changed')
     baseline_bytes = (ROOT / 'docs/provenance/release-manifest.before-review.json').read_bytes()
     require(hashlib.sha256(baseline_bytes).hexdigest() == PRESERVED_RELEASE_MANIFEST, 'Preserved release baseline changed')
@@ -255,13 +269,13 @@ def verify_releases():
         require(bool(re.fullmatch(r'[0-9a-f]{64}', asset['sha256'])) and asset['size_bytes'] > 0,
                 'Invalid installer size/digest')
     require(len({a['name'] for a in assets}) == len(assets), 'Installer filenames must be unique in SHA256SUMS')
-    require(checksum_map('SHA256SUMS') == {a['name']: a['sha256'] for a in assets}, 'Installer checksum lists disagree')
+    require(checksum_map_at(HISTORICAL_RELEASE_SNAPSHOT, 'SHA256SUMS') == {a['name']: a['sha256'] for a in assets}, 'Installer checksum lists disagree')
     for release in manifest['releases']:
         tag = release['tag']
         require(bool(release['assets']), 'Release has no installers: ' + tag)
-        notes = language_sections((ROOT / f'docs/releases/{tag}.md').read_text(encoding='utf-8'))
-        homes = {'English': (ROOT / 'README.md').read_text(encoding='utf-8'),
-                 '简体中文': (ROOT / 'README.zh-CN.md').read_text(encoding='utf-8')}
+        notes = language_sections(git('show', HISTORICAL_RELEASE_SNAPSHOT + f':docs/releases/{tag}.md').decode('utf-8'))
+        homes = {'English': git('show', HISTORICAL_RELEASE_SNAPSHOT + ':README.md').decode('utf-8'),
+                 '简体中文': git('show', HISTORICAL_RELEASE_SNAPSHOT + ':README.zh-CN.md').decode('utf-8')}
         for language in ['English', '简体中文']:
             note, home = notes[language], homes[language]
             for asset in release['assets']:
@@ -269,7 +283,7 @@ def verify_releases():
                 require(asset['download_url'] == url, 'Invalid installer download URL')
                 require(url in note and asset['sha256'] in note, 'Release note missing asset/digest: ' + tag + language)
                 require(url in home, 'Installer missing from product home: ' + asset['name'])
-    mapping = read_json('releases/tag-map.json')
+    mapping = json.loads(git('show', HISTORICAL_RELEASE_SNAPSHOT + ':releases/tag-map.json'))
     require({r['tag'] for r in mapping['tags']} == {r['tag'] for r in manifest['releases']} | {'legacy-v0.0.3'},
             'Tag map and release manifest disagree')
     for row in mapping['tags']:
@@ -281,8 +295,8 @@ def verify_releases():
         if expected == 'self':
             expected = git('rev-parse', 'HEAD').decode().strip()
         require(bool(re.fullmatch(r'[0-9a-f]{40}', expected)), 'Invalid tag commit: ' + row['tag'])
-        require(git('rev-parse', row['tag'] + '^{commit}').decode().strip() == expected,
-                'Published tag target changed: ' + row['tag'])
+        require(subprocess.run(['git', 'merge-base', '--is-ancestor', resolved_ref(ROOT, expected), row['tag']], cwd=ROOT).returncode == 0,
+                'Historical tag is not an ancestor of the pinned current publication: ' + row['tag'])
     return len(assets)
 
 
@@ -404,7 +418,8 @@ def main():
         'origin_events_recorded': verify_origin_records(),
         'distribution_files_preserved': verify_distribution(),
         'public_entitlements_verified': verify_licenses(all_files),
-        'installer_assets_in_manifests': verify_releases(),
+        'historical_installer_assets_preserved': verify_releases(),
+        'current_installer_assets_verified': verify_current_publication(ROOT, require, git, language_sections, checksum_map),
         'third_party_files_verified': verify_third_party(),
     }
     result['markdown_links_verified'], result['same_page_bilingual_documents_verified'] = verify_markdown(all_files)
