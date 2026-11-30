@@ -34,13 +34,13 @@ The [product guide](../product/README.md) gives the detailed published scope and
 ## SHA-256
 
 ```text
-84c279a66ba9d5a2a8fdd86927a8753e689f4bac13b1274298340eadf1de4b4c  openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe
-e0ecf61d1544d5aacaaf8ea14e34eb54914b55bed9cf5be84867e17d0da98bdc  openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb
-eb3a0a3458ee923095524599f2ac474626e69fd2730335d16e783cf0e920ee06  openketupa-ai-fabric-linux_1.0.2_amd64.deb
-de0c8d083e6a3568b07bca81ba4ceafa3bd58d943949a740968c6c134cb96511  openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz
-2a58be86b30ceacf2541318338fc247824dd269251fcfd2e1980b2484a164a56  openketupa-ai-fabric-linux-1.0.2-x64.tar.gz
-4c69b3dcb13fe9c7162d321adc50bcb30731e71cc78b6027e4e687bc6d8d91af  openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm
-c4c8d178cda9fb3156b2c122312e753c9f2215fc4a8211d0d7aeec53a7486adc  openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run
+9324f9dd1570a5235d1f5ca0d2d2c027f5694946cdb5779039d2ebf00f83cadd  openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe
+ac56b44781c678a828f5ddd0071a7af733e80e908499d2d97aaff255ed484d11  openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb
+ab643326b660f3aa9952589979e83184c8e70c9a5c634d86f472d4221afa886b  openketupa-ai-fabric-linux_1.0.2_amd64.deb
+19b6782846094ea98b8ca2e0dc097cb0f632f11652ffb2f16e57161f2229c0c8  openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz
+5057589a0730f1f283b64b1d2f4546fcf3c48b04e1dd00fd30134715deb9a921  openketupa-ai-fabric-linux-1.0.2-x64.tar.gz
+5696e1d5473cbaf4ce860aac8f349629c3fdf5ed14e49a48978b3b1efd715567  openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm
+8b44bb9c25721a26b29b41e51fdedd15af6af1551700e47df62621597630a474  openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run
 ```
 
 ## Software terms
@@ -79,13 +79,13 @@ Rocky/RHEL 8、Ubuntu 20.04 等较旧用户空间请选择独立的[旧版 Linux
 ## SHA-256
 
 ```text
-84c279a66ba9d5a2a8fdd86927a8753e689f4bac13b1274298340eadf1de4b4c  openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe
-e0ecf61d1544d5aacaaf8ea14e34eb54914b55bed9cf5be84867e17d0da98bdc  openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb
-eb3a0a3458ee923095524599f2ac474626e69fd2730335d16e783cf0e920ee06  openketupa-ai-fabric-linux_1.0.2_amd64.deb
-de0c8d083e6a3568b07bca81ba4ceafa3bd58d943949a740968c6c134cb96511  openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz
-2a58be86b30ceacf2541318338fc247824dd269251fcfd2e1980b2484a164a56  openketupa-ai-fabric-linux-1.0.2-x64.tar.gz
-4c69b3dcb13fe9c7162d321adc50bcb30731e71cc78b6027e4e687bc6d8d91af  openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm
-c4c8d178cda9fb3156b2c122312e753c9f2215fc4a8211d0d7aeec53a7486adc  openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run
+9324f9dd1570a5235d1f5ca0d2d2c027f5694946cdb5779039d2ebf00f83cadd  openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe
+ac56b44781c678a828f5ddd0071a7af733e80e908499d2d97aaff255ed484d11  openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb
+ab643326b660f3aa9952589979e83184c8e70c9a5c634d86f472d4221afa886b  openketupa-ai-fabric-linux_1.0.2_amd64.deb
+19b6782846094ea98b8ca2e0dc097cb0f632f11652ffb2f16e57161f2229c0c8  openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz
+5057589a0730f1f283b64b1d2f4546fcf3c48b04e1dd00fd30134715deb9a921  openketupa-ai-fabric-linux-1.0.2-x64.tar.gz
+5696e1d5473cbaf4ce860aac8f349629c3fdf5ed14e49a48978b3b1efd715567  openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm
+8b44bb9c25721a26b29b41e51fdedd15af6af1551700e47df62621597630a474  openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run
 ```
 
 ## 软件条款
@@ -93,3 +93,7 @@ c4c8d178cda9fb3156b2c122312e753c9f2215fc4a8211d0d7aeec53a7486adc  openketupa-ai-
 [EULA](../../EULA.md#中文) · [许可范围](../../LICENSE.md) · [第三方材料](../../third-party/README.md)。哈希验证下载一致性；安装、授权激活、工程结果和生产适用性需另外验证。Source code ZIP/TAR 为仓库快照。
 
 </details>
+
+
+<!-- public-artifact-privacy-20261130 -->
+2026-11-30：下载附件已作隐私维护，当前文件摘要以此页及 GitHub Release 为准。修订仅涉及说明文档、可选依赖来源元数据及对应完整性清单；程序、引擎、许可证文件保持一致。原始迁移快照和本次发布信息分别记录在 `docs/provenance/source-release-metadata.json`。

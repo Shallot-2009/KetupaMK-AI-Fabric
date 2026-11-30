@@ -65,10 +65,10 @@ For EDA workflows, confirm the required tool version, host dependencies, and lic
 Download [SHA256SUMS](https://raw.githubusercontent.com/Shallot-2009/KetupaMK-AI-Fabric/main/SHA256SUMS) beside your selected installer, then run `sha256sum --ignore-missing -c SHA256SUMS`.
 
 ```text
-e0ecf61d1544d5aacaaf8ea14e34eb54914b55bed9cf5be84867e17d0da98bdc  ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb
-de0c8d083e6a3568b07bca81ba4ceafa3bd58d943949a740968c6c134cb96511  ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz
-4c69b3dcb13fe9c7162d321adc50bcb30731e71cc78b6027e4e687bc6d8d91af  ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm
-c4c8d178cda9fb3156b2c122312e753c9f2215fc4a8211d0d7aeec53a7486adc  ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run
+ac56b44781c678a828f5ddd0071a7af733e80e908499d2d97aaff255ed484d11  ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb
+19b6782846094ea98b8ca2e0dc097cb0f632f11652ffb2f16e57161f2229c0c8  ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz
+5696e1d5473cbaf4ce860aac8f349629c3fdf5ed14e49a48978b3b1efd715567  ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm
+8b44bb9c25721a26b29b41e51fdedd15af6af1551700e47df62621597630a474  ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run
 ```
 
 ## Software terms and included documentation
@@ -140,10 +140,10 @@ The TAR package includes the Linux compatibility guide, runtime inventory, signa
 将 [SHA256SUMS](https://raw.githubusercontent.com/Shallot-2009/KetupaMK-AI-Fabric/main/SHA256SUMS) 与所选安装包下载到同一目录，运行 `sha256sum --ignore-missing -c SHA256SUMS`。
 
 ```text
-e0ecf61d1544d5aacaaf8ea14e34eb54914b55bed9cf5be84867e17d0da98bdc  ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb
-de0c8d083e6a3568b07bca81ba4ceafa3bd58d943949a740968c6c134cb96511  ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz
-4c69b3dcb13fe9c7162d321adc50bcb30731e71cc78b6027e4e687bc6d8d91af  ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm
-c4c8d178cda9fb3156b2c122312e753c9f2215fc4a8211d0d7aeec53a7486adc  ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run
+ac56b44781c678a828f5ddd0071a7af733e80e908499d2d97aaff255ed484d11  ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb
+19b6782846094ea98b8ca2e0dc097cb0f632f11652ffb2f16e57161f2229c0c8  ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz
+5696e1d5473cbaf4ce860aac8f349629c3fdf5ed14e49a48978b3b1efd715567  ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm
+8b44bb9c25721a26b29b41e51fdedd15af6af1551700e47df62621597630a474  ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run
 ```
 
 ## 软件条款与包内文档
@@ -153,3 +153,7 @@ TAR 安装包内附 Linux 兼容环境指南、运行环境清单、签名和第
 [EULA](../../EULA.md#中文) · [许可范围](../../LICENSE.md) · [第三方覆盖范围](../../third-party/README.md) · [测试授权范围](../../licenses/README.md)。实际运行需要适用版本/模块的有效 KetupaMK 授权，以及另行获准使用且兼容的 EDA 工具；现有公开 LIC 下载本身不证明适用，也不会扩大权利。
 
 </details>
+
+
+<!-- public-artifact-privacy-20261130 -->
+2026-11-30：下载附件已作隐私维护，当前文件摘要以此页及 GitHub Release 为准。修订仅涉及说明文档、可选依赖来源元数据及对应完整性清单；程序、引擎、许可证文件保持一致。原始迁移快照和本次发布信息分别记录在 `docs/provenance/source-release-metadata.json`。

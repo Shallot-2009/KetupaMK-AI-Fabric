@@ -28,9 +28,9 @@ Use a signed license with the modules required by your workflow. The two listed 
 ## Download verification
 
 ```text
-73b127af7598708f4790204e12c3ec244649c855424dcf3a960cb8dffcd612e0  Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe
-f9cd18f94d0a6a67a0cb40608cc92835f9551aaac4fc2262e805c0a909b0f679  ketupa-ai-fabric-linux_1.0.3_amd64.deb
-1f293396994bf592d8d4382e3900190a9ea527f219f96c8865342e2725d4de6d  ketupa-ai-fabric-linux-1.0.3-x64.tar.gz
+b7e64ed111e7fde9a582dce89340a957aee0552d52ce9f7d256a074c35d320f3  Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe
+7dca77ddeb7b93ab21b08324d5e64f2c3be4b2e20f4b246479fe737f1ce2ec80  ketupa-ai-fabric-linux_1.0.3_amd64.deb
+4e5957dc8ef78963db1459c8db484e785c2f23f7b07962721b84e2523be38f30  ketupa-ai-fabric-linux-1.0.3-x64.tar.gz
 ```
 
 </details>
@@ -61,9 +61,13 @@ Windows 运行 EXE。Linux 使用包管理器安装 DEB，或解压 TAR.GZ 后�
 ## 下载校验
 
 ```text
-73b127af7598708f4790204e12c3ec244649c855424dcf3a960cb8dffcd612e0  Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe
-f9cd18f94d0a6a67a0cb40608cc92835f9551aaac4fc2262e805c0a909b0f679  ketupa-ai-fabric-linux_1.0.3_amd64.deb
-1f293396994bf592d8d4382e3900190a9ea527f219f96c8865342e2725d4de6d  ketupa-ai-fabric-linux-1.0.3-x64.tar.gz
+b7e64ed111e7fde9a582dce89340a957aee0552d52ce9f7d256a074c35d320f3  Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe
+7dca77ddeb7b93ab21b08324d5e64f2c3be4b2e20f4b246479fe737f1ce2ec80  ketupa-ai-fabric-linux_1.0.3_amd64.deb
+4e5957dc8ef78963db1459c8db484e785c2f23f7b07962721b84e2523be38f30  ketupa-ai-fabric-linux-1.0.3-x64.tar.gz
 ```
 
 </details>
+
+
+<!-- public-artifact-privacy-20261130 -->
+2026-11-30：下载附件已作隐私维护，当前文件摘要以此页及 GitHub Release 为准。修订仅涉及说明文档、可选依赖来源元数据及对应完整性清单；程序、引擎、许可证文件保持一致。原始迁移快照和本次发布信息分别记录在 `docs/provenance/source-release-metadata.json`。

@@ -228,5 +228,324 @@
         }
       ]
     }
-  ]
+  ],
+  "metadata_scope": "releases preserves the historical migration capture; public_publication_revision records the current privacy-maintained attachments.",
+  "public_publication_revision": {
+    "date": "2026-11-30",
+    "repository": "Shallot-2009/KetupaMK-AI-Fabric",
+    "website": "https://asen-tech.com",
+    "scope": "Documentation and optional dependency-origin metadata privacy maintenance. Runtime, engine, license files and publisher identity were preserved. No physical simulation or target-OS acceptance is asserted.",
+    "original_tag_commits_preserved_after_authorized_ip_history_repair": true,
+    "revisions": [
+      {
+        "release": "openketupamk-v1.0.3",
+        "filename": "Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe",
+        "previous_asset_id": 792433721,
+        "previous_sha256": "73b127af7598708f4790204e12c3ec244649c855424dcf3a960cb8dffcd612e0",
+        "asset_id": 812257499,
+        "sha256": "b7e64ed111e7fde9a582dce89340a957aee0552d52ce9f7d256a074c35d320f3",
+        "bytes": 415121713
+      },
+      {
+        "release": "openketupamk-v1.0.3",
+        "filename": "ketupa-ai-fabric-linux-1.0.3-x64.tar.gz",
+        "previous_asset_id": 792433724,
+        "previous_sha256": "1f293396994bf592d8d4382e3900190a9ea527f219f96c8865342e2725d4de6d",
+        "asset_id": 812288190,
+        "sha256": "4e5957dc8ef78963db1459c8db484e785c2f23f7b07962721b84e2523be38f30",
+        "bytes": 343306611
+      },
+      {
+        "release": "openketupamk-v1.0.3",
+        "filename": "ketupa-ai-fabric-linux_1.0.3_amd64.deb",
+        "previous_asset_id": 792433723,
+        "previous_sha256": "f9cd18f94d0a6a67a0cb40608cc92835f9551aaac4fc2262e805c0a909b0f679",
+        "asset_id": 812307694,
+        "sha256": "7dca77ddeb7b93ab21b08324d5e64f2c3be4b2e20f4b246479fe737f1ce2ec80",
+        "bytes": 343121768
+      },
+      {
+        "release": "openketupamk-kernel-legacy-v1.0.2",
+        "filename": "ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm",
+        "previous_asset_id": 771955357,
+        "previous_sha256": "4c69b3dcb13fe9c7162d321adc50bcb30731e71cc78b6027e4e687bc6d8d91af",
+        "asset_id": 812325282,
+        "sha256": "5696e1d5473cbaf4ce860aac8f349629c3fdf5ed14e49a48978b3b1efd715567",
+        "bytes": 175102763
+      },
+      {
+        "release": "openketupamk-kernel-legacy-v1.0.2",
+        "filename": "ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run",
+        "previous_asset_id": 771971082,
+        "previous_sha256": "c4c8d178cda9fb3156b2c122312e753c9f2215fc4a8211d0d7aeec53a7486adc",
+        "asset_id": 812335183,
+        "sha256": "8b44bb9c25721a26b29b41e51fdedd15af6af1551700e47df62621597630a474",
+        "bytes": 175339517
+      },
+      {
+        "release": "openketupamk-kernel-legacy-v1.0.2",
+        "filename": "ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz",
+        "previous_asset_id": 771979446,
+        "previous_sha256": "de0c8d083e6a3568b07bca81ba4ceafa3bd58d943949a740968c6c134cb96511",
+        "asset_id": 812343691,
+        "sha256": "19b6782846094ea98b8ca2e0dc097cb0f632f11652ffb2f16e57161f2229c0c8",
+        "bytes": 175338564
+      },
+      {
+        "release": "openketupamk-kernel-legacy-v1.0.2",
+        "filename": "ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb",
+        "previous_asset_id": 771963158,
+        "previous_sha256": "e0ecf61d1544d5aacaaf8ea14e34eb54914b55bed9cf5be84867e17d0da98bdc",
+        "asset_id": 812354054,
+        "sha256": "ac56b44781c678a828f5ddd0071a7af733e80e908499d2d97aaff255ed484d11",
+        "bytes": 176312478
+      },
+      {
+        "release": "openketupamk-v1.0.2",
+        "filename": "openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe",
+        "previous_asset_id": 764126669,
+        "previous_sha256": "84c279a66ba9d5a2a8fdd86927a8753e689f4bac13b1274298340eadf1de4b4c",
+        "asset_id": 812370505,
+        "sha256": "9324f9dd1570a5235d1f5ca0d2d2c027f5694946cdb5779039d2ebf00f83cadd",
+        "bytes": 283267621
+      },
+      {
+        "release": "openketupamk-v1.0.2",
+        "filename": "openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm",
+        "previous_asset_id": 771988771,
+        "previous_sha256": "4c69b3dcb13fe9c7162d321adc50bcb30731e71cc78b6027e4e687bc6d8d91af",
+        "asset_id": 812395370,
+        "sha256": "5696e1d5473cbaf4ce860aac8f349629c3fdf5ed14e49a48978b3b1efd715567",
+        "bytes": 175102763
+      },
+      {
+        "release": "openketupamk-v1.0.2",
+        "filename": "openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run",
+        "previous_asset_id": 772006109,
+        "previous_sha256": "c4c8d178cda9fb3156b2c122312e753c9f2215fc4a8211d0d7aeec53a7486adc",
+        "asset_id": 812403851,
+        "sha256": "8b44bb9c25721a26b29b41e51fdedd15af6af1551700e47df62621597630a474",
+        "bytes": 175339517
+      },
+      {
+        "release": "openketupamk-v1.0.2",
+        "filename": "openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz",
+        "previous_asset_id": 772016181,
+        "previous_sha256": "de0c8d083e6a3568b07bca81ba4ceafa3bd58d943949a740968c6c134cb96511",
+        "asset_id": 812413039,
+        "sha256": "19b6782846094ea98b8ca2e0dc097cb0f632f11652ffb2f16e57161f2229c0c8",
+        "bytes": 175338564
+      },
+      {
+        "release": "openketupamk-v1.0.2",
+        "filename": "openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb",
+        "previous_asset_id": 771997441,
+        "previous_sha256": "e0ecf61d1544d5aacaaf8ea14e34eb54914b55bed9cf5be84867e17d0da98bdc",
+        "asset_id": 812422160,
+        "sha256": "ac56b44781c678a828f5ddd0071a7af733e80e908499d2d97aaff255ed484d11",
+        "bytes": 176312478
+      },
+      {
+        "release": "openketupamk-v1.0.2",
+        "filename": "openketupa-ai-fabric-linux-1.0.2-x64.tar.gz",
+        "previous_asset_id": 764060506,
+        "previous_sha256": "2a58be86b30ceacf2541318338fc247824dd269251fcfd2e1980b2484a164a56",
+        "asset_id": 812433959,
+        "sha256": "5057589a0730f1f283b64b1d2f4546fcf3c48b04e1dd00fd30134715deb9a921",
+        "bytes": 174953800
+      },
+      {
+        "release": "openketupamk-v1.0.2",
+        "filename": "openketupa-ai-fabric-linux_1.0.2_amd64.deb",
+        "previous_asset_id": 764069043,
+        "previous_sha256": "eb3a0a3458ee923095524599f2ac474626e69fd2730335d16e783cf0e920ee06",
+        "asset_id": 812444448,
+        "sha256": "ab643326b660f3aa9952589979e83184c8e70c9a5c634d86f472d4221afa886b",
+        "bytes": 174840410
+      },
+      {
+        "release": "openketupamk-beta",
+        "filename": "openketupa-Beta-Windows-x64-Setup.exe",
+        "previous_asset_id": 764206269,
+        "previous_sha256": "3d465816ef0dea51dd38741c99f8b2a18c3974cce15f833db0f2063f00d70cbe",
+        "asset_id": 812356861,
+        "sha256": "42d7f64d6324338c61e7314db8f7e0894f160b0ba4c013058f4268ebc29f9f75",
+        "bytes": 298557952
+      }
+    ],
+    "releases": [
+      {
+        "id": 457565933,
+        "tag_name": "openketupamk-v1.0.3",
+        "name": "KetupaMK-AI-Fabric-1.0.3 · Windows / Linux",
+        "prerelease": true,
+        "body": "# KetupaMK 1.0.3\n\n[Home / 项目主页](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/README.md) · [Downloads / 下载](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/releases/README.md) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.3)\n\n<details name=\"readme-language\">\n<summary><strong>English</strong></summary>\n\n**Preview · Windows and Linux x64**\n\nKetupaMK provides CIR workflows for PCB, package, and cascade projects, Touchstone conversion, and DDR reports. Skill, Agent, and MCP tools support network review and input preparation.\n\n## Downloads\n\n| Platform | Format | Bytes |\n| --- | --- | --- |\n| Windows x64 | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe) | 415,121,662 |\n| Linux x86_64 | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux_1.0.3_amd64.deb) | 347,827,804 |\n| Linux x86_64 | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux-1.0.3-x64.tar.gz) | 348,038,193 |\n\nChoose one Linux format. Standard Linux packages require x86_64 and glibc 2.34 or later. For older Linux systems, see the [Legacy Linux environment](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/releases/openketupamk-kernel-legacy-v1.0.2.md).\n\n## Installation and licenses\n\nRun the EXE on Windows. On Linux, install the DEB with your package manager or extract the TAR.GZ and run `ketupa-setup`. For an existing installation, use the same package format and installation directory. Follow the [installation guide](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/installation/README.md).\n\nUse a signed license with the modules required by your workflow. The two listed 1.0.2 public test files are also accepted within their existing terms. Newly issued 1.0.3 licenses require the applicable 1.0.3 modules. [Test license downloads and activation](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/licenses/README.md)\n\n## Download verification\n\n```text\nb7e64ed111e7fde9a582dce89340a957aee0552d52ce9f7d256a074c35d320f3  Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe\n7dca77ddeb7b93ab21b08324d5e64f2c3be4b2e20f4b246479fe737f1ce2ec80  ketupa-ai-fabric-linux_1.0.3_amd64.deb\n4e5957dc8ef78963db1459c8db484e785c2f23f7b07962721b84e2523be38f30  ketupa-ai-fabric-linux-1.0.3-x64.tar.gz\n```\n\n</details>\n\n<details name=\"readme-language\" open>\n<summary><strong>简体中文</strong></summary>\n\n**预览版 · Windows 和 Linux x64**\n\nKetupaMK 提供 CIR 驱动的 PCB、封装与级联工程流程，以及 Touchstone 转换和 DDR 报告。Skill、Agent 和 MCP 可用于网络审核与输入准备。\n\n## 安装包下载\n\n| 平台 | 格式 | 字节数 |\n| --- | --- | --- |\n| Windows x64 | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe) | 415,121,662 |\n| Linux x86_64 | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux_1.0.3_amd64.deb) | 347,827,804 |\n| Linux x86_64 | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux-1.0.3-x64.tar.gz) | 348,038,193 |\n\nLinux 任选一种格式。标准 Linux 安装包要求 x86_64 和 glibc 2.34 或以上。较旧系统可参阅[旧版 Linux 兼容环境](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/releases/openketupamk-kernel-legacy-v1.0.2.md)。\n\n## 安装与授权\n\nWindows 运行 EXE。Linux 使用包管理器安装 DEB，或解压 TAR.GZ 后运行 `ketupa-setup`。已有安装时沿用原格式和安装目录。详见[安装说明](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/installation/README.md)。\n\n运行工程需要适用模块的签名许可证。公开目录中列出的两份 1.0.2 测试 LIC 也可按原条款使用。新签发的 1.0.3 授权需包含对应的 1.0.3 模块。[测试许可证下载与激活](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/licenses/README.md)\n\n## 下载校验\n\n```text\nb7e64ed111e7fde9a582dce89340a957aee0552d52ce9f7d256a074c35d320f3  Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe\n7dca77ddeb7b93ab21b08324d5e64f2c3be4b2e20f4b246479fe737f1ce2ec80  ketupa-ai-fabric-linux_1.0.3_amd64.deb\n4e5957dc8ef78963db1459c8db484e785c2f23f7b07962721b84e2523be38f30  ketupa-ai-fabric-linux-1.0.3-x64.tar.gz\n```\n\n</details>\n\n\n<!-- documentation-privacy-revision-20261130 -->\n2026-11-30：仅修订说明文档中的旧地址和开发目录；核心程序、引擎、许可二进制逐文件保持一致，沿用原发布签名身份。未增加物理仿真验收声明。附件校验值已同步更新。\n",
+        "assets": [
+          {
+            "id": 812257499,
+            "name": "Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe",
+            "size": 415121713,
+            "digest": "sha256:b7e64ed111e7fde9a582dce89340a957aee0552d52ce9f7d256a074c35d320f3",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe",
+            "updated_at": "2026-11-30T10:52:52Z"
+          },
+          {
+            "id": 812288190,
+            "name": "ketupa-ai-fabric-linux-1.0.3-x64.tar.gz",
+            "size": 343306611,
+            "digest": "sha256:4e5957dc8ef78963db1459c8db484e785c2f23f7b07962721b84e2523be38f30",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux-1.0.3-x64.tar.gz",
+            "updated_at": "2026-11-30T10:58:52Z"
+          },
+          {
+            "id": 812307694,
+            "name": "ketupa-ai-fabric-linux_1.0.3_amd64.deb",
+            "size": 343121768,
+            "digest": "sha256:7dca77ddeb7b93ab21b08324d5e64f2c3be4b2e20f4b246479fe737f1ce2ec80",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux_1.0.3_amd64.deb",
+            "updated_at": "2026-11-30T11:04:18Z"
+          }
+        ]
+      },
+      {
+        "id": 449822384,
+        "tag_name": "openketupamk-kernel-legacy-v1.0.2",
+        "name": "KetupaMK 1.0.2 · Legacy Linux / 旧版 Linux 兼容环境",
+        "prerelease": true,
+        "body": "# KetupaMK 1.0.2 · 旧版 Linux 兼容环境 / Legacy Linux environment\n\n[Home / 项目主页](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/README.md) · [Documentation / 文档](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/README.md)\n\n点击语言标题即可在本页切换；另一语言会自动折叠。 / Select a language below; the other section collapses on this page.\n\n<details name=\"readme-language\">\n<summary><strong>English</strong></summary>\n\n**Pre-release · Linux x86_64 / amd64 · application and runtime environment**\n\nTag: [`openketupamk-kernel-legacy-v1.0.2`](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tree/openketupamk-kernel-legacy-v1.0.2) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-kernel-legacy-v1.0.2) · [All tags](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tags)\n\nThis is the 1.0.2 compatibility distribution for older Linux userspaces, including Rocky/RHEL 8 and Ubuntu 20.04. It retains the 1.0.2 application scope while lowering the binary ABI baseline. It installs KetupaMK and its private runtime; it does not install or replace the Linux operating system, kernel, or host glibc. The `kernel-legacy` filename identifies this compatibility flavour, not a different historical application version.\n\n## Download one format\n\n<!-- current-assets:start -->\n| Installer | Bytes |\n| --- | --- |\n| [ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb) | 176,315,356 |\n| [ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz) | 175,341,549 |\n| [ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm) | 176,280,667 |\n| [ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run) | 175,342,502 |\n<!-- current-assets:end -->\n\nAll four files deliver the same signed application/runtime environment in alternative formats. Choose one.\n\n| System or need | Recommended format |\n| --- | --- |\n| Rocky/RHEL/AlmaLinux 8+ | RPM |\n| Ubuntu 20.04 / Debian family, glibc 2.28+ | DEB; verify on the target host |\n| Separate installation prefix | RUN; run --check first |\n| Manual/offline extraction | TAR.GZ |\n\nThey are separate from the [standard Windows/Linux 1.0.2 distribution](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/releases/openketupamk-v1.0.2.md) and the historical Runtime 1.0.0 distribution.\n\n## System baseline\n\n| Item | Requirement |\n| --- | --- |\n| CPU / userspace | Linux x86_64 (amd64), glibc 2.28 or later; not ARM64, 32-bit, or musl/Alpine |\n| Build userspace | Rocky Linux 8.10, GCC 8.5, glibc 2.28 |\n| Minimum glibc | glibc 2.28 |\n| Rocky / RHEL family | Rocky Linux 8+ / RHEL-compatible systems are the intended targets; RPM is the native package format |\n| Debian / Ubuntu family | DEB for glibc 2.28+ with the required host libraries |\n| Host dependencies | glibc, libstdc++, libgcc, libgomp, libxcrypt and zlib as appropriate; the package manager resolves its declared dependencies |\n| Python/runtime | Private Python runtime is bundled; target-host system dependencies still apply |\n| Kernel support | No independently established minimum kernel version; userspace tests share the host kernel |\n\nThe inspected DEB declares `libc6 (>= 2.28), libstdc++6, libcrypt1, zlib1g, libgomp1`. Runtime bundling does not make system prerequisites optional. RPM/DEB dependency resolution may require configured repositories or locally supplied packages even though the application runtime is bundled.\n\n## Installation and replacement\n\nSee the [four-format installation guide](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/installation/README.md#legacy-linux-en) for exact commands. Stop active jobs and the affected license service before replacing an installation. Keep project workspaces and entitlement state outside the application prefix and preserve their records.\n\nThe compatibility DEB uses package name `ketupa-ai-fabric`, version `1.0.2`, and the usual `/opt/ketupa-ai-fabric` prefix. A package manager can therefore replace a standard build at the same version; it is not a second independent package. Do not mix formats or standard/compatibility payloads in one prefix. For a separate TAR/RUN installation, choose a separate prefix and command name and explicitly configure its service/entitlement ownership. `--replace` is an intentional replacement option, not a default recommendation.\n\n## Engineering environment\n\nFor EDA workflows, confirm the required tool version, host dependencies, and license on the target system before running a project.\n\n## SHA-256\n\nDownload [SHA256SUMS](https://raw.githubusercontent.com/Shallot-2009/KetupaMK-AI-Fabric/main/SHA256SUMS) beside your selected installer, then run `sha256sum --ignore-missing -c SHA256SUMS`.\n\n```text\nac56b44781c678a828f5ddd0071a7af733e80e908499d2d97aaff255ed484d11  ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb\n19b6782846094ea98b8ca2e0dc097cb0f632f11652ffb2f16e57161f2229c0c8  ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz\n5696e1d5473cbaf4ce860aac8f349629c3fdf5ed14e49a48978b3b1efd715567  ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm\n8b44bb9c25721a26b29b41e51fdedd15af6af1551700e47df62621597630a474  ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run\n```\n\n## Software terms and included documentation\n\nThe TAR package includes the Linux compatibility guide, runtime inventory, signatures, and third-party notices.\n\n[EULA](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/EULA.md#english) · [License scope](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/LICENSE.md) · [Third-party coverage](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/third-party/README.md) · [Test entitlement scope](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/licenses/README.md). A valid version/module-scoped KetupaMK entitlement and separately licensed, compatible EDA tools are required. Existing public LIC downloads do not themselves prove compatibility or grant additional rights.\n\n</details>\n\n<details name=\"readme-language\" open>\n<summary><strong>简体中文</strong></summary>\n\n**预发布 · Linux x86_64 / amd64 · 应用与运行环境安装包**\n\n标签：[`openketupamk-kernel-legacy-v1.0.2`](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tree/openketupamk-kernel-legacy-v1.0.2) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-kernel-legacy-v1.0.2) · [全部标签](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tags)\n\n这是面向较旧 Linux 用户空间的 1.0.2 兼容发行组，包括 Rocky/RHEL 8 和 Ubuntu 20.04。它保留 1.0.2 应用范围，降低二进制 ABI 依赖基线，安装 KetupaMK 及其私有运行环境；不会安装或替换 Linux 操作系统、内核或宿主 glibc。文件名中的 `kernel-legacy` 表示兼容构建类型，不是回退到历史业务版本。\n\n## 选择一种格式下载\n\n<!-- current-assets:start -->\n| 安装包 | 字节数 |\n| --- | --- |\n| [ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb) | 176,315,356 |\n| [ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz) | 175,341,549 |\n| [ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm) | 176,280,667 |\n| [ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run) | 175,342,502 |\n<!-- current-assets:end -->\n\n四个文件以不同格式交付同一套签名应用与运行环境，任选一种。\n\n| 系统或需求 | 推荐格式 |\n| --- | --- |\n| Rocky/RHEL/AlmaLinux 8+ | RPM |\n| Ubuntu 20.04 / Debian 系，glibc 2.28+ | DEB；需在目标机验证 |\n| 独立安装目录 | RUN，先执行 --check |\n| 手动或离线解压 | TAR.GZ |\n\n它们与[标准 Windows/Linux 1.0.2](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/releases/openketupamk-v1.0.2.md)、历史 Runtime 1.0.0 分开发行。\n\n## 系统基线\n\n| 项目 | 要求 |\n| --- | --- |\n| CPU 与用户空间 | Linux x86_64（amd64），glibc 2.28 或以上；不适用于 ARM64、32 位或 musl/Alpine |\n| 构建用户空间 | Rocky Linux 8.10、GCC 8.5、glibc 2.28 |\n| 最低 glibc 版本 | glibc 2.28 |\n| Rocky / RHEL 系列 | 目标为 Rocky Linux 8+ / RHEL 兼容系统，优先使用原生 RPM 格式 |\n| Debian / Ubuntu 系列 | 使用 DEB，系统需满足 glibc 2.28+ 和相应宿主依赖 |\n| 宿主依赖 | 按平台准备 glibc、libstdc++、libgcc、libgomp、libxcrypt、zlib 等，具体以包管理器声明为准 |\n| Python/运行环境 | 随包提供私有 Python 运行环境；目标机仍需满足系统依赖 |\n| 内核范围 | 未独立确定最低 Linux 内核版本；隔离用户空间测试共用宿主内核 |\n\n实际检查的 DEB 依赖为 `libc6 (>= 2.28), libstdc++6, libcrypt1, zlib1g, libgomp1`。随包提供运行环境不等于免除系统基础库要求。RPM/DEB 解析依赖时仍可能需要配置软件源或准备离线系统依赖包。\n\n## 安装与替换\n\n准确命令见[四种格式安装说明](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/installation/README.md#legacy-linux-zh)。替换前先停止使用该目录的任务及受影响的许可服务，工作区与授权状态独立于应用安装目录保存，并保留其记录。\n\n兼容 DEB 的包名仍为 `ketupa-ai-fabric`，版本为 `1.0.2`，默认使用 `/opt/ketupa-ai-fabric`。包管理器可能在相同版本号下替换标准构建，不能把它当成第二套独立包。不要在同一前缀混装不同格式或标准/兼容载荷。TAR/RUN 如需独立安装，应分别指定目录和命令名，并明确服务与授权归属。`--replace` 用于有意替换，不应默认使用。\n\n## 工程环境\n\n运行工程前，请在目标系统上确认 EDA 工具版本、系统依赖和有效授权。\n\n## SHA-256\n\n将 [SHA256SUMS](https://raw.githubusercontent.com/Shallot-2009/KetupaMK-AI-Fabric/main/SHA256SUMS) 与所选安装包下载到同一目录，运行 `sha256sum --ignore-missing -c SHA256SUMS`。\n\n```text\nac56b44781c678a828f5ddd0071a7af733e80e908499d2d97aaff255ed484d11  ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb\n19b6782846094ea98b8ca2e0dc097cb0f632f11652ffb2f16e57161f2229c0c8  ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz\n5696e1d5473cbaf4ce860aac8f349629c3fdf5ed14e49a48978b3b1efd715567  ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm\n8b44bb9c25721a26b29b41e51fdedd15af6af1551700e47df62621597630a474  ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run\n```\n\n## 软件条款与包内文档\n\nTAR 安装包内附 Linux 兼容环境指南、运行环境清单、签名和第三方声明。\n\n[EULA](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/EULA.md#中文) · [许可范围](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/LICENSE.md) · [第三方覆盖范围](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/third-party/README.md) · [测试授权范围](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/licenses/README.md)。实际运行需要适用版本/模块的有效 KetupaMK 授权，以及另行获准使用且兼容的 EDA 工具；现有公开 LIC 下载本身不证明适用，也不会扩大权利。\n\n</details>\n\n\n<!-- documentation-privacy-revision-20261130 -->\n2026-11-30：仅修订说明文档中的旧地址和开发目录；核心程序、引擎、许可二进制逐文件保持一致，沿用原发布签名身份。未增加物理仿真验收声明。附件校验值已同步更新。\n",
+        "assets": [
+          {
+            "id": 812325282,
+            "name": "ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm",
+            "size": 175102763,
+            "digest": "sha256:5696e1d5473cbaf4ce860aac8f349629c3fdf5ed14e49a48978b3b1efd715567",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm",
+            "updated_at": "2026-11-30T11:07:21Z"
+          },
+          {
+            "id": 812335183,
+            "name": "ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run",
+            "size": 175339517,
+            "digest": "sha256:8b44bb9c25721a26b29b41e51fdedd15af6af1551700e47df62621597630a474",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run",
+            "updated_at": "2026-11-30T11:10:19Z"
+          },
+          {
+            "id": 812343691,
+            "name": "ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz",
+            "size": 175338564,
+            "digest": "sha256:19b6782846094ea98b8ca2e0dc097cb0f632f11652ffb2f16e57161f2229c0c8",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz",
+            "updated_at": "2026-11-30T11:13:40Z"
+          },
+          {
+            "id": 812354054,
+            "name": "ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb",
+            "size": 176312478,
+            "digest": "sha256:ac56b44781c678a828f5ddd0071a7af733e80e908499d2d97aaff255ed484d11",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-kernel-legacy-v1.0.2/ketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb",
+            "updated_at": "2026-11-30T11:18:25Z"
+          }
+        ]
+      },
+      {
+        "id": 449711528,
+        "tag_name": "openketupamk-v1.0.2",
+        "name": "KetupaMK 1.0.2 · Preview · Windows / Linux x64",
+        "prerelease": true,
+        "body": "# KetupaMK 1.0.2\n\n[Home / 项目主页](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/README.md) · [Documentation / 文档](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/README.md)\n\n点击语言标题即可在本页切换；另一语言会自动折叠。 / Select a language below; the other section collapses on this page.\n\n<details name=\"readme-language\">\n<summary><strong>English</strong></summary>\n\n**Pre-release** · Windows / Linux x64 · Tag: `openketupamk-v1.0.2`\n\n<!-- current-assets:start -->\n| Installer | Bytes |\n| --- | --- |\n| [openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe) | 283,267,771 |\n| [openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb) | 176,315,356 |\n| [openketupa-ai-fabric-linux_1.0.2_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux_1.0.2_amd64.deb) | 174,845,486 |\n| [openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz) | 175,341,549 |\n| [openketupa-ai-fabric-linux-1.0.2-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux-1.0.2-x64.tar.gz) | 174,930,640 |\n| [openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm) | 176,280,667 |\n| [openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run) | 175,342,502 |\n<!-- current-assets:end -->\n\nLinux TAR.GZ and DEB are alternative formats. [Installation](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/installation/README.md) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.2) · [Test entitlements](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/licenses/README.md).\n\nFor Rocky/RHEL 8, Ubuntu 20.04 and similar older userspaces, select the separate [Legacy Linux 1.0.2 environment](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/releases/openketupamk-kernel-legacy-v1.0.2.md). Its four Linux formats have their own tag, checksums and tested scope. Rocky/RHEL/AlmaLinux 8+ → RPM; Ubuntu/Debian → DEB (verify on target host); custom prefix → RUN; manual/offline → TAR.GZ.\n\n## Version scope\n\nThis preview publishes CIR-based PKG/PCB/Merge workflow entries, package/interconnect configuration, mixed-unit sweeps, DDR Touchstone delay/skew reports, traceable outputs, AI network-data preparation, optional Skill/Agent/MCP integration, and local authenticated HTTPS interfaces. GDS Interposer assistance is import-only. Windows provides a Launcher; Linux provides the CLI.\n\nThe [product guide](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/product/README.md) gives the detailed published scope and inputs. A valid 1.0.2 entitlement and compatible, separately licensed EDA tools are required. Fifteen workflow entry points do not establish completed physical acceptance of all scenarios.\n\n## SHA-256\n\n```text\n9324f9dd1570a5235d1f5ca0d2d2c027f5694946cdb5779039d2ebf00f83cadd  openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe\nac56b44781c678a828f5ddd0071a7af733e80e908499d2d97aaff255ed484d11  openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb\nab643326b660f3aa9952589979e83184c8e70c9a5c634d86f472d4221afa886b  openketupa-ai-fabric-linux_1.0.2_amd64.deb\n19b6782846094ea98b8ca2e0dc097cb0f632f11652ffb2f16e57161f2229c0c8  openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz\n5057589a0730f1f283b64b1d2f4546fcf3c48b04e1dd00fd30134715deb9a921  openketupa-ai-fabric-linux-1.0.2-x64.tar.gz\n5696e1d5473cbaf4ce860aac8f349629c3fdf5ed14e49a48978b3b1efd715567  openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm\n8b44bb9c25721a26b29b41e51fdedd15af6af1551700e47df62621597630a474  openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run\n```\n\n## Software terms\n\n[EULA](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/EULA.md#english) · [License scope](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/LICENSE.md) · [Third-party materials](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/third-party/README.md). Hashes verify download consistency; installation, license activation, engineering results, and production suitability require separate validation. Source code ZIP/TAR files are repository snapshots.\n\n</details>\n\n<details name=\"readme-language\" open>\n<summary><strong>简体中文</strong></summary>\n\n**预发布** · Windows / Linux x64 · 标签：`openketupamk-v1.0.2`\n\n<!-- current-assets:start -->\n| 安装包 | 字节数 |\n| --- | --- |\n| [openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe) | 283,267,771 |\n| [openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb) | 176,315,356 |\n| [openketupa-ai-fabric-linux_1.0.2_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux_1.0.2_amd64.deb) | 174,845,486 |\n| [openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz) | 175,341,549 |\n| [openketupa-ai-fabric-linux-1.0.2-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux-1.0.2-x64.tar.gz) | 174,930,640 |\n| [openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm) | 176,280,667 |\n| [openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run) | 175,342,502 |\n<!-- current-assets:end -->\n\nLinux 的 TAR.GZ 与 DEB 二选一。[安装说明](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/installation/README.md) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.2) · [测试授权](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/licenses/README.md)。\n\nRocky/RHEL 8、Ubuntu 20.04 等较旧用户空间请选择独立的[旧版 Linux 1.0.2 兼容环境](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/releases/openketupamk-kernel-legacy-v1.0.2.md)。四种 Linux 格式具有独立标签、校验值与验证范围。 Rocky/RHEL/AlmaLinux 8+ 推荐 RPM；Ubuntu/Debian 选 DEB（目标机验证）；独立安装目录选 RUN；手动离线解压选 TAR.GZ。\n\n## 本版范围\n\n本预览版提供 CIR 驱动的 PKG/PCB/Merge 入口、封装与互连配置、混合单位扫频、DDR Touchstone 延迟/skew 报告、可追溯输出、AI 网络数据准备、可选 Skill/Agent/MCP 集成，以及带鉴权的本地 HTTPS 接口。GDS Interposer 仅提供导入辅助；Windows 提供 Launcher，Linux 提供 CLI。\n\n具体已发布范围与输入要求见[产品说明](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/product/README.md)。执行需要有效的 1.0.2 授权和兼容、另行获准使用的 EDA 工具。15 种入口不代表全部场景已完成真实物理验收。\n\n## SHA-256\n\n```text\n9324f9dd1570a5235d1f5ca0d2d2c027f5694946cdb5779039d2ebf00f83cadd  openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe\nac56b44781c678a828f5ddd0071a7af733e80e908499d2d97aaff255ed484d11  openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb\nab643326b660f3aa9952589979e83184c8e70c9a5c634d86f472d4221afa886b  openketupa-ai-fabric-linux_1.0.2_amd64.deb\n19b6782846094ea98b8ca2e0dc097cb0f632f11652ffb2f16e57161f2229c0c8  openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz\n5057589a0730f1f283b64b1d2f4546fcf3c48b04e1dd00fd30134715deb9a921  openketupa-ai-fabric-linux-1.0.2-x64.tar.gz\n5696e1d5473cbaf4ce860aac8f349629c3fdf5ed14e49a48978b3b1efd715567  openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm\n8b44bb9c25721a26b29b41e51fdedd15af6af1551700e47df62621597630a474  openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run\n```\n\n## 软件条款\n\n[EULA](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/EULA.md#中文) · [许可范围](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/LICENSE.md) · [第三方材料](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/third-party/README.md)。哈希验证下载一致性；安装、授权激活、工程结果和生产适用性需另外验证。Source code ZIP/TAR 为仓库快照。\n\n</details>\n\n\n<!-- documentation-privacy-revision-20261130 -->\n2026-11-30：仅修订说明文档中的旧地址和开发目录；核心程序、引擎、许可二进制逐文件保持一致，沿用原发布签名身份。未增加物理仿真验收声明。附件校验值已同步更新。\n",
+        "assets": [
+          {
+            "id": 812370505,
+            "name": "openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe",
+            "size": 283267621,
+            "digest": "sha256:9324f9dd1570a5235d1f5ca0d2d2c027f5694946cdb5779039d2ebf00f83cadd",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe",
+            "updated_at": "2026-11-30T11:25:55Z"
+          },
+          {
+            "id": 812395370,
+            "name": "openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm",
+            "size": 175102763,
+            "digest": "sha256:5696e1d5473cbaf4ce860aac8f349629c3fdf5ed14e49a48978b3b1efd715567",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy-1.0.2-1.x86_64.rpm",
+            "updated_at": "2026-11-30T11:28:47Z"
+          },
+          {
+            "id": 812403851,
+            "name": "openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run",
+            "size": 175339517,
+            "digest": "sha256:8b44bb9c25721a26b29b41e51fdedd15af6af1551700e47df62621597630a474",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run",
+            "updated_at": "2026-11-30T11:31:47Z"
+          },
+          {
+            "id": 812413039,
+            "name": "openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz",
+            "size": 175338564,
+            "digest": "sha256:19b6782846094ea98b8ca2e0dc097cb0f632f11652ffb2f16e57161f2229c0c8",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz",
+            "updated_at": "2026-11-30T11:34:40Z"
+          },
+          {
+            "id": 812422160,
+            "name": "openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb",
+            "size": 176312478,
+            "digest": "sha256:ac56b44781c678a828f5ddd0071a7af733e80e908499d2d97aaff255ed484d11",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-kernel-legacy_1.0.2_amd64.deb",
+            "updated_at": "2026-11-30T11:38:18Z"
+          },
+          {
+            "id": 812433959,
+            "name": "openketupa-ai-fabric-linux-1.0.2-x64.tar.gz",
+            "size": 174953800,
+            "digest": "sha256:5057589a0730f1f283b64b1d2f4546fcf3c48b04e1dd00fd30134715deb9a921",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux-1.0.2-x64.tar.gz",
+            "updated_at": "2026-11-30T11:41:26Z"
+          },
+          {
+            "id": 812444448,
+            "name": "openketupa-ai-fabric-linux_1.0.2_amd64.deb",
+            "size": 174840410,
+            "digest": "sha256:ab643326b660f3aa9952589979e83184c8e70c9a5c634d86f472d4221afa886b",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux_1.0.2_amd64.deb",
+            "updated_at": "2026-11-30T11:44:22Z"
+          }
+        ]
+      },
+      {
+        "id": 449711560,
+        "tag_name": "openketupamk-beta",
+        "name": "KetupaMK Beta · Windows / Linux x64",
+        "prerelease": true,
+        "body": "# KetupaMK Beta\n\n[Home / 项目主页](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/README.md) · [Documentation / 文档](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/README.md)\n\n点击语言标题即可在本页切换；另一语言会自动折叠。 / Select a language below; the other section collapses on this page.\n\n<details name=\"readme-language\">\n<summary><strong>English</strong></summary>\n\n**Pre-release** · Windows / Linux x64 · Tag: `openketupamk-beta`\n\n<!-- current-assets:start -->\n| Installer | Bytes |\n| --- | --- |\n| [openketupa-Beta-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-Windows-x64-Setup.exe) | 298,557,952 |\n| [openketupa-Beta-linux-amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-linux-amd64.deb) | 223,294,128 |\n| [openketupa-Beta-linux-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-linux-x64.tar.gz) | 224,140,598 |\n<!-- current-assets:end -->\n\nLinux TAR.GZ and DEB are alternative formats. [Installation](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/installation/README.md) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-beta) · [Test entitlements](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/licenses/README.md).\n\n## Version scope\n\nUse the guide included with your installer and confirm that your system, EDA tools, and KetupaMK license match this release.\n\n## SHA-256\n\n```text\n42d7f64d6324338c61e7314db8f7e0894f160b0ba4c013058f4268ebc29f9f75  openketupa-Beta-Windows-x64-Setup.exe\ncedc5053c3153e13c1d3adb0c15d04f0d14e16b521c37eebed9a3457e7663679  openketupa-Beta-linux-amd64.deb\n29d467fdc37b4751086568561c05ddc1e18ce61dbce2842d38fc85fa71352696  openketupa-Beta-linux-x64.tar.gz\n```\n\n## Software terms\n\n[EULA](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/EULA.md#english) · [License scope](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/LICENSE.md) · [Third-party materials](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/third-party/README.md). Hashes verify download consistency; installation, license activation, engineering results, and production suitability require separate validation. Source code ZIP/TAR files are repository snapshots.\n\n</details>\n\n<details name=\"readme-language\" open>\n<summary><strong>简体中文</strong></summary>\n\n**预发布** · Windows / Linux x64 · 标签：`openketupamk-beta`\n\n<!-- current-assets:start -->\n| 安装包 | 字节数 |\n| --- | --- |\n| [openketupa-Beta-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-Windows-x64-Setup.exe) | 298,557,952 |\n| [openketupa-Beta-linux-amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-linux-amd64.deb) | 223,294,128 |\n| [openketupa-Beta-linux-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-linux-x64.tar.gz) | 224,140,598 |\n<!-- current-assets:end -->\n\nLinux 的 TAR.GZ 与 DEB 二选一。[安装说明](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/docs/installation/README.md) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-beta) · [测试授权](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/licenses/README.md)。\n\n## 本版范围\n\n请参阅所选安装包附带的指南，并确认系统、EDA 工具和 KetupaMK 授权适用于本版本。\n\n## SHA-256\n\n```text\n42d7f64d6324338c61e7314db8f7e0894f160b0ba4c013058f4268ebc29f9f75  openketupa-Beta-Windows-x64-Setup.exe\ncedc5053c3153e13c1d3adb0c15d04f0d14e16b521c37eebed9a3457e7663679  openketupa-Beta-linux-amd64.deb\n29d467fdc37b4751086568561c05ddc1e18ce61dbce2842d38fc85fa71352696  openketupa-Beta-linux-x64.tar.gz\n```\n\n## 软件条款\n\n[EULA](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/EULA.md#中文) · [许可范围](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/LICENSE.md) · [第三方材料](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/8bf2298dbbc6e14e0b6f67e0a0e350b7224d3508/third-party/README.md)。哈希验证下载一致性；安装、授权激活、工程结果和生产适用性需另外验证。Source code ZIP/TAR 为仓库快照。\n\n</details>\n\n\n<!-- optional-dependency-origin-privacy-20261130 -->\n2026-11-30：移除 Windows Beta 包内 8 份包含开发者临时目录的可选 pip 来源元数据，并同步完整性清单。全部程序、引擎、许可文件及安装引导代码保持原字节；已通过原生解包和完整性校验。原包未做 Authenticode 签名，本次未新增签名或物理仿真验收声明。附件 SHA-256 已更新。\n",
+        "assets": [
+          {
+            "id": 762624819,
+            "name": "openketupa-Beta-linux-amd64.deb",
+            "size": 223294128,
+            "digest": "sha256:cedc5053c3153e13c1d3adb0c15d04f0d14e16b521c37eebed9a3457e7663679",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-linux-amd64.deb",
+            "updated_at": "2026-11-18T08:45:52Z"
+          },
+          {
+            "id": 762643538,
+            "name": "openketupa-Beta-linux-x64.tar.gz",
+            "size": 224140598,
+            "digest": "sha256:29d467fdc37b4751086568561c05ddc1e18ce61dbce2842d38fc85fa71352696",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-linux-x64.tar.gz",
+            "updated_at": "2026-11-18T08:52:05Z"
+          },
+          {
+            "id": 812356861,
+            "name": "openketupa-Beta-Windows-x64-Setup.exe",
+            "size": 298557952,
+            "digest": "sha256:42d7f64d6324338c61e7314db8f7e0894f160b0ba4c013058f4268ebc29f9f75",
+            "browser_download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-Windows-x64-Setup.exe",
+            "updated_at": "2026-11-30T11:23:35Z"
+          }
+        ]
+      }
+    ]
+  }
 }
