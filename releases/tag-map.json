@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "Shallot-2009/KetupaMK-AI-Fabric",
-  "recorded_on": "2026-11-30",
+  "recorded_on": "2026-12-19",
   "default_branch": "main",
   "historical_source": "7b09ba6ac87a80b62b7eef65d5c5136bb297e2ec:releases/tag-map.json",
   "tags": [
@@ -43,6 +43,11 @@
     {
       "tag": "openketupamk-v1.0.3",
       "commit": "ba22201bb147aff0fdc41cf2d4bfb93abb3e4f5f",
+      "kind": "product"
+    },
+    {
+      "tag": "openketupamk-v1.0.4",
+      "commit": "59b2108079988bf18476458d10213f305ec68c93",
       "kind": "product"
     }
   ]

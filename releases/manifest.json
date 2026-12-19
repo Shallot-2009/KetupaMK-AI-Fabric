@@ -34,7 +34,8 @@
           "github_asset_id": 905387752
         }
       ],
-      "qualification_scope": "Author-delivered installer bytes and publication integrity; not blanket target-OS or physical signoff acceptance."
+      "qualification_scope": "Author-delivered installer bytes and publication integrity; not blanket target-OS or physical signoff acceptance.",
+      "original_published_at": "2026-12-19T10:21:09Z"
     },
     {
       "tag": "openketupamk-v1.0.3",
