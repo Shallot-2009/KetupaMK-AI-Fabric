@@ -21,7 +21,7 @@ KetupaMK 是面向**模拟 IC、信道算法、先进封装、Interposer 中介�
 
 ## 怎么使用
 
-1. 选择 [Windows 或 Linux 安装包](#downloads)，按[安装说明](docs/installation/README.md)安装。Linux 1.0.3 要求 x86_64、glibc 2.34 或以上；较旧 Linux 用户空间可选择 1.0.2 兼容版。
+1. 选择 [Windows 或 Linux 安装包](#downloads)。当前 1.0.4 提供 Windows、Ubuntu 22/24 现代 Linux 和 EL8/glibc 2.28 兼容包；1.0.3、1.0.2 的兼容包保留。安装包及许可证必须与实际版本对应。
 2. 配置[有效授权](licenses/README.md)和工作流所需的 EDA 工具。使用 `ketupa --version` 和 `ketupa license status` 查看已安装版本及授权。
 3. 准备真实工程输入，在 `main.cir` 写全局工作流设置，在 include 模块写具体工程输入。先执行 `ketupa run -sh main.cir check` 检查配置，再按工程需要执行建模或分析。输入要求见[产品说明](docs/product/README.md)，文档位置见[项目结构](docs/PROJECT_MAP.md)。
 
@@ -30,10 +30,11 @@ KetupaMK 是面向**模拟 IC、信道算法、先进封装、Interposer 中介�
 
 ## 下载安装包
 
-Windows 选择 EXE，Linux 在 DEB 和 TAR.GZ 中任选一种。Rocky/RHEL 8 和 Ubuntu 20.04 可选下方的旧版 Linux 兼容环境。[1.0.3 安装与校验](docs/releases/openketupamk-v1.0.3.md)
+当前预览版为 **1.0.4**：选择 Windows EXE、现代 Linux TAR.GZ 或 EL8 兼容 TAR.GZ。本版没有 DEB/RPM/RUN，不把历史格式当成本版安装包。[1.0.4 安装与校验](docs/releases/openketupamk-v1.0.4.md)
 
 | 发行版本 | 状态 | Windows x64 | Linux x64 | Linux amd64 |
 | --- | --- | --- | --- | --- |
+| [KetupaMK 1.0.4](docs/releases/openketupamk-v1.0.4.md) | 预览版 · 当前 | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe) | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux-1.0.4-x64.tar.gz) | — |
 | [KetupaMK 1.0.3](docs/releases/openketupamk-v1.0.3.md) | 预览版 | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe) | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux-1.0.3-x64.tar.gz) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux_1.0.3_amd64.deb) |
 | [KetupaMK 1.0.2](docs/releases/openketupamk-v1.0.2.md) | 预发布 | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe) | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux-1.0.2-x64.tar.gz) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux_1.0.2_amd64.deb) |
 | [KetupaMK 1.0.1](docs/releases/openketupamk-v1.0.1.md) | 预发布 | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/Ketupa-AI-Fabric-1.0.1-Windows-x64-Setup.exe) | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux-1.0.1-x64.tar.gz) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux_1.0.1_amd64.deb) |
@@ -43,7 +44,15 @@ Windows 选择 EXE，Linux 在 DEB 和 TAR.GZ 中任选一种。Rocky/RHEL 8 和
 
 <a id="legacy-linux"></a>
 
-### 旧版 Linux 兼容环境 · 1.0.2
+### 旧系统 Linux 兼容环境 · 1.0.4 → 1.0.3 → 1.0.2
+
+| 版本 | EL8 / glibc 2.28+ 安装包 | 说明 |
+| --- | --- | --- |
+| 1.0.4 | [签名 TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz) | [当前安装与校验](docs/releases/openketupamk-v1.0.4.md) |
+| 1.0.3 | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy_1.0.3_amd64.deb) · [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-x64.tar.gz) · [RPM](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-1.x86_64.rpm) · [RUN](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-x64.run) | [兼容与安装说明](docs/releases/openketupamk-kernel-legacy-v1.0.3.md) |
+| 1.0.2 | DEB · TAR.GZ · RPM · RUN，保留下面的原下载链接 | [历史说明](docs/releases/openketupamk-kernel-legacy-v1.0.2.md) |
+
+下面的四格式表属于 **1.0.2**，不是 1.0.4。
 
 适用于 Rocky/RHEL 8、Ubuntu 20.04 等较旧用户空间，要求 **x86_64、glibc ≥ 2.28**。四种格式任选一种，均为 Linux 应用与运行环境安装包。
 

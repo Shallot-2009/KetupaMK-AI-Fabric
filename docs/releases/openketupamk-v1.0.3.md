@@ -1,5 +1,7 @@
 # KetupaMK 1.0.3
 
+2026-12-19：本版已转为历史预览版；新增 [旧系统 Linux 兼容包与校验](openketupamk-kernel-legacy-v1.0.3.md)，DEB、TAR.GZ、RPM、RUN 四选一。既有标准 Windows/Linux 文件保持原字节。当前版见 [1.0.4](openketupamk-v1.0.4.md)。
+
 [Home / 项目主页](../../README.md) · [Downloads / 下载](README.md) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.3)
 
 <details name="readme-language">

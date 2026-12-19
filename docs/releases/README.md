@@ -7,10 +7,11 @@
 <details name="readme-language">
 <summary><strong>English</strong></summary>
 
-Select **KetupaMK 1.0.3** for the current preview or choose a package for an existing environment.
+Select **KetupaMK 1.0.4** for the current preview. It provides Windows, modern Linux and EL8-compatible installers. Versions are listed newest first; older environments remain available.
 
 | Distribution | Status | Windows x64 | Linux x64 | Linux amd64 |
 | --- | --- | --- | --- | --- |
+| [KetupaMK 1.0.4](openketupamk-v1.0.4.md) | Preview · current | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe) | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux-1.0.4-x64.tar.gz) | — |
 | [KetupaMK 1.0.3](openketupamk-v1.0.3.md) | Preview | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe) | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux-1.0.3-x64.tar.gz) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux_1.0.3_amd64.deb) |
 | [KetupaMK 1.0.2](openketupamk-v1.0.2.md) | Pre-release | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe) | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux-1.0.2-x64.tar.gz) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux_1.0.2_amd64.deb) |
 | [KetupaMK 1.0.1](openketupamk-v1.0.1.md) | Pre-release | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/Ketupa-AI-Fabric-1.0.1-Windows-x64-Setup.exe) | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux-1.0.1-x64.tar.gz) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux_1.0.1_amd64.deb) |
@@ -20,7 +21,11 @@ Select **KetupaMK 1.0.3** for the current preview or choose a package for an exi
 
 <a id="legacy-linux-en"></a>
 
-### Legacy Linux environments · 1.0.2
+### Legacy Linux environments · 1.0.4 → 1.0.3 → 1.0.2
+
+- **1.0.4**: [EL8 signed TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz), see [installation and checksums](openketupamk-v1.0.4.md).
+- **1.0.3**: [DEB / TAR.GZ / RPM / RUN](openketupamk-kernel-legacy-v1.0.3.md), published in the primary 1.0.3 release.
+- **1.0.2**: original four-format links are preserved below. Those formats do not imply DEB/RPM/RUN availability for 1.0.4.
 
 For older userspaces such as Rocky/RHEL 8 and Ubuntu 20.04: **x86_64, glibc ≥ 2.28**. Choose one of four Linux application/runtime installer formats.
 
@@ -55,10 +60,11 @@ GitHub-generated Source code archives contain the tagged repository snapshot, no
 <details name="readme-language" open>
 <summary><strong>简体中文</strong></summary>
 
-当前预览版为 **KetupaMK 1.0.3**。已有工程环境可选择对应版本。
+当前预览版为 **KetupaMK 1.0.4**，包括 Windows、现代 Linux 和 EL8 兼容包。按版本从新到旧排列，历史环境继续保留。
 
 | 发行版本 | 状态 | Windows x64 | Linux x64 | Linux amd64 |
 | --- | --- | --- | --- | --- |
+| [KetupaMK 1.0.4](openketupamk-v1.0.4.md) | 预览版 · 当前 | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe) | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux-1.0.4-x64.tar.gz) | — |
 | [KetupaMK 1.0.3](openketupamk-v1.0.3.md) | 预览版 | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe) | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux-1.0.3-x64.tar.gz) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux_1.0.3_amd64.deb) |
 | [KetupaMK 1.0.2](openketupamk-v1.0.2.md) | 预发布 | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-1.0.2-Windows-x64-Setup.exe) | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux-1.0.2-x64.tar.gz) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.2/openketupa-ai-fabric-linux_1.0.2_amd64.deb) |
 | [KetupaMK 1.0.1](openketupamk-v1.0.1.md) | 预发布 | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/Ketupa-AI-Fabric-1.0.1-Windows-x64-Setup.exe) | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux-1.0.1-x64.tar.gz) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux_1.0.1_amd64.deb) |
@@ -68,7 +74,11 @@ GitHub-generated Source code archives contain the tagged repository snapshot, no
 
 <a id="legacy-linux-zh"></a>
 
-### 旧版 Linux 兼容环境 · 1.0.2
+### 旧系统 Linux 兼容环境 · 1.0.4 → 1.0.3 → 1.0.2
+
+- **1.0.4**：[EL8 签名 TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz)，见[安装与校验](openketupamk-v1.0.4.md)。
+- **1.0.3**：[DEB / TAR.GZ / RPM / RUN](openketupamk-kernel-legacy-v1.0.3.md)，均放在主 1.0.3 发行附件中。
+- **1.0.2**：保留下面的四格式原下载链接，不代表 1.0.4 也提供 DEB/RPM/RUN。
 
 适用于 Rocky/RHEL 8、Ubuntu 20.04 等较旧用户空间，要求 **x86_64、glibc ≥ 2.28**。四种格式任选一种，均为 Linux 应用与运行环境安装包。
 
