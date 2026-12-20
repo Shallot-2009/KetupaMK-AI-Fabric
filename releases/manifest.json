@@ -127,9 +127,11 @@
     },
     {
       "tag": "openketupamk-kernel-legacy-v1.0.2",
-      "name": "KetupaMK 1.0.2 · Legacy Linux / 旧版 Linux 兼容环境",
+      "name": "KetupaMK 1.0.2 · Archived legacy mirror",
       "prerelease": true,
       "distribution_kind": "linux-compatibility",
+      "visibility": "draft-archive",
+      "canonical_tag": "openketupamk-v1.0.2",
       "publication_date": "2026-11-18",
       "release_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-kernel-legacy-v1.0.2",
       "acceptance_summary": "releases/legacy-rocky8-20261120-acceptance.json",
@@ -168,7 +170,7 @@
     },
     {
       "tag": "openketupamk-v1.0.2",
-      "name": "KetupaMK 1.0.2 · Preview · Windows / Linux x64",
+      "name": "KetupaMK 1.0.2 · Windows / Linux / EL8",
       "prerelease": true,
       "original_published_at": "2026-11-12T06:10:33Z",
       "release_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.2",

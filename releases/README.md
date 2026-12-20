@@ -7,7 +7,7 @@
 <details name="readme-language">
 <summary><strong>English</strong></summary>
 
-This directory holds machine-readable records, not installer binaries. The 1.0.2 legacy mirror remains in the historical records; its four current download links are under the primary `openketupamk-v1.0.2` release.
+This directory holds machine-readable records, not installer binaries. The 1.0.2 legacy mirror is retained as a draft archive in GitHub and marked `draft-archive` in the manifest. Use `canonical_tag` for its four public downloads. Root SHA256SUMS lists the public filenames only.
 
 - [manifest.json](manifest.json): exact filenames, byte sizes, SHA-256 values, original publication times, and download URLs.
 - [1.0.4 refresh verification](clock-refresh-104.json): the seven current GitHub asset IDs and their verified digests.
@@ -21,7 +21,7 @@ For downloads and notes, use the [release index](../docs/releases/README.md). Pr
 <details name="readme-language" open>
 <summary><strong>简体中文</strong></summary>
 
-本目录保存机器可读的发行记录，不存放安装包二进制。1.0.2 旧内核镜像保留在历史记录中，其四个当前下载链接已归到 `openketupamk-v1.0.2` 主发行。
+本目录保存机器可读的发行记录，不存放安装包二进制。1.0.2 旧内核镜像在 GitHub 保留为草稿归档，清单中标记为 `draft-archive`；四个公开下载入口见 `canonical_tag`。根目录 SHA256SUMS 只列公开文件名。
 
 - [manifest.json](manifest.json)：准确文件名、字节数、SHA-256、原始发布时间与下载 URL。
 - [1.0.4 更新校验](clock-refresh-104.json)：当前七个 GitHub 附件的 ID 和已核验摘要。

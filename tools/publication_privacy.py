@@ -85,8 +85,14 @@ def verify_current_publication(root, require, git, language_sections, checksum_m
     current_releases = {r['tag']: r for r in manifest['releases']}
     require(len(current_releases) == len(manifest['releases']) and set(old_releases) == set(current_releases),
             'Unexpected release membership change')
-    require(all(row == current_releases[key] for key, row in old_releases.items() if key != CLOCK_TAG),
-            'An older release changed during the 1.0.4 refresh')
+    permitted_metadata = {
+        ARCHIVED_LEGACY_TAG: {'name': 'KetupaMK 1.0.2 · Archived legacy mirror',
+                              'visibility': 'draft-archive', 'canonical_tag': UNIFIED_102_TAG},
+        UNIFIED_102_TAG: {'name': 'KetupaMK 1.0.2 · Windows / Linux / EL8'},
+    }
+    require(all({**row, **permitted_metadata.get(key, {})} == current_releases[key]
+                for key, row in old_releases.items() if key != CLOCK_TAG),
+            'An older release or its archived mirror identity changed')
     require(current_releases[CLOCK_TAG]['assets'] == dated['packages'] and current_releases[CLOCK_TAG]['prerelease'],
             'Current 1.0.4 release does not match the verified preview refresh')
     observed = {}
@@ -123,7 +129,9 @@ def verify_current_publication(root, require, git, language_sections, checksum_m
             observed[key] = asset
     require(set(expected) <= set(observed) and len(observed) == 37,
             'Current catalog omits a public attachment')
-    require(checksum_map('SHA256SUMS') == {a['name']: a['sha256'] for a in observed.values()},
+    public_assets = {a['name']: a['sha256'] for (tag, _), a in observed.items()
+                     if tag != ARCHIVED_LEGACY_TAG}
+    require(len(public_assets) == 33 and checksum_map('SHA256SUMS') == public_assets,
             'Current SHA256SUMS disagrees with current attachments')
     mapping = json.loads((root / 'releases/tag-map.json').read_text('utf-8'))
     require(mapping == json.loads(git('show', PRE_CLOCK_PUBLICATION + ':releases/tag-map.json'))
@@ -136,6 +144,6 @@ def verify_current_publication(root, require, git, language_sections, checksum_m
     for name in ['README.md', 'README.zh-CN.md']:
         home = (root / name).read_text('utf-8')
         for key, asset in observed.items():
-            if key[0] in {'openketupamk-v1.0.3', CLOCK_TAG}:
+            if key[0] in {UNIFIED_102_TAG, 'openketupamk-v1.0.3', CLOCK_TAG}:
                 require(asset['download_url'] in home, 'Current installer missing from product README')
-    return len(observed)
+    return len(public_assets)
