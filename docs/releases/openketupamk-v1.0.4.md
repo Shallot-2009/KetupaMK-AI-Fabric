@@ -7,6 +7,8 @@
 
 **Preview.** Seven refreshed packages update initial online activation clock handling. Signed license end dates do not change. The Windows installer and payload were verified; full installed acceptance is pending.
 
+Complete online activation in the Ketupa client.
+
 <!-- current-assets:start -->
 | Environment | Format | Installer | Bytes |
 | --- | --- | --- | ---: |
@@ -41,6 +43,8 @@ d2f186752090253c13151546e405d5b80b4818fac4bb6c0aa1dd9306b0d8ee47  ketupa-ai-fabr
 <summary><strong>简体中文</strong></summary>
 
 **预览版。** 七个安装包均包含首次在线激活的时钟处理修复，不改变已有签名许可的截止时间。Windows 安装包和内部载荷已核验，完整实装验收待完成。
+
+在线激活请在 Ketupa 客户端内完成。
 
 <!-- current-assets:start -->
 | 环境 | 格式 | 安装包 | 字节数 |
