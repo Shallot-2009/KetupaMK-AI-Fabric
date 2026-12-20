@@ -22,7 +22,7 @@ STATE = {
     'historical-release': ('Historical release', '历史正式发行'),
     'historical-runtime': ('Historical Runtime', '历史独立 Runtime'),
     'historical-beta': ('Historical Beta', '历史 Beta'),
-    'draft-archive': ('Draft mirror; not a public download', '草稿镜像，不再单独提供公开下载'),
+    'draft-archive': ('Historical source; installers in parent release', '历史源码；安装包归入主发行页'),
     'source-archive': ('Source snapshot only', '仅源码快照'),
 }
 CHUNKS = re.compile(r'(<details name="readme-language"(?: open)?>\s*'
@@ -112,24 +112,29 @@ def source_links(tag):
 
 def tag_index(catalog, tags, lang):
     zh = lang == 'zh'
-    order = '产品版本由新到旧，其后是独立 Runtime 与 Beta。归档标签单列。' if zh else 'Product versions descend numerically, followed by standalone Runtime and Beta. Archived tags are separate.'
+    order = ('产品版本由新到旧，其后是独立 Runtime 与 Beta。兼容版历史标签列在所属版本下方。' if zh else
+             'Product versions descend numerically, followed by standalone Runtime and Beta. Historical compatibility tags appear under their parent version.')
     platform = 'GitHub 原生 Tags 页按平台规则排列；这里是手工维护的版本顺序。源码归档不是安装包。' if zh else 'GitHub orders its native Tags page independently; this is the maintained version order. Source snapshots are not installers.'
     heading = '| 标签 | 状态 | 固定提交 | 安装包 | 源码 |' if zh else '| Tag | Status | Pinned commit | Installers | Source |'
     table = [heading, '| --- | --- | --- | --- | --- |']
 
-    def row(tag, state, target):
+    def row(tag, state, target, child=False):
         commit = tags[tag]
-        return (f'| [`{tag}`]({BASE}/tree/{tag}) | {state_text(state, lang)} '
+        prefix = '↳ ' if child else ''
+        return (f'| {prefix}[`{tag}`]({BASE}/tree/{tag}) | {state_text(state, lang)} '
                 f'| [`{commit[:12]}`]({BASE}/commit/{commit}) | {target} | {source_links(tag)} |')
 
     for tag in catalog['public_order']:
         title_link = '发行页' if zh else 'Release'
-        table.append(row(tag, catalog['releases'][tag]['state'], f'[{title_link}]({BASE}/releases/tag/{tag})'))
-    table.extend(('', '### 历史归档' if zh else '### Archives', '', heading, '| --- | --- | --- | --- | --- |'))
-    for archive in catalog['archives']:
-        target = archive.get('canonical_tag')
-        href = f'[1.0.2]({BASE}/releases/tag/{target})' if target else '—'
-        table.append(row(archive['tag'], archive['state'], href))
+        release_link = f'[{title_link}]({BASE}/releases/tag/{tag})'
+        table.append(row(tag, catalog['releases'][tag]['state'], release_link))
+        for archive in catalog['archives']:
+            if archive.get('canonical_tag') == tag:
+                table.append(row(archive['tag'], archive['state'], release_link, child=True))
+    standalone = [archive for archive in catalog['archives'] if not archive.get('canonical_tag')]
+    if standalone:
+        table.extend(('', '### 独立历史归档' if zh else '### Standalone archives', '', heading, '| --- | --- | --- | --- | --- |'))
+        table.extend(row(archive['tag'], archive['state'], '—') for archive in standalone)
     return '\n'.join((order, '', platform, '', *table))
 
 
@@ -235,7 +240,12 @@ def github_notes(root):
                       f'[标签索引 / Tag index]({BASE}/blob/main/docs/releases/TAGS.md)',
                       '', '## 源码快照 / Source snapshots', '', source_links(tag) + ' · 源码快照不是安装包 / Not installers.'))
         if tag == 'openketupamk-v1.0.2':
-            parts.extend(('', '旧内核历史快照 / Original EL8 snapshot: ' + source_links(LEGACY_102)))
+            parts.extend(('', '### 1.0.2 旧内核归档 / EL8 compatibility archive', '',
+                          f'原标签 / Original tag: [`{LEGACY_102}`]({BASE}/tree/{LEGACY_102})', '',
+                          f'[旧内核说明 / EL8 notes]({BASE}/blob/main/docs/releases/{LEGACY_102}.md) · '
+                          f'源码快照 / Source: {source_links(LEGACY_102)}', '',
+                          '旧内核的 4 个安装包在上方「旧系统 Linux / EL8 x64」一行。 / '
+                          'The four EL8 installers are in the EL8 x64 row above.'))
         rows.append({'tag': tag, 'title': title(item['label'], release['assets']), 'prerelease': release['prerelease'],
                      'body': '\n'.join(parts) + '\n'})
     return rows
