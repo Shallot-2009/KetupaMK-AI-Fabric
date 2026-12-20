@@ -7,6 +7,7 @@ from functools import lru_cache
 import hashlib
 import json
 import re
+from render_release_docs import load as load_catalog, title as release_title
 
 HISTORY_MAP_SHA256 = '4b1bf1887f970e4419da40ebcb02f69dd0fb9ef608b99c90746acdd7cf29c007'
 PUBLICATION_REVISION_SHA256 = '9ce3440e01c4e74bb634a654feb6054ff640fb3e993e3ba4cd4e67702cb82921'
@@ -85,16 +86,20 @@ def verify_current_publication(root, require, git, language_sections, checksum_m
     current_releases = {r['tag']: r for r in manifest['releases']}
     require(len(current_releases) == len(manifest['releases']) and set(old_releases) == set(current_releases),
             'Unexpected release membership change')
+    editorial, _, _, _ = load_catalog(root)
     permitted_metadata = {
         ARCHIVED_LEGACY_TAG: {'name': 'KetupaMK 1.0.2 · Archived legacy mirror',
                               'visibility': 'draft-archive', 'canonical_tag': UNIFIED_102_TAG},
-        UNIFIED_102_TAG: {'name': 'KetupaMK 1.0.2 · Windows / Linux / EL8'},
     }
+    for tag in editorial['public_order']:
+        permitted_metadata[tag] = {'name': release_title(editorial['releases'][tag]['label'], current_releases[tag]['assets'])}
     require(all({**row, **permitted_metadata.get(key, {})} == current_releases[key]
                 for key, row in old_releases.items() if key != CLOCK_TAG),
             'An older release or its archived mirror identity changed')
     require(current_releases[CLOCK_TAG]['assets'] == dated['packages'] and current_releases[CLOCK_TAG]['prerelease'],
             'Current 1.0.4 release does not match the verified preview refresh')
+    require(all(current_releases[tag]['name'] == permitted_metadata[tag]['name'] for tag in editorial['public_order']),
+            'Release titles do not match the catalog presentation')
     observed = {}
     for release in manifest['releases']:
         tag = release['tag']

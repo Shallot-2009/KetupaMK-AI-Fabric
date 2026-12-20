@@ -9,13 +9,13 @@
 
 ## Select and download
 
-Use the [download table](../../README.md#downloads-en) to select a version and platform. Click a format link to download the actual installer. Standard Linux TAR.GZ/DEB and compatibility Linux RPM/DEB/RUN/TAR.GZ are alternative formats within their respective distributions. Runtime 1.0.0 is a separate distribution; 1.0.2, 1.0.1, and Beta retain their pre-release status.
+Use the [release index](../releases/README.md) to select a version and a suitable installer. For the [current 1.0.4 preview](../releases/openketupamk-v1.0.4.md), choose Windows EXE, an Ubuntu standard build or an EL8-compatible build. Choose one format and do not mix standard and EL8 in one installation. Runtime 1.0.0 is independent of product 1.0.0. Source ZIP/TAR.GZ snapshots are not installers.
 
 Use the checksums from the selected release guide. [Download and verification index](../releases/README.md)
 
 ## Verify the download
 
-For 1.0.3, use the checksums on the [1.0.3 download guide](../releases/openketupamk-v1.0.3.md).
+Use the selected version's checksum block or the public [SHA256SUMS](../../SHA256SUMS). Check the exact filename, not just its extension.
 
 On Linux, with the downloaded installer and checksum list in the same directory:
 
@@ -111,13 +111,13 @@ Include the product version, operating system, package filename, checksum result
 
 ## 选择并下载
 
-在[下载表](../../README.zh-CN.md#downloads-zh)中选择版本和平台，点击格式链接直接下载安装包。标准 Linux 的 TAR.GZ/DEB 与兼容 Linux 的 RPM/DEB/RUN/TAR.GZ 分别在各自发行组内任选一种。Runtime 1.0.0 为独立发行组；1.0.2、1.0.1 与 Beta 保留预发布状态。
+从[发行索引](../releases/README.md)选择版本和安装包。[当前 1.0.4 预览版](../releases/openketupamk-v1.0.4.md)提供 Windows EXE、Ubuntu 标准 Linux 和 EL8 兼容构建。每次安装选一种格式，标准与 EL8 不混装。Runtime 1.0.0 独立于产品 1.0.0；源码 ZIP/TAR.GZ 不是安装包。
 
 使用所选发行说明提供的校验值。[下载与校验索引](../releases/README.md)
 
 ## 校验下载
 
-1.0.3 安装包的校验值见 [1.0.3 下载说明](../releases/openketupamk-v1.0.3.md)。
+使用所选版本的校验区或公开的 [SHA256SUMS](../../SHA256SUMS)，按准确文件名核对，不只看扩展名。
 
 Linux 下，在安装包与校验清单所在目录执行：
 

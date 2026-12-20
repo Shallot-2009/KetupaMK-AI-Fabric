@@ -10,11 +10,11 @@
 **Pre-release** · Windows / Linux x64 · Tag: `openketupamk-v1.0.1`
 
 <!-- current-assets:start -->
-| Installer | Bytes |
-| --- | --- |
-| [Ketupa-AI-Fabric-1.0.1-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/Ketupa-AI-Fabric-1.0.1-Windows-x64-Setup.exe) | 281,998,576 |
-| [ketupa-ai-fabric-linux_1.0.1_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux_1.0.1_amd64.deb) | 173,148,458 |
-| [ketupa-ai-fabric-linux-1.0.1-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux-1.0.1-x64.tar.gz) | 173,252,347 |
+| Environment | Format | Installer | Bytes |
+| --- | --- | --- | ---: |
+| Windows x64 | EXE | [Ketupa-AI-Fabric-1.0.1-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/Ketupa-AI-Fabric-1.0.1-Windows-x64-Setup.exe) | 281,998,576 |
+| Linux x64 · standard | DEB | [ketupa-ai-fabric-linux_1.0.1_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux_1.0.1_amd64.deb) | 173,148,458 |
+| Linux x64 · standard | TAR.GZ | [ketupa-ai-fabric-linux-1.0.1-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux-1.0.1-x64.tar.gz) | 173,252,347 |
 <!-- current-assets:end -->
 
 Linux TAR.GZ and DEB are alternative formats. [Installation](../installation/README.md) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.1) · [Test entitlements](../../licenses/README.md).
@@ -43,11 +43,11 @@ Use the guide included with your installer and confirm that your system, EDA too
 **预发布** · Windows / Linux x64 · 标签：`openketupamk-v1.0.1`
 
 <!-- current-assets:start -->
-| 安装包 | 字节数 |
-| --- | --- |
-| [Ketupa-AI-Fabric-1.0.1-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/Ketupa-AI-Fabric-1.0.1-Windows-x64-Setup.exe) | 281,998,576 |
-| [ketupa-ai-fabric-linux_1.0.1_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux_1.0.1_amd64.deb) | 173,148,458 |
-| [ketupa-ai-fabric-linux-1.0.1-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux-1.0.1-x64.tar.gz) | 173,252,347 |
+| 环境 | 格式 | 安装包 | 字节数 |
+| --- | --- | --- | ---: |
+| Windows x64 | EXE | [Ketupa-AI-Fabric-1.0.1-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/Ketupa-AI-Fabric-1.0.1-Windows-x64-Setup.exe) | 281,998,576 |
+| Linux x64 · 标准版 | DEB | [ketupa-ai-fabric-linux_1.0.1_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux_1.0.1_amd64.deb) | 173,148,458 |
+| Linux x64 · 标准版 | TAR.GZ | [ketupa-ai-fabric-linux-1.0.1-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.1/ketupa-ai-fabric-linux-1.0.1-x64.tar.gz) | 173,252,347 |
 <!-- current-assets:end -->
 
 Linux 的 TAR.GZ 与 DEB 二选一。[安装说明](../installation/README.md) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.1) · [测试授权](../../licenses/README.md)。

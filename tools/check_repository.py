@@ -15,6 +15,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 from publication_privacy import resolved_ref, verify_current_publication
+from render_release_docs import verify as verify_release_docs
 HISTORICAL_RELEASE_SNAPSHOT = '7b09ba6ac87a80b62b7eef65d5c5136bb297e2ec'
 PRIVACY_SOURCE_MANIFEST_SHA256 = 'f886c196c9bb0868f2b3cc5bae297d8945633e42423231f31b2f0696785f0be1'
 FOUNDATION_COMMIT = 'b5f44c111fef3d32b5cdeb3c18d4af40e5c81306'
@@ -428,6 +429,7 @@ def main():
         'public_entitlements_verified': verify_licenses(all_files),
         'historical_installer_assets_preserved': verify_releases(),
         'current_installer_assets_verified': verify_current_publication(ROOT, require, git, language_sections, checksum_map),
+        'generated_release_documents_verified': verify_release_docs(ROOT),
         'third_party_files_verified': verify_third_party(),
     }
     result['markdown_links_verified'], result['same_page_bilingual_documents_verified'] = verify_markdown(all_files)

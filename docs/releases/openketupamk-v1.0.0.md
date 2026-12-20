@@ -10,11 +10,11 @@
 **Historical release** · Windows / Linux x64 · Tag: `openketupamk-v1.0.0`
 
 <!-- current-assets:start -->
-| Installer | Bytes |
-| --- | --- |
-| [openketupa-1.0.0-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-Windows-x64-Setup.exe) | 249,535,202 |
-| [openketupa-1.0.0-linux-amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-linux-amd64.deb) | 406,197,362 |
-| [openketupa-1.0.0-Linux-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-Linux-x64.tar.gz) | 406,318,440 |
+| Environment | Format | Installer | Bytes |
+| --- | --- | --- | ---: |
+| Windows x64 | EXE | [openketupa-1.0.0-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-Windows-x64-Setup.exe) | 249,535,202 |
+| Linux x64 · standard | DEB | [openketupa-1.0.0-linux-amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-linux-amd64.deb) | 406,197,362 |
+| Linux x64 · standard | TAR.GZ | [openketupa-1.0.0-Linux-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-Linux-x64.tar.gz) | 406,318,440 |
 <!-- current-assets:end -->
 
 Linux TAR.GZ and DEB are alternative formats. [Installation](../installation/README.md) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.0) · [Test entitlements](../../licenses/README.md).
@@ -43,11 +43,11 @@ f4e9329a2c93983bd3f8451f8cdc40879166932a67065782081399e2b1c1f5c2  openketupa-1.0
 **历史正式发行** · Windows / Linux x64 · 标签：`openketupamk-v1.0.0`
 
 <!-- current-assets:start -->
-| 安装包 | 字节数 |
-| --- | --- |
-| [openketupa-1.0.0-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-Windows-x64-Setup.exe) | 249,535,202 |
-| [openketupa-1.0.0-linux-amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-linux-amd64.deb) | 406,197,362 |
-| [openketupa-1.0.0-Linux-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-Linux-x64.tar.gz) | 406,318,440 |
+| 环境 | 格式 | 安装包 | 字节数 |
+| --- | --- | --- | ---: |
+| Windows x64 | EXE | [openketupa-1.0.0-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-Windows-x64-Setup.exe) | 249,535,202 |
+| Linux x64 · 标准版 | DEB | [openketupa-1.0.0-linux-amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-linux-amd64.deb) | 406,197,362 |
+| Linux x64 · 标准版 | TAR.GZ | [openketupa-1.0.0-Linux-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.0/openketupa-1.0.0-Linux-x64.tar.gz) | 406,318,440 |
 <!-- current-assets:end -->
 
 Linux 的 TAR.GZ 与 DEB 二选一。[安装说明](../installation/README.md) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.0) · [测试授权](../../licenses/README.md)。

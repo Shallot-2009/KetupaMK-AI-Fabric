@@ -13,7 +13,7 @@ KetupaMK is oriented toward analog IC, channel algorithms, advanced packaging, I
 
 ## What it can do
 
-The current 1.0.3 preview provides PCB, package, and cascade CIR workflows, Touchstone conversion, DDR reports, and Skill/Agent/MCP input preparation. The detailed capabilities below are documented for 1.0.2 and should be checked against the installed version and [1.0.3 release guide](../releases/openketupamk-v1.0.3.md).
+The [1.0.4 preview guide](../releases/openketupamk-v1.0.4.md) documents current installer coverage. The engineering details below were documented for 1.0.2; check the [version index](../releases/README.md) and your actual installation before applying those details to another version.
 
 | Capability | Scope and required inputs |
 | --- | --- |
@@ -69,7 +69,7 @@ KetupaMK 面向模拟 IC、信道算法、先进封装、Interposer 与 SI/PI �
 
 ## 能做什么
 
-当前 1.0.3 预览版提供 PCB、封装、级联 CIR 工作流，以及 Touchstone 转换、DDR 报告和 Skill/Agent/MCP 输入准备。下表详细功能依据 1.0.2 文档，使用时应与已安装版本和 [1.0.3 发行说明](../releases/openketupamk-v1.0.3.md)核对。
+当前安装包和验证范围见 [1.0.4 预览版说明](../releases/openketupamk-v1.0.4.md)。下文工程功能细节以 1.0.2 文档为依据；用于其他版本前，请对照[版本索引](../releases/README.md)和实际安装结果。
 
 | 功能 | 范围与输入要求 |
 | --- | --- |

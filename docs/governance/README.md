@@ -12,7 +12,7 @@
 | Reference | Role | Update rule |
 | --- | --- | --- |
 | `main` | Current product documentation, distribution index, manifests, and preservation checks | Review changes and pass repository checks; ordinary forward commits |
-| `legacy-v0.0.3` | Original foundational project root | Preserve target `b5f44c111fef3d32b5cdeb3c18d4af40e5c81306` |
+| `legacy-v0.0.3` | Preserved foundational project root | Keep the verified [tag target](../releases/TAGS.md); original-source hash correspondence is recorded separately |
 | `openketupamk-v*` | Product release snapshots | Published targets remain fixed |
 | `openketupamk-runtime-v*` | Runtime release snapshots | Published targets remain fixed |
 | `openketupamk-kernel-legacy-v*` | Legacy Linux application/runtime compatibility snapshots | Published targets remain fixed |
@@ -28,14 +28,18 @@ Repository rules protect `main` against deletion and force pushes, and the found
 
 ## Publish a product version
 
-1. Identify the version, supported platforms, feature scope, legal licensor, and entitlement scope. New product tags use `openketupamk-vX.Y.Z`; preview candidates may use `-rc.N`. Runtime uses `openketupamk-runtime-vX.Y.Z`; legacy Linux compatibility builds use `openketupamk-kernel-legacy-vX.Y.Z`. A compatibility flavour has its own release, assets and test scope.
-2. Build and validate the actual installers, recording build inputs, dependency inventory, applicable notices/source, platform compatibility, and acceptance evidence. Complete the [commercial delivery requirements](REVIEW.md) before making production claims.
-3. Record filenames, sizes, SHA-256 values, and immutable tag targets in the release manifests. Provide English and Chinese notes on the same page and exact direct-download URLs.
-4. Run `python3 tools/check_repository.py` from the repository root. Review entitlement publication separately; only explicitly designated public test files belong under `licenses/`.
-5. Publish assets to GitHub Releases. Keep previews marked as pre-releases. Use a new version for functional changes. Never silently replace assets or retarget published tags.
-6. Verify every download URL and asset digest after upload. Update the current README and documentation index. A documentation-only commit does not create a product release or change a historical tag.
+1. Define the version, platform/ABI coverage, entitlement scope and acceptance criteria. Use `openketupamk-vX.Y.Z` for the product; reserve `openketupamk-runtime-vX.Y.Z` for an independently distributed Runtime. Preserve old `kernel-legacy` tags, but publish standard and EL8-compatible packages together under the primary product release.
+2. Build on the relevant platforms. Keep build identity, dependency inventory, corresponding source and notices, signatures, and acceptance evidence. Verify an actual install/upgrade where claimed. Review [commercial delivery requirements](REVIEW.md) before making production claims.
+3. Stage only verified installers on a GitHub draft. In the human-facing table use Windows EXE → standard Linux DEB/TAR.GZ → EL8 RPM/DEB/TAR.GZ/RUN, omitting unavailable formats. Source archives are a separate section. Do not add private keys, operator credentials or customer entitlements.
+4. Record exact filenames, bytes, SHA-256 and GitHub asset IDs in the manifest. Keep the immutable tag commit in the tag map and the intended display order/status in the catalog. Run `python3 tools/render_release_docs.py --write` and `python3 tools/check_repository.py`. Review the English/Chinese guides and GitHub note preview.
+5. Publish with the correct status and existing version tag intact. After publishing, compare live asset digests, test every direct download and confirm the docs commit on `main`. Use a new version or explicit revision for a functional change; never silently replace an installer or move a published tag.
+6. For archival, verify any canonical replacement is byte-identical before hiding a redundant release. Retain source tags, asset provenance and prior checksums. A documentation-only change does not create or change any tag.
 
 Public release guides describe downloads, supported systems, features, and how to install. Keep engineering logs and test records in the private maintenance workspace.
+
+## Documentation ownership
+
+Use the [directory map](../PROJECT_MAP.md) before adding a file. Root READMEs are language-specific entry points; guides in `docs/` keep English and Chinese together. Use one page per release and keep platform limits in its own section. Change generated download/checksum blocks through the manifest and catalog. Corrections to archived documents belong in current navigation or explanatory notes; keep original snapshots and legal texts byte-for-byte.
 
 ## Legal and operational records
 
@@ -59,7 +63,7 @@ Platform references: [GitHub licensing](https://docs.github.com/en/repositories/
 | 引用 | 职责 | 更新规则 |
 | --- | --- | --- |
 | `main` | 当前产品文档、发行导航、清单与保全检查 | 审核变更并通过仓库检查，使用普通前向提交 |
-| `legacy-v0.0.3` | 基础项目的原始根目录 | 固定指向 `b5f44c111fef3d32b5cdeb3c18d4af40e5c81306` |
+| `legacy-v0.0.3` | 保全的基础项目根目录 | 保留已核对的[标签指向](../releases/TAGS.md)，原始来源哈希对应关系另行存档 |
 | `openketupamk-v*` | 产品发行快照 | 已发布标签固定指向原提交 |
 | `openketupamk-runtime-v*` | Runtime 发行快照 | 已发布标签固定指向原提交 |
 | `openketupamk-kernel-legacy-v*` | 旧版 Linux 应用/运行环境兼容快照 | 已发布标签固定指向原提交 |
@@ -75,14 +79,18 @@ Platform references: [GitHub licensing](https://docs.github.com/en/repositories/
 
 ## 发布产品版本
 
-1. 确定版本、支持平台、功能范围、法律许可主体和授权范围。新产品标签采用 `openketupamk-vX.Y.Z`，候选预览可使用 `-rc.N`；Runtime 采用 `openketupamk-runtime-vX.Y.Z`，旧版 Linux 兼容构建采用 `openketupamk-kernel-legacy-vX.Y.Z`，独立记录发行组、附件和测试范围。
-2. 构建并验证实际安装包，记录构建输入、组件清单、适用声明/源码、平台兼容性与验收依据。宣称生产适用前应完成[商业交付要求](REVIEW.md)。
-3. 在发行清单中记录文件名、大小、SHA-256 和固定标签指向，提供同页中英文说明与准确的直接下载 URL。
-4. 在根目录运行 `python3 tools/check_repository.py`。授权文件另行审核发布范围，`licenses/` 仅保存明确指定的公开测试文件。
-5. 将附件发布到 GitHub Releases，预览版继续标记为 pre-release。功能修改使用新版本。不得静默替换附件或移动已发布标签。
-6. 上传后逐项验证下载 URL 与哈希，更新主页和文档索引。纯文档提交不产生产品版本，也不修改历史标签。
+1. 确定版本、平台与 ABI、授权范围和验收标准。产品标签采用 `openketupamk-vX.Y.Z`；独立 Runtime 使用 `openketupamk-runtime-vX.Y.Z`。保留已有 `kernel-legacy` 历史标签，标准版和 EL8 安装包统一放到对应产品版本的主发行页。
+2. 在相应环境构建安装包，保全构建记录、依赖清单、对应源码与声明、签名及验收依据。声明支持实装或升级前要实际验证；商用前完成[商业交付审查](REVIEW.md)。
+3. 在 GitHub 草稿中暂存通过核验的包。下载按 Windows EXE → 标准 Linux DEB/TAR.GZ → EL8 RPM/DEB/TAR.GZ/RUN 排列，缺失格式不列出。源码快照单列，不夹带私钥、管理员凭据或客户 LIC。
+4. 清单记录准确文件名、大小、SHA-256 和 GitHub 附件 ID；标签映射记录固定提交；展示目录记录版本顺序和状态。运行 `python3 tools/render_release_docs.py --write` 和 `python3 tools/check_repository.py`，检查中英文说明与 GitHub 发行页预览。
+5. 按实际状态发布，例如预览版保持 pre-release。上线后对照实际附件哈希、逐一验证直链，检查文档提交已同步到 `main`。功能改动使用新版本或明确修订，不静默换包，不移动旧标签。
+6. 整理历史镜像前先核对主版本副本逐字节相同，再隐藏重复入口；保留源码标签、来源记录与原摘要。纯文档修改不新增或改动标签。
 
 公开发行说明提供下载入口、适用系统、功能范围和安装方法。工程日志和测试记录保存在内部维护工作区。
+
+## Markdown 文档归属
+
+新增文档前先查[目录地图](../PROJECT_MAP.md)。根目录中英文 README 分开，`docs/` 内维护指南同页双语。每个发行只设一个主说明，平台限制分栏写清楚。生成的下载表和校验区通过清单与展示目录更新；如需纠正旧文，应写在现行导航或解释页，原始归档和法律文本保持原字节。
 
 ## 法律与运营记录
 

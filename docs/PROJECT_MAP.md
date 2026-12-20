@@ -5,16 +5,16 @@
 <details name="readme-language">
 <summary><strong>English</strong></summary>
 
-This repository holds public installers, guides, license materials, and the original project archive. The current product implementation is distributed in release installers.
+This checkout holds documentation, manifests, the designated public client license and preserved project records. Product installer binaries are attached to GitHub Releases, not stored in the working tree.
 
 | Location | Responsibility | Start here |
 | --- | --- | --- |
 | Root README files | English/Chinese product entry points | [English](../README.md), [Chinese](../README.zh-CN.md) |
 | `docs/product/` | Engineering domains and version-specific capability boundaries | [Domains](product/DOMAINS.md), [capabilities](product/README.md) |
 | `docs/installation/` | Platform selection, installation and verification | [Installation](installation/README.md) |
-| `docs/releases/` | Version notes, exact downloads and checksums | [Releases](releases/README.md) |
-| `releases/` | Installer inventories and download checksums | [Metadata guide](../releases/README.md) |
-| `licenses/` | Maintainer-published test entitlements and usage instructions | [Test LIC guide](../licenses/README.md) |
+| `docs/releases/` | Version notes, exact downloads, tag order and source snapshots | [Downloads](releases/README.md), [tags and archives](releases/TAGS.md) |
+| `releases/` | Editorial catalog, installer manifest, tag map and prior evidence | [Metadata guide](../releases/README.md) |
+| `licenses/` | Single designated public client LIC, verification and activation | [Client LIC guide](../licenses/README.md) |
 | `history/` | Preserved v0.0.3 foundation and original project records | [Foundation](../history/README.md) |
 | `third-party/` | Component notices, licenses and corresponding source archives | [Third-party guide](../third-party/README.md) |
 | `docs/governance/`, `docs/provenance/` | Publishing rules and source records | [Policy](governance/README.md), [records](provenance/README.md) |
@@ -36,16 +36,16 @@ Do not move customer projects, private entitlements, activation records, signing
 <details name="readme-language" open>
 <summary><strong>简体中文</strong></summary>
 
-本仓库提供公开安装包、使用指南、许可资料及原始项目归档。现行产品实现随 Release 安装包分发。
+本地仓库保存使用说明、发行清单、指定公开的客户端 LIC 和项目历史。安装包作为 GitHub Releases 附件，不放进 Git 工作树。
 
 | 位置 | 职责 | 阅读入口 |
 | --- | --- | --- |
 | 根目录 README | 中英文产品主页 | [英文](../README.md)、[中文](../README.zh-CN.md) |
 | `docs/product/` | 技术方向、各版本能力与范围 | [技术方向](product/DOMAINS.md)、[产品功能](product/README.md) |
 | `docs/installation/` | 平台选择、安装和检查 | [安装说明](installation/README.md) |
-| `docs/releases/` | 版本说明、准确下载链接和校验值 | [发行索引](releases/README.md) |
-| `releases/` | 安装包清单与下载校验值 | [元数据说明](../releases/README.md) |
-| `licenses/` | 维护者公开的测试授权及使用说明 | [测试 LIC 说明](../licenses/README.md) |
+| `docs/releases/` | 版本说明、准确下载链接、标签顺序及源码快照 | [发行索引](releases/README.md)、[标签与归档](releases/TAGS.md) |
+| `releases/` | 展示目录、安装包清单、标签映射与历史证据 | [元数据说明](../releases/README.md) |
+| `licenses/` | 唯一公开客户端 LIC、校验与激活 | [客户端 LIC 说明](../licenses/README.md) |
 | `history/` | 保全的 v0.0.3 基础项目与历史依据 | [基础项目](../history/README.md) |
 | `third-party/` | 第三方声明、许可与对应源码 | [第三方说明](../third-party/README.md) |
 | `docs/governance/`、`docs/provenance/` | 发布规范与来源记录 | [维护规范](governance/README.md)、[来源记录](provenance/README.md) |

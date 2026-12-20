@@ -10,6 +10,8 @@
 This directory holds machine-readable records, not installer binaries. The 1.0.2 legacy mirror is retained as a draft archive in GitHub and marked `draft-archive` in the manifest. Use `canonical_tag` for its four public downloads. Root SHA256SUMS lists the public filenames only.
 
 - [manifest.json](manifest.json): exact filenames, byte sizes, SHA-256 values, original publication times, and download URLs.
+- [catalog.json](catalog.json): maintained display order, release status, bilingual summaries and archive routing. Used to generate the public [download index](../docs/releases/README.md) and [tag index](../docs/releases/TAGS.md).
+- [github-notes.json](github-notes.json): generated bilingual release titles and notes used by the notes-only synchronization tool.
 - [1.0.4 refresh verification](clock-refresh-104.json): the seven current GitHub asset IDs and their verified digests.
 - [tag-map.json](tag-map.json): historical tags and their exact commit targets; new release targets are appended without moving existing tags.
 - [Root SHA256SUMS](../SHA256SUMS): installer checksums for command-line verification.
@@ -24,6 +26,8 @@ For downloads and notes, use the [release index](../docs/releases/README.md). Pr
 本目录保存机器可读的发行记录，不存放安装包二进制。1.0.2 旧内核镜像在 GitHub 保留为草稿归档，清单中标记为 `draft-archive`；四个公开下载入口见 `canonical_tag`。根目录 SHA256SUMS 只列公开文件名。
 
 - [manifest.json](manifest.json)：准确文件名、字节数、SHA-256、原始发布时间与下载 URL。
+- [catalog.json](catalog.json)：版本展示顺序、发行状态、双语摘要与归档映射，用于生成[下载索引](../docs/releases/README.md)与[标签索引](../docs/releases/TAGS.md)。
+- [github-notes.json](github-notes.json)：生成的 GitHub 中英文发行标题与正文，供只同步说明的工具使用。
 - [1.0.4 更新校验](clock-refresh-104.json)：当前七个 GitHub 附件的 ID 和已核验摘要。
 - [tag-map.json](tag-map.json)：历史标签及准确提交指向；新发行只追加记录，不移动已有标签。
 - [根目录 SHA256SUMS](../SHA256SUMS)：供命令行验证的安装包校验值。

@@ -13,15 +13,17 @@ KetupaMK provides CIR workflows for PCB, package, and cascade projects, Touchsto
 
 ## Downloads
 
-| Platform | Format | Bytes |
-| --- | --- | --- |
-| Windows x64 | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe) | 415,121,662 |
-| Linux x86_64 | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux_1.0.3_amd64.deb) | 347,827,804 |
-| Linux x86_64 | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux-1.0.3-x64.tar.gz) | 348,038,193 |
-| Linux EL8 x86_64 | [RPM](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-1.x86_64.rpm) | 346,142,560 |
-| Linux EL8 x86_64 | [RUN](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-x64.run) | 343,744,171 |
-| Linux EL8 x86_64 | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-x64.tar.gz) | 343,743,211 |
-| Linux EL8 x86_64 | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy_1.0.3_amd64.deb) | 346,527,362 |
+<!-- current-assets:start -->
+| Environment | Format | Installer | Bytes |
+| --- | --- | --- | ---: |
+| Windows x64 | EXE | [Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe) | 415,121,713 |
+| Linux x64 · standard | DEB | [ketupa-ai-fabric-linux_1.0.3_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux_1.0.3_amd64.deb) | 343,121,768 |
+| Linux x64 · standard | TAR.GZ | [ketupa-ai-fabric-linux-1.0.3-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux-1.0.3-x64.tar.gz) | 343,306,611 |
+| Linux x64 · EL8-compatible | RPM | [ketupa-ai-fabric-kernel-legacy-1.0.3-1.x86_64.rpm](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-1.x86_64.rpm) | 346,142,560 |
+| Linux x64 · EL8-compatible | DEB | [ketupa-ai-fabric-kernel-legacy_1.0.3_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy_1.0.3_amd64.deb) | 346,527,362 |
+| Linux x64 · EL8-compatible | TAR.GZ | [ketupa-ai-fabric-kernel-legacy-1.0.3-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-x64.tar.gz) | 343,743,211 |
+| Linux x64 · EL8-compatible | RUN | [ketupa-ai-fabric-kernel-legacy-1.0.3-x64.run](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-x64.run) | 343,744,171 |
+<!-- current-assets:end -->
 
 Choose one Linux format. Standard Linux packages require x86_64 and glibc 2.34 or later. For older Linux systems, see the [Legacy Linux environment](openketupamk-kernel-legacy-v1.0.3.md).
 
@@ -38,9 +40,9 @@ b7e64ed111e7fde9a582dce89340a957aee0552d52ce9f7d256a074c35d320f3  Ketupa-AI-Fabr
 7dca77ddeb7b93ab21b08324d5e64f2c3be4b2e20f4b246479fe737f1ce2ec80  ketupa-ai-fabric-linux_1.0.3_amd64.deb
 4e5957dc8ef78963db1459c8db484e785c2f23f7b07962721b84e2523be38f30  ketupa-ai-fabric-linux-1.0.3-x64.tar.gz
 6d433003b615b2aef29fb38c4ada74d3e698e826bcfd8a6510fda43a55a59130  ketupa-ai-fabric-kernel-legacy-1.0.3-1.x86_64.rpm
-0312182341610e80f809d1bef1b527384a94026cd3463768ab77b33b3b32c2cb  ketupa-ai-fabric-kernel-legacy-1.0.3-x64.run
-50faf93ed1564afa9379618f6c6bb52519f7e2531092c2440a514edb2700b68b  ketupa-ai-fabric-kernel-legacy-1.0.3-x64.tar.gz
 3551d8cfae2b743a36a36ca6d474eb4147a8623fe9f8d1b76cc74758727c5988  ketupa-ai-fabric-kernel-legacy_1.0.3_amd64.deb
+50faf93ed1564afa9379618f6c6bb52519f7e2531092c2440a514edb2700b68b  ketupa-ai-fabric-kernel-legacy-1.0.3-x64.tar.gz
+0312182341610e80f809d1bef1b527384a94026cd3463768ab77b33b3b32c2cb  ketupa-ai-fabric-kernel-legacy-1.0.3-x64.run
 ```
 
 </details>
@@ -54,15 +56,17 @@ KetupaMK 提供 CIR 驱动的 PCB、封装与级联工程流程，以及 Touchst
 
 ## 安装包下载
 
-| 平台 | 格式 | 字节数 |
-| --- | --- | --- |
-| Windows x64 | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe) | 415,121,662 |
-| Linux x86_64 | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux_1.0.3_amd64.deb) | 347,827,804 |
-| Linux x86_64 | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux-1.0.3-x64.tar.gz) | 348,038,193 |
-| Linux EL8 x86_64 | [RPM](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-1.x86_64.rpm) | 346,142,560 |
-| Linux EL8 x86_64 | [RUN](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-x64.run) | 343,744,171 |
-| Linux EL8 x86_64 | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-x64.tar.gz) | 343,743,211 |
-| Linux EL8 x86_64 | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy_1.0.3_amd64.deb) | 346,527,362 |
+<!-- current-assets:start -->
+| 环境 | 格式 | 安装包 | 字节数 |
+| --- | --- | --- | ---: |
+| Windows x64 | EXE | [Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/Ketupa-AI-Fabric-1.0.3-Windows-x64-Setup.exe) | 415,121,713 |
+| Linux x64 · 标准版 | DEB | [ketupa-ai-fabric-linux_1.0.3_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux_1.0.3_amd64.deb) | 343,121,768 |
+| Linux x64 · 标准版 | TAR.GZ | [ketupa-ai-fabric-linux-1.0.3-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-linux-1.0.3-x64.tar.gz) | 343,306,611 |
+| Linux x64 · EL8 旧内核 | RPM | [ketupa-ai-fabric-kernel-legacy-1.0.3-1.x86_64.rpm](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-1.x86_64.rpm) | 346,142,560 |
+| Linux x64 · EL8 旧内核 | DEB | [ketupa-ai-fabric-kernel-legacy_1.0.3_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy_1.0.3_amd64.deb) | 346,527,362 |
+| Linux x64 · EL8 旧内核 | TAR.GZ | [ketupa-ai-fabric-kernel-legacy-1.0.3-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-x64.tar.gz) | 343,743,211 |
+| Linux x64 · EL8 旧内核 | RUN | [ketupa-ai-fabric-kernel-legacy-1.0.3-x64.run](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.3/ketupa-ai-fabric-kernel-legacy-1.0.3-x64.run) | 343,744,171 |
+<!-- current-assets:end -->
 
 Linux 任选一种格式。标准 Linux 安装包要求 x86_64 和 glibc 2.34 或以上。较旧系统可参阅[旧版 Linux 兼容环境](openketupamk-kernel-legacy-v1.0.3.md)。
 
@@ -79,9 +83,9 @@ b7e64ed111e7fde9a582dce89340a957aee0552d52ce9f7d256a074c35d320f3  Ketupa-AI-Fabr
 7dca77ddeb7b93ab21b08324d5e64f2c3be4b2e20f4b246479fe737f1ce2ec80  ketupa-ai-fabric-linux_1.0.3_amd64.deb
 4e5957dc8ef78963db1459c8db484e785c2f23f7b07962721b84e2523be38f30  ketupa-ai-fabric-linux-1.0.3-x64.tar.gz
 6d433003b615b2aef29fb38c4ada74d3e698e826bcfd8a6510fda43a55a59130  ketupa-ai-fabric-kernel-legacy-1.0.3-1.x86_64.rpm
-0312182341610e80f809d1bef1b527384a94026cd3463768ab77b33b3b32c2cb  ketupa-ai-fabric-kernel-legacy-1.0.3-x64.run
-50faf93ed1564afa9379618f6c6bb52519f7e2531092c2440a514edb2700b68b  ketupa-ai-fabric-kernel-legacy-1.0.3-x64.tar.gz
 3551d8cfae2b743a36a36ca6d474eb4147a8623fe9f8d1b76cc74758727c5988  ketupa-ai-fabric-kernel-legacy_1.0.3_amd64.deb
+50faf93ed1564afa9379618f6c6bb52519f7e2531092c2440a514edb2700b68b  ketupa-ai-fabric-kernel-legacy-1.0.3-x64.tar.gz
+0312182341610e80f809d1bef1b527384a94026cd3463768ab77b33b3b32c2cb  ketupa-ai-fabric-kernel-legacy-1.0.3-x64.run
 ```
 
 </details>

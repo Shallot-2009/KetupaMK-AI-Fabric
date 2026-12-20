@@ -1,6 +1,6 @@
 # 文档 / Documentation
 
-[Home / 项目主页](../README.md) · [Documentation / 文档](README.md)
+[Home / 项目主页](../README.md) · [Downloads / 版本下载](releases/README.md) · [Tags / 标签与归档](releases/TAGS.md)
 
 点击语言标题即可在本页切换；另一语言会自动折叠。 / Select a language below; the other section collapses on this page.
 
@@ -14,10 +14,11 @@ Start with the action you need. Guides offer English and Simplified Chinese on t
 | Need | Guide |
 | --- | --- |
 | See what the product can do | [Product scope](product/README.md) and [engineering domains](product/DOMAINS.md) |
-| Download KetupaMK 1.0.3 | [Release guide and checksums](releases/openketupamk-v1.0.3.md) |
+| Download the current preview | [1.0.4 release guide and checksums](releases/openketupamk-v1.0.4.md) |
 | Choose another version or older Linux build | [Release index](releases/README.md) |
+| Find a pinned tag or source ZIP/TAR.GZ | [Tag and archive index](releases/TAGS.md) |
 | Install and verify the client | [Installation guide](installation/README.md) |
-| Choose and activate a test entitlement | [License guide](../licenses/README.md) |
+| Download and activate the public client license | [License guide](../licenses/README.md) |
 | Find a project or documentation folder | [Project map](PROJECT_MAP.md) |
 
 ### Reference and support
@@ -44,10 +45,11 @@ The root README is the product entry point. `docs/` explains use and maintenance
 | 需求 | 入口 |
 | --- | --- |
 | 了解产品能做什么 | [产品功能](product/README.md)与[技术方向](product/DOMAINS.md) |
-| 下载 KetupaMK 1.0.3 | [发行说明与校验值](releases/openketupamk-v1.0.3.md) |
+| 下载当前预览版 | [1.0.4 发行说明与校验值](releases/openketupamk-v1.0.4.md) |
 | 选择其他版本或旧版 Linux 环境 | [发行索引](releases/README.md) |
+| 查固定标签或源码 ZIP/TAR.GZ | [标签与归档索引](releases/TAGS.md) |
 | 安装并检查客户端 | [安装指南](installation/README.md) |
-| 选择和激活测试授权 | [许可证指南](../licenses/README.md) |
+| 下载与激活公开客户端 LIC | [许可证指南](../licenses/README.md) |
 | 查找工程或文档目录 | [项目结构](PROJECT_MAP.md) |
 
 ### 参考与支持

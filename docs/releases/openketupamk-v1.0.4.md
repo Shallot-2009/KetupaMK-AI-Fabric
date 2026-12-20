@@ -7,15 +7,17 @@
 
 **Preview.** Seven refreshed packages update initial online activation clock handling. Signed license end dates do not change. The Windows installer and payload were verified; full installed acceptance is pending.
 
-| Platform | Installer | Bytes |
-| --- | --- | ---: |
-| Windows x64 | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe) | 414,818,207 |
-| Ubuntu 22.04 / 24.04 x64 | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux-1.0.4-x64.tar.gz) | 393,467,795 |
-| Ubuntu 22.04 / 24.04 x64 | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux_1.0.4_amd64.deb) | 393,360,878 |
-| Linux EL8 x64 | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz) | 392,722,293 |
-| Linux EL8 x64 | [RUN](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run) | 392,723,176 |
-| Linux EL8 x64 | [RPM](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-1.x86_64.rpm) | 346,657,983 |
-| Linux EL8 x64 | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy_1.0.4_amd64.deb) | 392,369,490 |
+<!-- current-assets:start -->
+| Environment | Format | Installer | Bytes |
+| --- | --- | --- | ---: |
+| Windows x64 | EXE | [Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe) | 414,818,207 |
+| Linux x64 · standard | DEB | [ketupa-ai-fabric-linux_1.0.4_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux_1.0.4_amd64.deb) | 393,360,878 |
+| Linux x64 · standard | TAR.GZ | [ketupa-ai-fabric-linux-1.0.4-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux-1.0.4-x64.tar.gz) | 393,467,795 |
+| Linux x64 · EL8-compatible | RPM | [ketupa-ai-fabric-kernel-legacy-1.0.4-1.x86_64.rpm](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-1.x86_64.rpm) | 346,657,983 |
+| Linux x64 · EL8-compatible | DEB | [ketupa-ai-fabric-kernel-legacy_1.0.4_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy_1.0.4_amd64.deb) | 392,369,490 |
+| Linux x64 · EL8-compatible | TAR.GZ | [ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz) | 392,722,293 |
+| Linux x64 · EL8-compatible | RUN | [ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run) | 392,723,176 |
+<!-- current-assets:end -->
 
 The modern packages were built on Ubuntu 24.04 and rechecked on Ubuntu 22.04 WSL. Legacy packages were validated on Rocky Linux 8.10 / glibc 2.28. Prefer RPM on Rocky/RHEL 8; the legacy DEB requires the listed distro dependencies. Use one ABI and one package format per installation.
 
@@ -25,12 +27,12 @@ Before installing, verify the hash and stop running jobs. After installation, ru
 
 ```text
 6855ab44e2d392fb8972dc3241bca58e39f3ccac0c9587869f8b869906473ceb  Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe
-392a5f76ffba602ffe7c19e5bef66456943951597e6b7545dde662e7d8fc9365  ketupa-ai-fabric-linux-1.0.4-x64.tar.gz
 3ff7ae6cdb4e37140bcd85ace9863c401a94ebaf6f2c29c20d73126a1798b972  ketupa-ai-fabric-linux_1.0.4_amd64.deb
-7c4735db21a9d16956a544ea95df1c647fac1aef5385b2413b34735b99e16298  ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz
-d2f186752090253c13151546e405d5b80b4818fac4bb6c0aa1dd9306b0d8ee47  ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run
+392a5f76ffba602ffe7c19e5bef66456943951597e6b7545dde662e7d8fc9365  ketupa-ai-fabric-linux-1.0.4-x64.tar.gz
 6a81f4f294abfb53bb9797e3c3fbb2a7667d41528a37d6c972dc959cd0d639d6  ketupa-ai-fabric-kernel-legacy-1.0.4-1.x86_64.rpm
 2eaf2a5fa65529076aa9d5dfcd3245607e49d4b4b6eacc99bb06360b66d9e3db  ketupa-ai-fabric-kernel-legacy_1.0.4_amd64.deb
+7c4735db21a9d16956a544ea95df1c647fac1aef5385b2413b34735b99e16298  ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz
+d2f186752090253c13151546e405d5b80b4818fac4bb6c0aa1dd9306b0d8ee47  ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run
 ```
 
 </details>
@@ -40,15 +42,17 @@ d2f186752090253c13151546e405d5b80b4818fac4bb6c0aa1dd9306b0d8ee47  ketupa-ai-fabr
 
 **预览版。** 七个安装包均包含首次在线激活的时钟处理修复，不改变已有签名许可的截止时间。Windows 安装包和内部载荷已核验，完整实装验收待完成。
 
-| 平台 | 安装包 | 字节 |
-| --- | --- | ---: |
-| Windows x64 | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe) | 414,818,207 |
-| Ubuntu 22.04 / 24.04 x64 | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux-1.0.4-x64.tar.gz) | 393,467,795 |
-| Ubuntu 22.04 / 24.04 x64 | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux_1.0.4_amd64.deb) | 393,360,878 |
-| Linux EL8 x64 | [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz) | 392,722,293 |
-| Linux EL8 x64 | [RUN](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run) | 392,723,176 |
-| Linux EL8 x64 | [RPM](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-1.x86_64.rpm) | 346,657,983 |
-| Linux EL8 x64 | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy_1.0.4_amd64.deb) | 392,369,490 |
+<!-- current-assets:start -->
+| 环境 | 格式 | 安装包 | 字节数 |
+| --- | --- | --- | ---: |
+| Windows x64 | EXE | [Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe) | 414,818,207 |
+| Linux x64 · 标准版 | DEB | [ketupa-ai-fabric-linux_1.0.4_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux_1.0.4_amd64.deb) | 393,360,878 |
+| Linux x64 · 标准版 | TAR.GZ | [ketupa-ai-fabric-linux-1.0.4-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux-1.0.4-x64.tar.gz) | 393,467,795 |
+| Linux x64 · EL8 旧内核 | RPM | [ketupa-ai-fabric-kernel-legacy-1.0.4-1.x86_64.rpm](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-1.x86_64.rpm) | 346,657,983 |
+| Linux x64 · EL8 旧内核 | DEB | [ketupa-ai-fabric-kernel-legacy_1.0.4_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy_1.0.4_amd64.deb) | 392,369,490 |
+| Linux x64 · EL8 旧内核 | TAR.GZ | [ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz) | 392,722,293 |
+| Linux x64 · EL8 旧内核 | RUN | [ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run) | 392,723,176 |
+<!-- current-assets:end -->
 
 Ubuntu 现代版在 Ubuntu 24.04 构建并在 Ubuntu 22.04 WSL 复验。旧内核版在 Rocky Linux 8.10 / glibc 2.28 验收；Rocky/RHEL 8 优先 RPM，旧版 DEB 需满足发行包依赖。每个安装目录只选一类 ABI 和一种安装格式。
 
@@ -58,12 +62,12 @@ Ubuntu 现代版在 Ubuntu 24.04 构建并在 Ubuntu 22.04 WSL 复验。旧内�
 
 ```text
 6855ab44e2d392fb8972dc3241bca58e39f3ccac0c9587869f8b869906473ceb  Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe
-392a5f76ffba602ffe7c19e5bef66456943951597e6b7545dde662e7d8fc9365  ketupa-ai-fabric-linux-1.0.4-x64.tar.gz
 3ff7ae6cdb4e37140bcd85ace9863c401a94ebaf6f2c29c20d73126a1798b972  ketupa-ai-fabric-linux_1.0.4_amd64.deb
-7c4735db21a9d16956a544ea95df1c647fac1aef5385b2413b34735b99e16298  ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz
-d2f186752090253c13151546e405d5b80b4818fac4bb6c0aa1dd9306b0d8ee47  ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run
+392a5f76ffba602ffe7c19e5bef66456943951597e6b7545dde662e7d8fc9365  ketupa-ai-fabric-linux-1.0.4-x64.tar.gz
 6a81f4f294abfb53bb9797e3c3fbb2a7667d41528a37d6c972dc959cd0d639d6  ketupa-ai-fabric-kernel-legacy-1.0.4-1.x86_64.rpm
 2eaf2a5fa65529076aa9d5dfcd3245607e49d4b4b6eacc99bb06360b66d9e3db  ketupa-ai-fabric-kernel-legacy_1.0.4_amd64.deb
+7c4735db21a9d16956a544ea95df1c647fac1aef5385b2413b34735b99e16298  ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz
+d2f186752090253c13151546e405d5b80b4818fac4bb6c0aa1dd9306b0d8ee47  ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run
 ```
 
 </details>

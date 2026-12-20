@@ -1,0 +1,271 @@
+#!/usr/bin/env python3
+"""Render only the current public navigation, tables and GitHub release notes."""
+
+import argparse
+import json
+from pathlib import Path
+import re
+import sys
+
+
+ROOT = Path(__file__).resolve().parents[1]
+BASE = 'https://github.com/Shallot-2009/KetupaMK-AI-Fabric'
+LEGACY_102 = 'openketupamk-kernel-legacy-v1.0.2'
+GROUPS = ('windows', 'standard', 'legacy')
+FORMATS = {'windows': ('EXE',), 'standard': ('DEB', 'TAR.GZ'),
+           'legacy': ('RPM', 'DEB', 'TAR.GZ', 'RUN')}
+LABEL = {'en': ('Windows x64', 'Linux x64 · standard', 'Linux x64 · EL8-compatible'),
+         'zh': ('Windows x64', 'Linux x64 · 标准版', 'Linux x64 · EL8 旧内核')}
+STATE = {
+    'current-preview': ('Current preview', '当前预览'),
+    'historical-preview': ('Historical preview', '历史预览'),
+    'historical-release': ('Historical release', '历史正式发行'),
+    'historical-runtime': ('Historical Runtime', '历史独立 Runtime'),
+    'historical-beta': ('Historical Beta', '历史 Beta'),
+    'draft-archive': ('Draft mirror; not a public download', '草稿镜像，不再单独提供公开下载'),
+    'source-archive': ('Source snapshot only', '仅源码快照'),
+}
+CHUNKS = re.compile(r'(<details name="readme-language"(?: open)?>\s*'
+                    r'<summary><strong>(English|简体中文)</strong></summary>)(.*?)(</details>)', re.S)
+
+
+def read(root, filename):
+    return json.loads((root / filename).read_text(encoding='utf-8'))
+
+
+def load(root):
+    catalog = read(root, 'releases/catalog.json')
+    manifest = read(root, 'releases/manifest.json')
+    mapped = read(root, 'releases/tag-map.json')
+    public, editorial = catalog['public_order'], catalog['releases']
+    releases = {r['tag']: r for r in manifest['releases']}
+    tags = {r['tag']: r['commit'] for r in mapped['tags']}
+    archives = {r['tag']: r for r in catalog['archives']}
+    if (catalog['schema_version'] != 1 or len(public) != len(set(public))
+            or set(public) != set(editorial) or set(public) & set(archives)
+            or set(tags) != set(public) | set(archives)
+            or set(releases) != set(public) | {t for t in archives if t in releases}
+            or len(releases) != len(manifest['releases'])):
+        raise ValueError('Catalog, public releases and tag-map membership do not agree')
+    versions = [tuple(map(int, t.rsplit('v', 1)[1].split('.'))) for t in public
+                if re.fullmatch(r'openketupamk-v\d+\.\d+\.\d+', t)]
+    kinds = [('product' if re.fullmatch(r'openketupamk-v\d+\.\d+\.\d+', t) else
+              'runtime' if t.startswith('openketupamk-runtime-') else 'beta' if t == 'openketupamk-beta'
+              else 'unknown') for t in public]
+    if versions != sorted(versions, reverse=True) or kinds != sorted(kinds, key=('product', 'runtime', 'beta', 'unknown').index) or 'unknown' in kinds:
+        raise ValueError('Public display order must be descending product versions, Runtime, then Beta')
+    if not public or editorial[public[0]]['state'] != 'current-preview' or sum(
+            item['state'] == 'current-preview' for item in editorial.values()) != 1:
+        raise ValueError('Expected one current preview, at the top of the public index')
+    for tag in public:
+        state = editorial[tag]['state']
+        if releases[tag]['prerelease'] != (state in {'current-preview', 'historical-preview', 'historical-beta'}):
+            raise ValueError('Release status disagrees with catalog: ' + tag)
+        groups(releases[tag]['assets'])
+    for tag, row in archives.items():
+        if row['state'] == 'draft-archive' and (releases[tag].get('visibility') != row['state']
+                or releases[tag].get('canonical_tag') != row['canonical_tag'] or row['canonical_tag'] not in public):
+            raise ValueError('Archive record has no canonical public release: ' + tag)
+    return catalog, manifest, releases, tags
+
+
+def groups(assets):
+    result = {group: {} for group in GROUPS}
+    for row in assets:
+        file = row['name'].lower()
+        fmt = 'TAR.GZ' if file.endswith('.tar.gz') else file.rsplit('.', 1)[-1].upper()
+        group = 'legacy' if 'kernel-legacy' in file else 'windows' if fmt == 'EXE' else 'standard'
+        if fmt not in FORMATS[group] or fmt in result[group]:
+            raise ValueError('Unexpected or duplicate installer format: ' + row['name'])
+        result[group][fmt] = row
+    return {group: [(fmt, result[group][fmt]) for fmt in FORMATS[group] if fmt in result[group]] for group in GROUPS}
+
+
+def title(label, assets):
+    return f'KetupaMK {label} · Windows / Linux x64' + (' / EL8' if groups(assets)['legacy'] else '')
+
+
+def state_text(state, lang):
+    return STATE[state][lang == 'zh']
+
+
+def choose_public_rows(catalog, releases, lang, prefix):
+    header = 'Version · Status' if lang == 'en' else '版本 · 状态'
+    rows = ['| ' + ' | '.join((header, *LABEL[lang])) + ' |', '| --- | --- | --- | --- |']
+    for tag in catalog['public_order']:
+        item = catalog['releases'][tag]
+        links = [f'[{item["label"]}]({prefix}{tag}.md) · {state_text(item["state"], lang)}']
+        for packages in groups(releases[tag]['assets']).values():
+            links.append(' · '.join(f'[{fmt}]({row["download_url"]})' for fmt, row in packages) or '—')
+        rows.append('| ' + ' | '.join(links) + ' |')
+    return '\n'.join(rows)
+
+
+def details(en, zh):
+    return (f'<details name="readme-language">\n<summary><strong>English</strong></summary>\n\n{en}\n\n</details>\n\n'
+            f'<details name="readme-language" open>\n<summary><strong>简体中文</strong></summary>\n\n{zh}\n\n</details>\n')
+
+
+def source_links(tag):
+    return f'[ZIP]({BASE}/archive/refs/tags/{tag}.zip) / [TAR.GZ]({BASE}/archive/refs/tags/{tag}.tar.gz)'
+
+
+def tag_index(catalog, tags, lang):
+    zh = lang == 'zh'
+    order = '产品版本由新到旧，其后是独立 Runtime 与 Beta。归档标签单列。' if zh else 'Product versions descend numerically, followed by standalone Runtime and Beta. Archived tags are separate.'
+    platform = 'GitHub 原生 Tags 页按平台规则排列；这里是手工维护的版本顺序。源码归档不是安装包。' if zh else 'GitHub orders its native Tags page independently; this is the maintained version order. Source snapshots are not installers.'
+    heading = '| 标签 | 状态 | 固定提交 | 安装包 | 源码 |' if zh else '| Tag | Status | Pinned commit | Installers | Source |'
+    table = [heading, '| --- | --- | --- | --- | --- |']
+
+    def row(tag, state, target):
+        commit = tags[tag]
+        return (f'| [`{tag}`]({BASE}/tree/{tag}) | {state_text(state, lang)} '
+                f'| [`{commit[:12]}`]({BASE}/commit/{commit}) | {target} | {source_links(tag)} |')
+
+    for tag in catalog['public_order']:
+        title_link = '发行页' if zh else 'Release'
+        table.append(row(tag, catalog['releases'][tag]['state'], f'[{title_link}]({BASE}/releases/tag/{tag})'))
+    table.extend(('', '### 历史归档' if zh else '### Archives', '', heading, '| --- | --- | --- | --- | --- |'))
+    for archive in catalog['archives']:
+        target = archive.get('canonical_tag')
+        href = f'[1.0.2]({BASE}/releases/tag/{target})' if target else '—'
+        table.append(row(archive['tag'], archive['state'], href))
+    return '\n'.join((order, '', platform, '', *table))
+
+
+def guide_blocks(text, assets, seed_missing=False):
+    ordered = [(group, fmt, row) for group, packages in groups(assets).items() for fmt, row in packages]
+
+    def normalize(match):
+        lang = 'zh' if match[2] == '简体中文' else 'en'
+        body = match[3]
+        table = ['<!-- current-assets:start -->',
+                 '| 环境 | 格式 | 安装包 | 字节数 |' if lang == 'zh' else '| Environment | Format | Installer | Bytes |',
+                 '| --- | --- | --- | ---: |']
+        for group, fmt, row in ordered:
+            table.append(f'| {LABEL[lang][GROUPS.index(group)]} | {fmt} | '
+                         f'[{row["name"]}]({row["download_url"]}) | {row["size_bytes"]:,} |')
+        table.append('<!-- current-assets:end -->')
+        marker = r'<!-- current-assets:start -->\n.*?\n<!-- current-assets:end -->'
+        if re.search(marker, body, re.S):
+            body, n = re.subn(marker, lambda _: '\n'.join(table), body, flags=re.S)
+        else:
+            download_tables = [m for m in re.finditer(r'(?m)^(?:\|[^\n]*\n)+', body) if '/releases/download/' in m[0]]
+            n = len(download_tables)
+            if n == 1:
+                m = download_tables[0]
+                body = body[:m.start()] + '\n'.join(table) + '\n' + body[m.end():]
+            elif n == 0 and seed_missing:
+                body = body.rstrip() + '\n\n' + '\n'.join(table) + '\n\n'
+                n = 1
+        if n != 1:
+            raise ValueError('Expected one installer table per language')
+        sums = '\n'.join(['```text', *(f'{row["sha256"]}  {row["name"]}' for _, _, row in ordered), '```'])
+        body, n = re.subn(r'(?m)^```text\n(?:[0-9a-f]{64}  [A-Za-z0-9_.-]+\n)+^```', lambda _: sums, body)
+        if n == 0 and seed_missing:
+            body = body.rstrip() + '\n\n### SHA-256\n\n' + sums + '\n\n'
+            n = 1
+        if n != 1:
+            raise ValueError('Expected one installer SHA-256 block per language')
+        return match[1] + body + match[4]
+
+    value, n = CHUNKS.subn(normalize, text)
+    if n != 2:
+        raise ValueError('Expected both guide languages')
+    return value
+
+
+def document_outputs(root):
+    catalog, manifest, releases, tags = load(root)
+    output = {}
+    for lang, filename in [('en', 'README.md'), ('zh', 'README.zh-CN.md')]:
+        text = (root / filename).read_text(encoding='utf-8')
+        start, end = '<!-- public-downloads:start -->', '<!-- public-downloads:end -->'
+        block = f'{start}\n{choose_public_rows(catalog, releases, lang, "docs/releases/")}\n{end}'
+        if start in text:
+            text, count = re.subn(start + r'\n.*?\n' + end, lambda _: block, text, flags=re.S)
+        else:
+            text, count = re.subn(r'(?m)^\| (?:Version|版本) \| Windows x64[^\n]*\n(?:\|[^\n]*\n)+',
+                                  lambda _: block + '\n', text)
+        if count != 1:
+            raise ValueError('Expected one homepage release table: ' + filename)
+        output[filename] = text
+    index_links = (f'[Project / 项目主页](../../README.md) · [Documentation / 文档](../README.md) · '
+                   f'[Tag index / 标签索引](TAGS.md) · [GitHub Releases]({BASE}/releases)')
+    info = {'en': 'Download one package from the version row. Standard and EL8-compatible Linux are alternative builds, not interchangeable installs. Ordered source snapshots and archived tags are in the [tag index](TAGS.md).',
+            'zh': '按版本选择一个安装包。标准 Linux 与 EL8 兼容版是不同构建，不混装。源码快照和历史标签见[标签索引](TAGS.md)。'}
+    output['docs/releases/README.md'] = ('# 版本与下载 / Releases and downloads\n\n' + index_links + '\n\n' + details(*[
+        '\n\n'.join((info[lang], '<a id="legacy-linux-' + lang + '"></a>',
+                    choose_public_rows(catalog, releases, lang, ''),
+                    '[SHA256SUMS](../../SHA256SUMS) · [Installation / 安装指南](../installation/README.md)'))
+        for lang in ('en', 'zh')]))
+    output['docs/releases/TAGS.md'] = ('# 标签与归档 / Tags and archives\n\n' + index_links.replace('[Tag index / 标签索引](TAGS.md)', '[Downloads / 下载](README.md)') + '\n\n'
+                                      + details(*(tag_index(catalog, tags, lang) for lang in ('en', 'zh'))))
+    for tag in (*catalog['public_order'], LEGACY_102, 'openketupamk-kernel-legacy-v1.0.3'):
+        path = f'docs/releases/{tag}.md'
+        source = (root / path).read_text(encoding='utf-8')
+        if tag in catalog['public_order']:
+            release = releases[tag]
+            release['name'] = title(catalog['releases'][tag]['label'], release['assets'])
+            assets = release['assets']
+        else:
+            canonical = 'openketupamk-v1.0.2' if tag == LEGACY_102 else 'openketupamk-v1.0.3'
+            assets = [row for row in releases[canonical]['assets'] if 'kernel-legacy' in row['name']]
+        output[path] = guide_blocks(source, assets, seed_missing=tag == 'openketupamk-kernel-legacy-v1.0.3')
+    output['releases/manifest.json'] = json.dumps(manifest, ensure_ascii=False, indent=2) + '\n'
+    output['releases/github-notes.json'] = json.dumps(github_notes(root), ensure_ascii=False, indent=2) + '\n'
+    return output
+
+
+def github_notes(root):
+    catalog, _, releases, _ = load(root)
+    rows = []
+    for tag in catalog['public_order']:
+        item, release = catalog['releases'][tag], releases[tag]
+        parts = [f'**{state_text(item["state"], "zh")} / {state_text(item["state"], "en")}**',
+                 '', item['description']['zh'], '', item['description']['en'], '',
+                 '## 安装包 / Installers', '', '| 平台 / Platform | 下载 / Download |', '| --- | --- |']
+        headings = ('Windows x64', '标准 Linux / Standard Linux x64', '旧系统 Linux / EL8 x64')
+        for heading, packages in zip(headings, groups(release['assets']).values()):
+            if packages:
+                parts.append(f'| {heading} | ' + ' · '.join(f'[{fmt}]({r["download_url"]})' for fmt, r in packages) + ' |')
+        parts.extend(('', '每套环境只选一种安装格式；标准 Linux 与 EL8 不混装。 / Use one format per installation. Do not mix standard and EL8 builds.',
+                      '', f'[版本说明与 SHA-256 / Notes and checksums]({BASE}/blob/main/docs/releases/{tag}.md) · '
+                      f'[安装指南 / Installation]({BASE}/blob/main/docs/installation/README.md) · '
+                      f'[标签索引 / Tag index]({BASE}/blob/main/docs/releases/TAGS.md)',
+                      '', '## 源码快照 / Source snapshots', '', source_links(tag) + ' · 源码快照不是安装包 / Not installers.'))
+        if tag == 'openketupamk-v1.0.2':
+            parts.extend(('', '旧内核历史快照 / Original EL8 snapshot: ' + source_links(LEGACY_102)))
+        rows.append({'tag': tag, 'title': title(item['label'], release['assets']), 'prerelease': release['prerelease'],
+                     'body': '\n'.join(parts) + '\n'})
+    return rows
+
+
+def verify(root):
+    outputs = document_outputs(root)
+    for name, expected in outputs.items():
+        file = root / name
+        if not file.is_file() or file.read_text(encoding='utf-8') != expected:
+            raise ValueError('Generated release documentation is stale: ' + name)
+    return len(outputs)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--write', action='store_true', help='Refresh derived public tables, tag index and release titles')
+    mode.add_argument('--github-notes', action='store_true', help='Print reviewed GitHub notes JSON without publishing')
+    args = parser.parse_args()
+    if args.github_notes:
+        sys.stdout.reconfigure(encoding='utf-8')
+        print(json.dumps(github_notes(ROOT), ensure_ascii=False))
+    elif args.write:
+        for name, expected in document_outputs(ROOT).items():
+            (ROOT / name).write_text(expected, encoding='utf-8', newline='\n')
+        print(f'{verify(ROOT)} generated release documents checked')
+    else:
+        print(f'{verify(ROOT)} generated release documents checked')
+
+
+if __name__ == '__main__':
+    main()

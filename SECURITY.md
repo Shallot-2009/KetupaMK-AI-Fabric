@@ -15,11 +15,11 @@ Include the affected product/tag, package name and hash, platform, a minimal des
 
 ## Version status
 
-1.0.3 is the current preview. In a private report, identify the exact release and package format, including whether it is a Legacy Linux package. Support and update obligations follow the applicable agreement.
+The [release index](docs/releases/README.md) identifies the current preview. In a private report, include the exact tag, package filename and whether the build targets standard Linux or EL8. Listing an archive does not imply a support commitment.
 
 ## Publication handling
 
-The only public entitlements approved for this repository are the three files listed in the [test license index](licenses/README.md). Do not publish other licenses or secrets. Report a suspected exposure privately and revoke/rotate affected credentials through the actual issuer where appropriate; changing a repository file does not invalidate copies or old Git objects.
+Only the single client LIC identified in the [public license index](licenses/README.md) is designated for current public distribution. Do not publish other licenses or secrets. Report suspected exposure privately and rotate or revoke through the issuer where appropriate; removing a repository download does not invalidate earlier copies.
 
 GitHub secret scanning and push protection supplement review. Hashes and these checks do not certify installer safety, cryptographic authenticity, or engineering correctness. Third-party issues should also be handled under the relevant upstream disclosure process.
 
@@ -36,11 +36,11 @@ GitHub secret scanning and push protection supplement review. Hashes and these c
 
 ## 版本状态
 
-1.0.3 为当前预览版。私下报告时请注明具体发行版本、安装格式，以及是否使用旧版 Linux 兼容包。支持与更新按适用协议执行。
+当前预览版见[发行索引](docs/releases/README.md)。私下报告时请注明准确标签、安装包全名，以及使用标准 Linux 还是 EL8 构建。历史归档不代表继续提供支持。
 
 ## 发布处理
 
-本仓库指定公开的授权仅限[测试授权索引](licenses/README.md)列出的三个文件，不应发布其他授权或凭据。发现疑似暴露时请私密报告，并按实际签发渠道处理必要的撤销/轮换；修改仓库文件不会使已有副本或旧 Git 对象失效。
+当前只公开[许可索引](licenses/README.md)列明的这一份客户端 LIC，不发布其他授权或凭据。疑似暴露时请私下报告并按实际签发渠道撤销或轮换；下架仓库下载不会使已下载的副本失效。
 
 GitHub secret scanning 和推送保护用于辅助检查；哈希与这些检查不认证安装包安全、密码学真实性或工程正确性。涉及第三方组件的问题还应遵循对应上游披露流程。
 

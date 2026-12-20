@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "public_order": [
+    "openketupamk-v1.0.4",
+    "openketupamk-v1.0.3",
+    "openketupamk-v1.0.2",
+    "openketupamk-v1.0.1",
+    "openketupamk-v1.0.0",
+    "openketupamk-runtime-v1.0.0",
+    "openketupamk-beta"
+  ],
+  "releases": {
+    "openketupamk-v1.0.4": {
+      "label": "1.0.4",
+      "state": "current-preview",
+      "description": {
+        "en": "Current preview. The clock-handling refresh keeps signed license expiry unchanged. Standard Linux was built on Ubuntu 24.04 and checked on Ubuntu 22.04 WSL; EL8 packages were validated on Rocky Linux 8.10. The Windows installer and payload passed verification; full installed Windows acceptance is pending.",
+        "zh": "当前预览版。授权时钟修复不改变原签名截止日。标准 Linux 在 Ubuntu 24.04 构建、Ubuntu 22.04 WSL 复验；EL8 在 Rocky Linux 8.10 验收。Windows 安装包与载荷已核验，完整实装验收待完成。"
+      }
+    },
+    "openketupamk-v1.0.3": {
+      "label": "1.0.3",
+      "state": "historical-preview",
+      "description": {
+        "en": "Historical preview. CIR workflows, Touchstone and DDR reporting, and optional Skill/Agent/MCP input preparation. Standard and EL8-compatible Linux are separate builds within this release.",
+        "zh": "历史预览版。提供 CIR 工作流、Touchstone 与 DDR 报告，以及可选的 Skill/Agent/MCP 输入准备。同一发行页提供标准 Linux 和 EL8 兼容构建。"
+      }
+    },
+    "openketupamk-v1.0.2": {
+      "label": "1.0.2",
+      "state": "historical-preview",
+      "description": {
+        "en": "Historical preview. Windows, standard Linux and EL8 installers are published together. The independent EL8 mirror is a draft archive; all four corresponding public installers are available here.",
+        "zh": "历史预览版。Windows、标准 Linux、EL8 安装包合并展示。独立 EL8 镜像已收为草稿归档，其四个对应公开安装包均可在本页下载。"
+      }
+    },
+    "openketupamk-v1.0.1": {
+      "label": "1.0.1",
+      "state": "historical-preview",
+      "description": {
+        "en": "Historical product preview for Windows and standard Linux. Check the version-specific guide and entitlement requirements before use.",
+        "zh": "面向 Windows 与标准 Linux 的历史产品预览版。使用前核对本版本指南及许可要求。"
+      }
+    },
+    "openketupamk-v1.0.0": {
+      "label": "1.0.0",
+      "state": "historical-release",
+      "description": {
+        "en": "Historical product distribution. This is not the separately published Runtime 1.0.0.",
+        "zh": "历史产品发行版，与单独发布的 Runtime 1.0.0 不是同一套安装包。"
+      }
+    },
+    "openketupamk-runtime-v1.0.0": {
+      "label": "Runtime 1.0.0",
+      "state": "historical-runtime",
+      "description": {
+        "en": "Historical standalone Runtime distribution. Use the Runtime-specific guide; product 1.0.0 is a separate release.",
+        "zh": "独立的历史 Runtime 发行。请按 Runtime 专用说明操作，产品 1.0.0 是另一套发行。"
+      }
+    },
+    "openketupamk-beta": {
+      "label": "Beta",
+      "state": "historical-beta",
+      "description": {
+        "en": "Historical Beta environment. Keep its installation and project instructions separate from the numbered product releases.",
+        "zh": "历史 Beta 环境，安装和工程用法请按 Beta 专用说明，不与数字版混用。"
+      }
+    }
+  },
+  "archives": [
+    {
+      "tag": "openketupamk-kernel-legacy-v1.0.2",
+      "state": "draft-archive",
+      "canonical_tag": "openketupamk-v1.0.2"
+    },
+    {
+      "tag": "legacy-v0.0.3",
+      "state": "source-archive"
+    }
+  ]
+}

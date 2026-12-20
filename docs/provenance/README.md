@@ -7,14 +7,14 @@
 <details name="readme-language">
 <summary><strong>English</strong></summary>
 
-This directory preserves earlier public records as evidence. Historical URLs, names, hashes, and dates retain their original form; use the current home and release manifest for downloads.
+This directory preserves earlier public records as evidence. Historical URLs, names, hashes and dates retain their original form. For current installers, use the [public release index](../releases/README.md); for original source snapshots, use the [tag and archive index](../releases/TAGS.md).
 
 | Record | Purpose |
 | --- | --- |
 | [Original distribution README](Ketupa-AI-Fabric-README.before-migration.md) | Exact bytes from distribution commit `67d7ffd815fea925f0fc50ece3cb8dfc53424aae` |
 | [Original internal-test README](internal-test-README.before-flattening.md) | Exact instructions before test files were moved into `licenses/` |
 | [Original third-party README](third-party-README.before-review.md) | Exact previously published source/notice record before documentation reorganization |
-| [Distribution preservation manifest](distribution-file-manifest.json) | All 17 original files, Git blobs, sizes, and SHA-256 values; `path` is the current location, `original_path` records relocated source paths |
+| [Distribution preservation manifest](distribution-file-manifest.json) | 17 original records with Git blobs, sizes and SHA-256; withdrawn public files are verified from Git history instead of being republished |
 | [Source release metadata](source-release-metadata.json) | Original release and asset IDs, bodies, dates, flags, and digests |
 | [Source repository identities](source-repositories.json) | Public repository metadata captured before consolidation |
 | [Preserved installer manifest](release-manifest.before-review.json) | Byte-preserved baseline of the five migrated release groups; future releases can be added without redefining this baseline |
@@ -28,14 +28,14 @@ The three original Markdown snapshots are preserved documents, not maintained in
 <details name="readme-language" open>
 <summary><strong>简体中文</strong></summary>
 
-本目录保存此前公开记录作为历史依据。原 URL、名称、哈希和日期保持原貌；当前下载请使用主页和发行清单。
+本目录保全此前公开记录。原 URL、名称、哈希和日期保持原貌；当前安装包见[发行索引](../releases/README.md)，原始源码快照见[标签与归档](../releases/TAGS.md)。
 
 | 记录 | 用途 |
 | --- | --- |
 | [原发行 README](Ketupa-AI-Fabric-README.before-migration.md) | 发行提交 `67d7ffd815fea925f0fc50ece3cb8dfc53424aae` 的原始字节 |
 | [原内测 README](internal-test-README.before-flattening.md) | 测试文件移至 `licenses/` 根目录之前的原始说明 |
 | [原第三方 README](third-party-README.before-review.md) | 文档重整前已公开的源码/声明原始记录 |
-| [发行文件保全清单](distribution-file-manifest.json) | 17 个原文件的 Git blob、大小与 SHA-256；`path` 为现保留位置，迁移项用 `original_path` 记录原路径 |
+| [发行文件保全清单](distribution-file-manifest.json) | 17 个原始记录的 Git blob、大小与 SHA-256；已下架的公开文件在 Git 历史中核验，不重新发布 |
 | [来源 Release 元数据](source-release-metadata.json) | 原 Release 和附件 ID、正文、日期、标记与哈希 |
 | [来源仓库身份](source-repositories.json) | 整合前采集的公开仓库元数据 |
 | [已保全安装包清单](release-manifest.before-review.json) | 5 个已迁移发行组的原始清单基准；新增版本无需改写此保全依据 |

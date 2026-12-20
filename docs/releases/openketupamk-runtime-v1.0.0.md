@@ -10,11 +10,11 @@
 **Historical release** · Windows / Linux x64 · Tag: `openketupamk-runtime-v1.0.0`
 
 <!-- current-assets:start -->
-| Installer | Bytes |
-| --- | --- |
-| [ketupa-runtime-1.0.0-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Windows-x64-Setup.exe) | 249,536,057 |
-| [ketupa-runtime-installer_1.0.0_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-installer_1.0.0_amd64.deb) | 416,135,430 |
-| [ketupa-runtime-1.0.0-Linux-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Linux-x64.tar.gz) | 416,263,560 |
+| Environment | Format | Installer | Bytes |
+| --- | --- | --- | ---: |
+| Windows x64 | EXE | [ketupa-runtime-1.0.0-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Windows-x64-Setup.exe) | 249,536,057 |
+| Linux x64 · standard | DEB | [ketupa-runtime-installer_1.0.0_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-installer_1.0.0_amd64.deb) | 416,135,430 |
+| Linux x64 · standard | TAR.GZ | [ketupa-runtime-1.0.0-Linux-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Linux-x64.tar.gz) | 416,263,560 |
 <!-- current-assets:end -->
 
 Linux TAR.GZ and DEB are alternative formats. [Installation](../installation/README.md) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-runtime-v1.0.0) · [Test entitlements](../../licenses/README.md).
@@ -43,11 +43,11 @@ af2376192647540cf9cb1372cf00ce11fc9638462b98fc164044a9be4b222abf  ketupa-runtime
 **历史正式发行** · Windows / Linux x64 · 标签：`openketupamk-runtime-v1.0.0`
 
 <!-- current-assets:start -->
-| 安装包 | 字节数 |
-| --- | --- |
-| [ketupa-runtime-1.0.0-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Windows-x64-Setup.exe) | 249,536,057 |
-| [ketupa-runtime-installer_1.0.0_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-installer_1.0.0_amd64.deb) | 416,135,430 |
-| [ketupa-runtime-1.0.0-Linux-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Linux-x64.tar.gz) | 416,263,560 |
+| 环境 | 格式 | 安装包 | 字节数 |
+| --- | --- | --- | ---: |
+| Windows x64 | EXE | [ketupa-runtime-1.0.0-Windows-x64-Setup.exe](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Windows-x64-Setup.exe) | 249,536,057 |
+| Linux x64 · 标准版 | DEB | [ketupa-runtime-installer_1.0.0_amd64.deb](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-installer_1.0.0_amd64.deb) | 416,135,430 |
+| Linux x64 · 标准版 | TAR.GZ | [ketupa-runtime-1.0.0-Linux-x64.tar.gz](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Linux-x64.tar.gz) | 416,263,560 |
 <!-- current-assets:end -->
 
 Linux 的 TAR.GZ 与 DEB 二选一。[安装说明](../installation/README.md) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-runtime-v1.0.0) · [测试授权](../../licenses/README.md)。
