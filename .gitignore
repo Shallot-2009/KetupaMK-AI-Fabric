@@ -6,5 +6,4 @@ __pycache__/
 *.pem
 *.key
 *.lic
-!/licenses/openketupamk-internal-test-12w.lic
-!/licenses/openketupamk-offline-test-12w.lic
+!/licenses/KetupaMK-AI-Fabric-Pro-Licensing-master-20261220-213907-592.lic

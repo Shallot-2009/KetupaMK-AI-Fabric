@@ -52,10 +52,7 @@ Compatible EDA software, vendor licenses, approved engineering inputs, and a ver
 
 ## Test entitlements and software terms
 
-Available test licenses are listed below. Each link opens its GitHub file page; use **Download raw file** there to save the `.lic`.
-
-1. [Offline test](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/main/licenses/openketupamk-offline-test-12w.lic)
-2. [Internal test](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/main/licenses/openketupamk-internal-test-12w.lic)
+One client license is currently available: [Download the public LIC](licenses/KetupaMK-AI-Fabric-Pro-Licensing-master-20261220-213907-592.lic). On the file page, use **Download raw file** to save it. The earlier test downloads are no longer listed.
 
 [Selection and activation instructions](licenses/README.md).
 

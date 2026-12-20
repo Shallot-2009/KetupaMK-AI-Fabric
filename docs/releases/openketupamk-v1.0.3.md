@@ -29,7 +29,7 @@ Choose one Linux format. Standard Linux packages require x86_64 and glibc 2.34 o
 
 Run the EXE on Windows. On Linux, install the DEB with your package manager or extract the TAR.GZ and run `ketupa-setup`. For an existing installation, use the same package format and installation directory. Follow the [installation guide](../installation/README.md).
 
-Use a signed license with the modules required by your workflow. The two listed 1.0.2 public test files are also accepted within their existing terms. Newly issued 1.0.3 licenses require the applicable 1.0.3 modules. [Test license downloads and activation](../../licenses/README.md)
+Use a signed license with the modules required by your workflow. Previously issued licenses remain subject to their original terms. Newly issued 1.0.3 licenses require the applicable 1.0.3 modules. [Current public license and activation](../../licenses/README.md)
 
 ## Download verification
 
@@ -70,7 +70,7 @@ Linux 任选一种格式。标准 Linux 安装包要求 x86_64 和 glibc 2.34 �
 
 Windows 运行 EXE。Linux 使用包管理器安装 DEB，或解压 TAR.GZ 后运行 `ketupa-setup`。已有安装时沿用原格式和安装目录。详见[安装说明](../installation/README.md)。
 
-运行工程需要适用模块的签名许可证。公开目录中列出的两份 1.0.2 测试 LIC 也可按原条款使用。新签发的 1.0.3 授权需包含对应的 1.0.3 模块。[测试许可证下载与激活](../../licenses/README.md)
+运行工程需要适用模块的签名许可证。历史许可仍以其原签名条款为准。新签发的 1.0.3 授权需包含对应的 1.0.3 模块。[当前公开许可与激活](../../licenses/README.md)
 
 ## 下载校验
 

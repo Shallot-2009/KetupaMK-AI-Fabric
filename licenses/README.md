@@ -1,18 +1,15 @@
-# 测试许可证 / Test licenses
+# 公开客户端许可 / Public client license
 
 [Home / 项目主页](../README.md) · [Documentation / 文档](../docs/README.md)
 
 <details name="readme-language">
 <summary><strong>English</strong></summary>
 
-## Select a license
+## Current download
 
-| Test license | Version scope |
-| --- | --- |
-| [Offline test](openketupamk-offline-test-12w.lic) | Signed for Beta and 1.0.0–1.0.2. |
-| [Internal test](openketupamk-internal-test-12w.lic) | Signed for Beta and 1.0.0–1.0.2. |
+[Download the only currently published LIC](KetupaMK-AI-Fabric-Pro-Licensing-master-20261220-213907-592.lic). This is a signed client license; despite its filename, it is not the server’s online master license. The previous two test downloads are withdrawn from the current branch.
 
-KetupaMK 1.0.3 for Windows and Linux accepts the two listed test licenses within their existing signed terms. A newly issued 1.0.3 license must include the 1.0.3 modules required by your workflow. Available activation methods depend on the signed policy and the installed client.
+The signed cutoff is **2027-02-08 16:00 UTC** (2027-02-09 00:00 Beijing time, exclusive). The signed file and your installed client determine which versions and modules are authorized.
 
 ## Download and activate
 
@@ -28,14 +25,11 @@ Downloading or copying a file does not restart its validity period. For optional
 <details name="readme-language" open>
 <summary><strong>简体中文</strong></summary>
 
-## 选择测试许可证
+## 当前下载
 
-| 测试许可证 | 适用版本 |
-| --- | --- |
-| [离线测试](openketupamk-offline-test-12w.lic) | 签名范围为 Beta 和 1.0.0–1.0.2。 |
-| [内部测试](openketupamk-internal-test-12w.lic) | 签名范围为 Beta 和 1.0.0–1.0.2。 |
+只提供一份[公开客户端 LIC](KetupaMK-AI-Fabric-Pro-Licensing-master-20261220-213907-592.lic)。文件名虽含 `master`，但它不是服务器在线总许可。此前两份测试许可已从当前分支下载入口下架。
 
-Windows 和 Linux 的 KetupaMK 1.0.3 可按原签名条款使用上表两份测试许可证。新签发的 1.0.3 授权需包含工作流所需的 1.0.3 模块。可用的激活方式取决于签名策略和已安装的客户端。
+签名截止为 **北京时间 2027-02-09 00:00**（2027-02-08 16:00 UTC，不含截止时刻）。适用版本与模块以实际文件签名和客户端校验为准。
 
 ## 下载和激活
 

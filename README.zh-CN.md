@@ -52,10 +52,7 @@ Windows、Ubuntu 22.04 / 24.04 和旧内核 Linux 安装包均已更新。Window
 
 ## 测试授权与软件条款
 
-下列链接打开对应 GitHub 文件页，在页面点击 **Download raw file** 保存 `.lic`。
-
-1. [离线测试](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/main/licenses/openketupamk-offline-test-12w.lic)
-2. [内部测试](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/blob/main/licenses/openketupamk-internal-test-12w.lic)
+目前只提供一份[公开客户端 LIC](licenses/KetupaMK-AI-Fabric-Pro-Licensing-master-20261220-213907-592.lic)。打开文件页后点击 **Download raw file** 保存。此前两份测试许可已从当前下载入口下架。
 
 [选用与激活步骤](licenses/README.md)。
 

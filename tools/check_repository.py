@@ -43,11 +43,11 @@ FROZEN_MARKDOWN = {
     'docs/provenance/third-party-README.before-review.md',
 }
 PUBLIC_LIC = {
-    'openketupamk-offline-test-12w.lic':
-        '2d1c5e8ae2e09ada57ffe6aa434d8016f4c9393c3eb08fb447c022778eb60031',
-    'openketupamk-internal-test-12w.lic':
-        '37ee8efa33d74c5197092a2678bda1daa0e6f074c3a04cc378873396c266db01',
+    'KetupaMK-AI-Fabric-Pro-Licensing-master-20261220-213907-592.lic':
+        'a6de6374a9bd8eed3cd36c0d72a68078ed379ecd85fdde0e52db7b5b52b8650f',
 }
+PRE_LIC_WITHDRAWAL = '62326dceb3e8a1398508ebaab81134652442260a'
+WITHDRAWN_DISTRIBUTION_LIC = 'licenses/openketupamk-internal-test-12w.lic'
 
 
 def require(condition, message):
@@ -113,7 +113,13 @@ def verify_distribution():
     require(manifest['source_commit'] == DISTRIBUTION_COMMIT, 'Distribution baseline changed')
     require(manifest['unchanged_file_count'] == len(manifest['files']) == 17, 'Preservation file count changed')
     for row in manifest['files']:
-        verify_file(row)
+        if row['path'] == WITHDRAWN_DISTRIBUTION_LIC:
+            # Preserve provenance without offering this entitlement on main.
+            data = git('show', PRE_LIC_WITHDRAWAL + ':' + row['path'])
+            require(len(data) == row['size_bytes'] and hashlib.sha256(data).hexdigest() == row['sha256']
+                    and blob_id(data) == row['git_blob'], 'Withdrawn entitlement history changed')
+        else:
+            verify_file(row)
         original_path = row.get('original_path', row['path'])
         original = git('rev-parse', DISTRIBUTION_COMMIT + ':' + original_path).decode().strip()
         require(original == row['git_blob'], 'Distribution source identity changed: ' + original_path)
@@ -152,9 +158,11 @@ def verify_licenses(all_files):
                 'Entitlement download URL changed')
         require(row['page_url'] == f'https://github.com/{REPOSITORY}/blob/main/licenses/{row["file"]}',
                 'Entitlement page URL changed')
-        require(row['max_instances'] == 3 and row['duration'] == '12w', 'Test license scope metadata changed')
+        require(row['max_instances'] == 3 and row['time_mode'] == 'deadline', 'Public license scope metadata changed')
         content = (directory / row['file']).read_text(encoding='utf-8')
+        require(content.startswith('KETUPA-LICENSE/8\n'), 'Only the designated client LIC may be published')
         require(re.search(r'^max_instances=3\r?$', content, re.M), 'Do not publish an unlimited test license')
+        require('valid_until_utc=' + row['valid_until_utc'] in content.splitlines(), 'Published expiry metadata differs from the signed file')
     require({name for name in all_files if name.endswith('.lic')} == {'licenses/' + n for n in PUBLIC_LIC},
             'Unexpected entitlement file; do not commit private licenses')
     return len(PUBLIC_LIC)
