@@ -17,7 +17,7 @@ const tagMap = await read('releases/tag-map.json');
 const catalog = await read('releases/catalog.json');
 const entries = new Map(manifest.releases.map((row) => [row.tag, row]));
 const run = (command, args, options = {}) => {
-  const result = spawnSync(command, { cwd: root, encoding: 'utf8', timeout: 20000, windowsHide: true, ...options });
+  const result = spawnSync(command, args, { cwd: root, encoding: 'utf8', timeout: 20000, windowsHide: true, ...options });
   if (result.status !== 0) throw Error(`${command} did not complete (${result.status ?? result.error?.code ?? 'failed'})`);
   return result.stdout;
 };
