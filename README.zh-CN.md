@@ -26,7 +26,7 @@ Windows、Ubuntu 22.04 / 24.04 和旧内核 Linux 安装包均已更新。Window
 | [Runtime 1.0.0](docs/releases/openketupamk-runtime-v1.0.0.md) | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Windows-x64-Setup.exe) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-installer_1.0.0_amd64.deb) · [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Linux-x64.tar.gz) | — |
 | [Beta](docs/releases/openketupamk-beta.md) | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-Windows-x64-Setup.exe) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-linux-amd64.deb) · [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-linux-x64.tar.gz) | — |
 
-[安装说明](docs/installation/README.md) · [SHA256SUMS](SHA256SUMS) · [完整发行索引](docs/releases/README.md) · [1.0.2 旧内核归档](docs/releases/openketupamk-kernel-legacy-v1.0.2.md)
+[安装说明](docs/installation/README.md) · [SHA256SUMS](SHA256SUMS) · [完整发行索引](docs/releases/README.md)
 
 ## 主要功能
 

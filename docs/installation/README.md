@@ -52,7 +52,7 @@ ketupa license-service status
 
 ## Legacy Linux 1.0.2: Rocky / RHEL 8 and Ubuntu 20.04
 
-Use the [compatibility release](../releases/openketupamk-kernel-legacy-v1.0.2.md), tag `openketupamk-kernel-legacy-v1.0.2`. All four formats target **Linux x86_64 with glibc 2.28 or later**. They install the application and bundled runtime, not a Linux kernel. Choose one format:
+Choose an EL8-compatible package from the [unified 1.0.2 release](../releases/openketupamk-v1.0.2.md). All four formats target **Linux x86_64 with glibc 2.28 or later**. They install the application and bundled runtime, not a Linux kernel. Choose one format:
 
 | Format | Recommended selection | Installation after SHA-256 verification |
 | --- | --- | --- |
@@ -64,14 +64,14 @@ Use the [compatibility release](../releases/openketupamk-kernel-legacy-v1.0.2.md
 For RUN, first check the embedded archive, then install into a dedicated prefix:
 
 ```bash
-sh ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run --check
-sudo sh ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run --prefix /opt/ketupa-ai-fabric-kernel-legacy-1.0.2 --command ketupa-legacy
+sh openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run --check
+sudo sh openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run --prefix /opt/ketupa-ai-fabric-kernel-legacy-1.0.2 --command ketupa-legacy
 ```
 
 For TAR.GZ:
 
 ```bash
-tar -xzf ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz
+tar -xzf openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz
 cd ketupa-ai-fabric-kernel-legacy-1.0.2-x64
 sudo ./ketupa-setup --prefix /opt/ketupa-ai-fabric-kernel-legacy-1.0.2 --command ketupa-legacy
 ```
@@ -154,7 +154,7 @@ ketupa license-service status
 
 ## 旧版 Linux 兼容环境 1.0.2：Rocky / RHEL 8 与 Ubuntu 20.04
 
-选择[兼容发行组](../releases/openketupamk-kernel-legacy-v1.0.2.md)，标签为 `openketupamk-kernel-legacy-v1.0.2`。四种格式均面向 **Linux x86_64、glibc 2.28 或以上**，安装应用与随包运行环境，不安装 Linux 内核。任选一种：
+在 [1.0.2 主发行页](../releases/openketupamk-v1.0.2.md)选择 EL8 兼容包。四种格式均面向 **Linux x86_64、glibc 2.28 或以上**，安装应用与随包运行环境，不安装 Linux 内核。任选一种：
 
 | 格式 | 建议使用场景 | 核对 SHA-256 后安装 |
 | --- | --- | --- |
@@ -166,14 +166,14 @@ ketupa license-service status
 RUN 先检查内嵌归档，再安装到独立目录：
 
 ```bash
-sh ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run --check
-sudo sh ketupa-ai-fabric-kernel-legacy-1.0.2-x64.run --prefix /opt/ketupa-ai-fabric-kernel-legacy-1.0.2 --command ketupa-legacy
+sh openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run --check
+sudo sh openketupa-ai-fabric-kernel-legacy-1.0.2-x64.run --prefix /opt/ketupa-ai-fabric-kernel-legacy-1.0.2 --command ketupa-legacy
 ```
 
 TAR.GZ：
 
 ```bash
-tar -xzf ketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz
+tar -xzf openketupa-ai-fabric-kernel-legacy-1.0.2-x64.tar.gz
 cd ketupa-ai-fabric-kernel-legacy-1.0.2-x64
 sudo ./ketupa-setup --prefix /opt/ketupa-ai-fabric-kernel-legacy-1.0.2 --command ketupa-legacy
 ```

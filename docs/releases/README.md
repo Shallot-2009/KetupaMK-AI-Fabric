@@ -19,7 +19,7 @@ Each row groups one version. Do not mix standard and EL8-compatible Linux builds
 | [Runtime 1.0.0](openketupamk-runtime-v1.0.0.md) | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Windows-x64-Setup.exe) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-installer_1.0.0_amd64.deb) · [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Linux-x64.tar.gz) | — |
 | [Beta](openketupamk-beta.md) | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-Windows-x64-Setup.exe) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-linux-amd64.deb) · [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-linux-x64.tar.gz) | — |
 
-Verify [SHA256SUMS](../../SHA256SUMS) · [Installation guide](../installation/README.md) · [Original legacy archive](openketupamk-kernel-legacy-v1.0.2.md) · [Tag map](../../releases/tag-map.json)
+Verify [SHA256SUMS](../../SHA256SUMS) · [Installation guide](../installation/README.md) · [Tag map](../../releases/tag-map.json)
 
 </details>
 
@@ -40,6 +40,6 @@ Verify [SHA256SUMS](../../SHA256SUMS) · [Installation guide](../installation/RE
 | [Runtime 1.0.0](openketupamk-runtime-v1.0.0.md) | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Windows-x64-Setup.exe) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-installer_1.0.0_amd64.deb) · [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-runtime-v1.0.0/ketupa-runtime-1.0.0-Linux-x64.tar.gz) | — |
 | [Beta](openketupamk-beta.md) | [EXE](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-Windows-x64-Setup.exe) | [DEB](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-linux-amd64.deb) · [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-beta/openketupa-Beta-linux-x64.tar.gz) | — |
 
-核对 [SHA256SUMS](../../SHA256SUMS) · [安装指南](../installation/README.md) · [历史旧内核归档](openketupamk-kernel-legacy-v1.0.2.md) · [标签映射](../../releases/tag-map.json)
+核对 [SHA256SUMS](../../SHA256SUMS) · [安装指南](../installation/README.md) · [标签映射](../../releases/tag-map.json)
 
 </details>

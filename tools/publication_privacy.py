@@ -12,6 +12,8 @@ HISTORY_MAP_SHA256 = '4b1bf1887f970e4419da40ebcb02f69dd0fb9ef608b99c90746acdd7cf
 PUBLICATION_REVISION_SHA256 = '9ce3440e01c4e74bb634a654feb6054ff640fb3e993e3ba4cd4e67702cb82921'
 PRE_CLOCK_PUBLICATION = '3e54572752e2dd763d272e9a4b8e79e0fded3268'
 CLOCK_TAG = 'openketupamk-v1.0.4'
+ARCHIVED_LEGACY_TAG = 'openketupamk-kernel-legacy-v1.0.2'
+UNIFIED_102_TAG = 'openketupamk-v1.0.2'
 CLOCK_ASSETS = {
     'Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe': (414818207, '6855ab44e2d392fb8972dc3241bca58e39f3ccac0c9587869f8b869906473ceb'),
     'ketupa-ai-fabric-linux-1.0.4-x64.tar.gz': (393467795, '392a5f76ffba602ffe7c19e5bef66456943951597e6b7545dde662e7d8fc9365'),
@@ -109,6 +111,13 @@ def verify_current_publication(root, require, git, language_sections, checksum_m
             require(asset['download_url'] == pinned['url'] == url, 'Current download URL changed')
             require(re.fullmatch(r'[0-9a-f]{64}', asset['sha256']) and asset['size_bytes'] > 0,
                     'Invalid current package size or digest')
+            if tag == ARCHIVED_LEGACY_TAG:
+                mirrors = [row for row in current_releases[UNIFIED_102_TAG]['assets']
+                           if row['name'] == 'open' + asset['name']]
+                require(len(mirrors) == 1 and mirrors[0]['sha256'] == asset['sha256']
+                        and mirrors[0]['size_bytes'] == asset['size_bytes'],
+                        'Archived 1.0.2 mirror does not match the unified download')
+                url = mirrors[0]['download_url']
             for note in notes.values():
                 require(url in note and asset['sha256'] in note, 'Maintained bilingual release note is stale: ' + tag)
             observed[key] = asset
