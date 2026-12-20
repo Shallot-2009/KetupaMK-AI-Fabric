@@ -2,6 +2,18 @@
 
 [Home](../../README.md) · [1.0.3 标准版](openketupamk-v1.0.3.md) · [GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.3)
 
+<details name="readme-language">
+<summary><strong>English</strong></summary>
+
+The [complete 1.0.3 release](openketupamk-v1.0.3.md) groups Windows, standard Linux and EL8 in one place, with downloads and SHA-256. Choose one compatible package format and do not mix ABIs.
+
+</details>
+
+<details name="readme-language" open>
+<summary><strong>简体中文</strong></summary>
+
+[完整 1.0.3 发布页](openketupamk-v1.0.3.md) 已集中列出 Windows、标准 Linux 与 EL8 的下载和 SHA-256。按实际系统选一种格式，不混装 ABI。
+
 **历史预览版 / Historical preview**。面向 Linux x86_64 / glibc 2.28+ 的 EL8 兼容环境，保留 1.0.3 CIR 工作流、Touchstone/DDR 处理与 Skill、Agent、MCP 接入。与标准 Linux 1.0.3 分开选择，不混装两种 ABI。
 
 | 格式 / Format | 下载 / Download | 字节 / Bytes |
@@ -21,3 +33,5 @@ Choose one format for one installation. The compatibility build targets EL8/glib
 6d433003b615b2aef29fb38c4ada74d3e698e826bcfd8a6510fda43a55a59130  ketupa-ai-fabric-kernel-legacy-1.0.3-1.x86_64.rpm
 0312182341610e80f809d1bef1b527384a94026cd3463768ab77b33b3b32c2cb  ketupa-ai-fabric-kernel-legacy-1.0.3-x64.run
 ```
+
+</details>

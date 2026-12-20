@@ -10,6 +10,17 @@ import re
 
 HISTORY_MAP_SHA256 = '4b1bf1887f970e4419da40ebcb02f69dd0fb9ef608b99c90746acdd7cf29c007'
 PUBLICATION_REVISION_SHA256 = '9ce3440e01c4e74bb634a654feb6054ff640fb3e993e3ba4cd4e67702cb82921'
+PRE_CLOCK_PUBLICATION = '3e54572752e2dd763d272e9a4b8e79e0fded3268'
+CLOCK_TAG = 'openketupamk-v1.0.4'
+CLOCK_ASSETS = {
+    'Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe': (414818207, '6855ab44e2d392fb8972dc3241bca58e39f3ccac0c9587869f8b869906473ceb'),
+    'ketupa-ai-fabric-linux-1.0.4-x64.tar.gz': (393467795, '392a5f76ffba602ffe7c19e5bef66456943951597e6b7545dde662e7d8fc9365'),
+    'ketupa-ai-fabric-linux_1.0.4_amd64.deb': (393360878, '3ff7ae6cdb4e37140bcd85ace9863c401a94ebaf6f2c29c20d73126a1798b972'),
+    'ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz': (392722293, '7c4735db21a9d16956a544ea95df1c647fac1aef5385b2413b34735b99e16298'),
+    'ketupa-ai-fabric-kernel-legacy_1.0.4_amd64.deb': (392369490, '2eaf2a5fa65529076aa9d5dfcd3245607e49d4b4b6eacc99bb06360b66d9e3db'),
+    'ketupa-ai-fabric-kernel-legacy-1.0.4-1.x86_64.rpm': (346657983, '6a81f4f294abfb53bb9797e3c3fbb2a7667d41528a37d6c972dc959cd0d639d6'),
+    'ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run': (392723176, 'd2f186752090253c13151546e405d5b80b4818fac4bb6c0aa1dd9306b0d8ee47'),
+}
 
 
 def pinned_json(root, name, digest):
@@ -61,14 +72,37 @@ def verify_current_publication(root, require, git, language_sections, checksum_m
                     and asset['bytes'] == change['bytes'], 'Maintained public identity mismatch')
         else:
             require(asset == previous, 'Unrelated public package changed')
+    baseline = json.loads(git('show', PRE_CLOCK_PUBLICATION + ':releases/manifest.json'))
+    dated = json.loads((root / 'releases/clock-refresh-104.json').read_text('utf-8'))
+    require(dated['repository'] == repository and dated['tag'] == CLOCK_TAG,
+            'Unexpected clock refresh repository or tag')
+    require(len(dated['packages']) == 7 and
+            {a['name']: (a['size_bytes'], a['sha256']) for a in dated['packages']} == CLOCK_ASSETS,
+            'The clock refresh must match the seven reviewed packages')
+    old_releases = {r['tag']: r for r in baseline['releases']}
+    current_releases = {r['tag']: r for r in manifest['releases']}
+    require(len(current_releases) == len(manifest['releases']) and set(old_releases) == set(current_releases),
+            'Unexpected release membership change')
+    require(all(row == current_releases[key] for key, row in old_releases.items() if key != CLOCK_TAG),
+            'An older release changed during the 1.0.4 refresh')
+    require(current_releases[CLOCK_TAG]['assets'] == dated['packages'] and current_releases[CLOCK_TAG]['prerelease'],
+            'Current 1.0.4 release does not match the verified preview refresh')
     observed = {}
     for release in manifest['releases']:
         tag = release['tag']
         notes = language_sections((root / f'docs/releases/{tag}.md').read_text('utf-8'))
         for asset in release['assets']:
             key = (tag, asset['name'])
-            require(key in expected and key not in observed, 'Unexpected or duplicate public attachment')
-            pinned = expected[key]
+            require(key not in observed, 'Duplicate public attachment')
+            pinned = expected.get(key)
+            if pinned is None:
+                # 1.0.3 legacy attachments and 1.0.4 were added after the
+                # historical privacy review. Their current identities are
+                # independently bound by the baseline and refresh above.
+                pinned = {'bytes': asset['size_bytes'], 'sha256': asset['sha256'],
+                          'id': asset['github_asset_id'], 'url': asset['download_url']}
+            require(isinstance(asset['github_asset_id'], int) and asset['github_asset_id'] > 0,
+                    'Invalid GitHub asset ID')
             require(asset['size_bytes'] == pinned['bytes'] and asset['sha256'] == pinned['sha256']
                     and asset['github_asset_id'] == pinned['id'], 'Current attachment identity changed')
             url = f'https://github.com/{repository}/releases/download/{tag}/{asset["name"]}'
@@ -78,11 +112,13 @@ def verify_current_publication(root, require, git, language_sections, checksum_m
             for note in notes.values():
                 require(url in note and asset['sha256'] in note, 'Maintained bilingual release note is stale: ' + tag)
             observed[key] = asset
-    require(set(observed) == set(expected), 'Current catalog omits a public attachment')
+    require(set(expected) <= set(observed) and len(observed) == 37,
+            'Current catalog omits a public attachment')
     require(checksum_map('SHA256SUMS') == {a['name']: a['sha256'] for a in observed.values()},
             'Current SHA256SUMS disagrees with current attachments')
     mapping = json.loads((root / 'releases/tag-map.json').read_text('utf-8'))
-    require(mapping['tags'] == revision['current_tags'], 'Pinned current tag map changed')
+    require(mapping == json.loads(git('show', PRE_CLOCK_PUBLICATION + ':releases/tag-map.json'))
+            and all(row in mapping['tags'] for row in revision['current_tags']), 'Pinned current tag map changed')
     require({r['tag'] for r in mapping['tags']} == {r['tag'] for r in manifest['releases']} | {'legacy-v0.0.3'},
             'Current tags and releases disagree')
     for row in mapping['tags']:
@@ -90,7 +126,7 @@ def verify_current_publication(root, require, git, language_sections, checksum_m
                 'Protected published tag target changed: ' + row['tag'])
     for name in ['README.md', 'README.zh-CN.md']:
         home = (root / name).read_text('utf-8')
-        for key, asset in expected.items():
-            if key[0] == 'openketupamk-v1.0.3':
-                require(asset['url'] in home, 'Current installer missing from product README')
+        for key, asset in observed.items():
+            if key[0] in {'openketupamk-v1.0.3', CLOCK_TAG}:
+                require(asset['download_url'] in home, 'Current installer missing from product README')
     return len(observed)

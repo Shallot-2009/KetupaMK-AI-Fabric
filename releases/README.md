@@ -10,6 +10,7 @@
 This directory holds machine-readable records, not installer binaries.
 
 - [manifest.json](manifest.json): exact filenames, byte sizes, SHA-256 values, original publication times, and download URLs.
+- [1.0.4 refresh verification](clock-refresh-104.json): the seven current GitHub asset IDs and their verified digests.
 - [tag-map.json](tag-map.json): historical tags and their exact commit targets; new release targets are appended without moving existing tags.
 - [Root SHA256SUMS](../SHA256SUMS): installer checksums for command-line verification.
 
@@ -23,6 +24,7 @@ For downloads and notes, use the [release index](../docs/releases/README.md). Pr
 本目录保存机器可读的发行记录，不存放安装包二进制。
 
 - [manifest.json](manifest.json)：准确文件名、字节数、SHA-256、原始发布时间与下载 URL。
+- [1.0.4 更新校验](clock-refresh-104.json)：当前七个 GitHub 附件的 ID 和已核验摘要。
 - [tag-map.json](tag-map.json)：历史标签及准确提交指向；新发行只追加记录，不移动已有标签。
 - [根目录 SHA256SUMS](../SHA256SUMS)：供命令行验证的安装包校验值。
 
