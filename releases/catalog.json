@@ -30,8 +30,8 @@
       "label": "1.0.2",
       "state": "historical-preview",
       "description": {
-        "en": "Historical preview. Windows, standard Linux and EL8 installers are published together. The independent EL8 mirror is a draft archive; all four corresponding public installers are available here.",
-        "zh": "历史预览版。Windows、标准 Linux、EL8 安装包合并展示。独立 EL8 镜像已收为草稿归档，其四个对应公开安装包均可在本页下载。"
+        "en": "Historical preview. One 1.0.2 release contains Windows, standard Linux and four EL8 formats. The former standalone EL8 tag is retired; its original source commit is preserved.",
+        "zh": "历史预览版。1.0.2 统一提供 Windows、标准 Linux 和四种 EL8 格式。原独立 EL8 标签已合并撤下，原源码提交完整保留。"
       }
     },
     "openketupamk-v1.0.1": {
@@ -71,7 +71,10 @@
     {
       "tag": "openketupamk-kernel-legacy-v1.0.2",
       "state": "draft-archive",
-      "canonical_tag": "openketupamk-v1.0.2"
+      "canonical_tag": "openketupamk-v1.0.2",
+      "tag_retired": true,
+      "source_commit": "51b623dae788a8d12e960ead6fe7681a733c6452",
+      "original_tag_object": "2cf1fc2e8f50b7d8980286e01bdef9957accc83c"
     },
     {
       "tag": "legacy-v0.0.3",

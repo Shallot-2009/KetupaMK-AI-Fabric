@@ -15,7 +15,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 from publication_privacy import resolved_ref, verify_current_publication
-from render_release_docs import verify as verify_release_docs
+from render_release_docs import verify as verify_release_docs, source_ref
 HISTORICAL_RELEASE_SNAPSHOT = '7b09ba6ac87a80b62b7eef65d5c5136bb297e2ec'
 PRIVACY_SOURCE_MANIFEST_SHA256 = 'f886c196c9bb0868f2b3cc5bae297d8945633e42423231f31b2f0696785f0be1'
 FOUNDATION_COMMIT = 'b5f44c111fef3d32b5cdeb3c18d4af40e5c81306'
@@ -304,7 +304,7 @@ def verify_releases():
         if expected == 'self':
             expected = git('rev-parse', 'HEAD').decode().strip()
         require(bool(re.fullmatch(r'[0-9a-f]{40}', expected)), 'Invalid tag commit: ' + row['tag'])
-        require(subprocess.run(['git', 'merge-base', '--is-ancestor', resolved_ref(ROOT, expected), row['tag']], cwd=ROOT).returncode == 0,
+        require(subprocess.run(['git', 'merge-base', '--is-ancestor', resolved_ref(ROOT, expected), source_ref(ROOT, row['tag'])], cwd=ROOT).returncode == 0,
                 'Historical tag is not an ancestor of the pinned current publication: ' + row['tag'])
     return len(assets)
 

@@ -25,7 +25,7 @@ Linux TAR.GZ and DEB are alternative formats. [Installation](../installation/REA
 
 All seven installers are in the primary 1.0.2 release. For older environments, see the [EL8 compatibility notes](openketupamk-kernel-legacy-v1.0.2.md). Prefer RPM on Rocky/RHEL/AlmaLinux 8; verify DEB dependencies on Ubuntu/Debian. Choose one format and do not mix standard and legacy Linux in the same installation.
 
-Source snapshots (not installers): standard [ZIP](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-v1.0.2.zip) / [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-v1.0.2.tar.gz) · legacy [ZIP](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-kernel-legacy-v1.0.2.zip) / [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-kernel-legacy-v1.0.2.tar.gz).
+Source snapshots (not installers): standard [ZIP](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-v1.0.2.zip) / [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-v1.0.2.tar.gz) · legacy [ZIP](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/51b623dae788a8d12e960ead6fe7681a733c6452.zip) / [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/51b623dae788a8d12e960ead6fe7681a733c6452.tar.gz).
 
 ## Version scope
 
@@ -72,7 +72,7 @@ Linux 的 TAR.GZ 与 DEB 二选一。[安装说明](../installation/README.md) �
 
 1.0.2 的 7 个安装包都在主发行页。较旧系统请查看 [EL8 兼容说明](openketupamk-kernel-legacy-v1.0.2.md)：Rocky/RHEL/AlmaLinux 8 优先 RPM，Ubuntu/Debian 使用 DEB 前核对依赖。任选一种格式，标准版和旧内核版不要混装。
 
-源码快照（不是安装包）：标准版 [ZIP](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-v1.0.2.zip) / [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-v1.0.2.tar.gz) · 旧内核 [ZIP](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-kernel-legacy-v1.0.2.zip) / [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-kernel-legacy-v1.0.2.tar.gz)。
+源码快照（不是安装包）：标准版 [ZIP](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-v1.0.2.zip) / [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-v1.0.2.tar.gz) · 旧内核 [ZIP](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/51b623dae788a8d12e960ead6fe7681a733c6452.zip) / [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/51b623dae788a8d12e960ead6fe7681a733c6452.tar.gz)。
 
 ## 本版范围
 

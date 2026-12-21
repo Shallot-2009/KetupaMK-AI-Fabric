@@ -66,6 +66,12 @@ def load(root):
         if row['state'] == 'draft-archive' and (releases[tag].get('visibility') != row['state']
                 or releases[tag].get('canonical_tag') != row['canonical_tag'] or row['canonical_tag'] not in public):
             raise ValueError('Archive record has no canonical public release: ' + tag)
+    retired = [row for row in archives.values() if row.get('tag_retired')]
+    if (len(retired) != 1 or retired[0]['tag'] != LEGACY_102
+            or retired[0]['canonical_tag'] != 'openketupamk-v1.0.2'
+            or retired[0]['source_commit'] != tags[LEGACY_102]
+            or retired[0]['original_tag_object'] != '2cf1fc2e8f50b7d8980286e01bdef9957accc83c'):
+        raise ValueError('Only the reviewed 1.0.2 legacy tag may be replaced by its pinned source commit')
     return catalog, manifest, releases, tags
 
 
@@ -106,14 +112,30 @@ def details(en, zh):
             f'<details name="readme-language" open>\n<summary><strong>简体中文</strong></summary>\n\n{zh}\n\n</details>\n')
 
 
-def source_links(tag):
-    return f'[ZIP]({BASE}/archive/refs/tags/{tag}.zip) / [TAR.GZ]({BASE}/archive/refs/tags/{tag}.tar.gz)'
+def source_links(reference):
+    archive = reference if re.fullmatch(r'[0-9a-f]{40}', reference) else 'refs/tags/' + reference
+    return f'[ZIP]({BASE}/archive/{archive}.zip) / [TAR.GZ]({BASE}/archive/{archive}.tar.gz)'
+
+
+def source_ref(root, tag):
+    catalog, _, _, _ = load(root)
+    retired = next((row for row in catalog['archives'] if row['tag'] == tag and row.get('tag_retired')), None)
+    return retired['source_commit'] if retired else tag
+
+
+def retire_snapshot_urls(text, catalog):
+    for row in catalog['archives']:
+        if not row.get('tag_retired'):
+            continue
+        text = text.replace(f'{BASE}/tree/{row["tag"]}', f'{BASE}/tree/{row["source_commit"]}')
+        text = text.replace(f'{BASE}/archive/refs/tags/{row["tag"]}.', f'{BASE}/archive/{row["source_commit"]}.')
+    return text
 
 
 def tag_index(catalog, tags, lang):
     zh = lang == 'zh'
-    order = ('产品版本由新到旧，其后是独立 Runtime 与 Beta。兼容版历史标签列在所属版本下方。' if zh else
-             'Product versions descend numerically, followed by standalone Runtime and Beta. Historical compatibility tags appear under their parent version.')
+    order = ('产品版本由新到旧，其后是独立 Runtime 与 Beta。EL8 源码归档并入所属版本，不再单列重复标签。' if zh else
+             'Product versions descend numerically, followed by standalone Runtime and Beta. EL8 source archives are included with their parent version, without duplicate tags.')
     platform = 'GitHub 原生 Tags 页按平台规则排列；这里是手工维护的版本顺序。源码归档不是安装包。' if zh else 'GitHub orders its native Tags page independently; this is the maintained version order. Source snapshots are not installers.'
     heading = '| 标签 | 状态 | 固定提交 | 安装包 | 源码 |' if zh else '| Tag | Status | Pinned commit | Installers | Source |'
     table = [heading, '| --- | --- | --- | --- | --- |']
@@ -121,15 +143,20 @@ def tag_index(catalog, tags, lang):
     def row(tag, state, target, child=False):
         commit = tags[tag]
         prefix = '↳ ' if child else ''
+        sources = source_links(tag)
+        for archive in catalog['archives']:
+            if archive.get('canonical_tag') == tag and archive.get('tag_retired'):
+                ref = archive['source_commit']
+                sources += f'<br>EL8 [`{ref[:12]}`]({BASE}/tree/{ref}) · {source_links(ref)}'
         return (f'| {prefix}[`{tag}`]({BASE}/tree/{tag}) | {state_text(state, lang)} '
-                f'| [`{commit[:12]}`]({BASE}/commit/{commit}) | {target} | {source_links(tag)} |')
+                f'| [`{commit[:12]}`]({BASE}/commit/{commit}) | {target} | {sources} |')
 
     for tag in catalog['public_order']:
         title_link = '发行页' if zh else 'Release'
         release_link = f'[{title_link}]({BASE}/releases/tag/{tag})'
         table.append(row(tag, catalog['releases'][tag]['state'], release_link))
         for archive in catalog['archives']:
-            if archive.get('canonical_tag') == tag:
+            if archive.get('canonical_tag') == tag and not archive.get('tag_retired'):
                 table.append(row(archive['tag'], archive['state'], release_link, child=True))
     standalone = [archive for archive in catalog['archives'] if not archive.get('canonical_tag')]
     if standalone:
@@ -208,7 +235,7 @@ def document_outputs(root):
                                       + details(*(tag_index(catalog, tags, lang) for lang in ('en', 'zh'))))
     for tag in (*catalog['public_order'], LEGACY_102, 'openketupamk-kernel-legacy-v1.0.3'):
         path = f'docs/releases/{tag}.md'
-        source = (root / path).read_text(encoding='utf-8')
+        source = retire_snapshot_urls((root / path).read_text(encoding='utf-8'), catalog)
         if tag in catalog['public_order']:
             release = releases[tag]
             release['name'] = title(catalog['releases'][tag]['label'], release['assets'])
@@ -223,7 +250,7 @@ def document_outputs(root):
 
 
 def github_notes(root):
-    catalog, _, releases, _ = load(root)
+    catalog, _, releases, tags = load(root)
     rows = []
     for tag in catalog['public_order']:
         item, release = catalog['releases'][tag], releases[tag]
@@ -241,9 +268,9 @@ def github_notes(root):
                       '', '## 源码快照 / Source snapshots', '', source_links(tag) + ' · 源码快照不是安装包 / Not installers.'))
         if tag == 'openketupamk-v1.0.2':
             parts.extend(('', '### 1.0.2 旧内核归档 / EL8 compatibility archive', '',
-                          f'原标签 / Original tag: [`{LEGACY_102}`]({BASE}/tree/{LEGACY_102})', '',
+                          f'原源码提交 / Original source commit: [`{tags[LEGACY_102][:12]}`]({BASE}/tree/{tags[LEGACY_102]})', '',
                           f'[旧内核说明 / EL8 notes]({BASE}/blob/main/docs/releases/{LEGACY_102}.md) · '
-                          f'源码快照 / Source: {source_links(LEGACY_102)}', '',
+                          f'源码快照 / Source: {source_links(tags[LEGACY_102])}', '',
                           '旧内核的 4 个安装包在上方「旧系统 Linux / EL8 x64」一行。 / '
                           'The four EL8 installers are in the EL8 x64 row above.'))
         rows.append({'tag': tag, 'title': title(item['label'], release['assets']), 'prerelease': release['prerelease'],

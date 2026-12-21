@@ -23,6 +23,8 @@ Tag-map commits must be full commit hashes. A tagged publication snapshot may us
 
 GitHub Actions runs the same command. A shallow clone must fetch the original history and tags before validation. Changes to published artifact baselines require explicit review; editing a manifest alone must not redefine the preserved foundation.
 
+The redundant standalone EL8 1.0.2 tag is retired into the main 1.0.2 release. Its original commit remains pinned in the unchanged tag map and reachable from main. The checker requires this one retired tag to be absent and the original source commit to remain available; all other published tag targets and installer identities are still verified. Do not recreate the retired tag with `git push --tags`.
+
 </details>
 
 <details name="readme-language" open>
@@ -43,5 +45,7 @@ python3 tools/check_repository.py
 标签映射应记录完整提交哈希；已打标签的发布快照可使用 `self` 表示自身 HEAD，后续 `main` 提交改记具体哈希。检查器仍要求本地标签解析一致，不放宽六个原有标签基准。兼容版脱敏验收记录区分提供的既往测试与本次发布核验。
 
 GitHub Actions 执行相同命令。浅克隆需先取得原始历史和标签。已发布文件基准的变更需要明确审核，不应只修改清单就重新定义基础项目的保全依据。
+
+重复的独立 EL8 1.0.2 标签已并入主 1.0.2 发行。原提交继续由未改变的标签映射固定，并从 main 历史保持可达。检查器要求这一条已撤下标签不存在、原源码提交仍可访问；其他已发布标签指向和全部安装包身份仍严格核验。不要用 `git push --tags` 重新创建已撤下标签。
 
 </details>

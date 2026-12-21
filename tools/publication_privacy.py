@@ -7,7 +7,7 @@ from functools import lru_cache
 import hashlib
 import json
 import re
-from render_release_docs import load as load_catalog, title as release_title
+from render_release_docs import load as load_catalog, title as release_title, source_ref
 
 HISTORY_MAP_SHA256 = '4b1bf1887f970e4419da40ebcb02f69dd0fb9ef608b99c90746acdd7cf29c007'
 PUBLICATION_REVISION_SHA256 = '9ce3440e01c4e74bb634a654feb6054ff640fb3e993e3ba4cd4e67702cb82921'
@@ -144,8 +144,13 @@ def verify_current_publication(root, require, git, language_sections, checksum_m
     require({r['tag'] for r in mapping['tags']} == {r['tag'] for r in manifest['releases']} | {'legacy-v0.0.3'},
             'Current tags and releases disagree')
     for row in mapping['tags']:
-        require(git('rev-parse', row['tag'] + '^{commit}').decode().strip() == row['commit'],
+        reference = source_ref(root, row['tag'])
+        require(git('rev-parse', reference + '^{commit}').decode().strip() == row['commit'],
                 'Protected published tag target changed: ' + row['tag'])
+        if reference != row['tag']:
+            require(not git('for-each-ref', '--format=%(refname)', 'refs/tags/' + row['tag']).strip(),
+                    'Retired duplicate tag was recreated: ' + row['tag'])
+            git('merge-base', '--is-ancestor', reference, 'HEAD')
     for name in ['README.md', 'README.zh-CN.md']:
         home = (root / name).read_text('utf-8')
         for key, asset in observed.items():

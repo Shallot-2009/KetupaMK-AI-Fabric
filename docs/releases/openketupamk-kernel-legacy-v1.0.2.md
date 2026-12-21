@@ -9,7 +9,7 @@
 
 **Pre-release · Linux x86_64 / amd64 · application and runtime environment**
 
-Tag: [`openketupamk-kernel-legacy-v1.0.2`](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tree/openketupamk-kernel-legacy-v1.0.2) · [1.0.2 GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.2) · [All tags](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tags)
+Release: [`openketupamk-v1.0.2`](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.2) · Original EL8 source: [`51b623dae788`](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tree/51b623dae788a8d12e960ead6fe7681a733c6452) · [All tags](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tags)
 
 This is the 1.0.2 compatibility distribution for older Linux userspaces, including Rocky/RHEL 8 and Ubuntu 20.04. It retains the 1.0.2 application scope while lowering the binary ABI baseline. It installs KetupaMK and its private runtime; it does not install or replace the Linux operating system, kernel, or host glibc. The `kernel-legacy` filename identifies this compatibility flavour, not a different historical application version.
 
@@ -33,7 +33,7 @@ All four files deliver the same signed application/runtime environment in altern
 | Separate installation prefix | RUN; run --check first |
 | Manual/offline extraction | TAR.GZ |
 
-These four EL8 installers are listed alongside the Windows and standard Linux choices on the [unified 1.0.2 page](openketupamk-v1.0.2.md). The old tag is retained as a source snapshot: [ZIP](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-kernel-legacy-v1.0.2.zip) / [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-kernel-legacy-v1.0.2.tar.gz).
+These four EL8 installers are listed alongside the Windows and standard Linux choices on the [unified 1.0.2 page](openketupamk-v1.0.2.md). The duplicate tag is retired; the unchanged source is retained by its pinned commit: [ZIP](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/51b623dae788a8d12e960ead6fe7681a733c6452.zip) / [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/51b623dae788a8d12e960ead6fe7681a733c6452.tar.gz).
 
 ## System baseline
 
@@ -84,7 +84,7 @@ The TAR package includes the Linux compatibility guide, runtime inventory, signa
 
 **预发布 · Linux x86_64 / amd64 · 应用与运行环境安装包**
 
-标签：[`openketupamk-kernel-legacy-v1.0.2`](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tree/openketupamk-kernel-legacy-v1.0.2) · [1.0.2 GitHub Release](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.2) · [全部标签](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tags)
+统一发行：[`openketupamk-v1.0.2`](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.2) · EL8 原源码：[`51b623dae788`](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tree/51b623dae788a8d12e960ead6fe7681a733c6452) · [全部标签](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tags)
 
 这是面向较旧 Linux 用户空间的 1.0.2 兼容发行组，包括 Rocky/RHEL 8 和 Ubuntu 20.04。它保留 1.0.2 应用范围，降低二进制 ABI 依赖基线，安装 KetupaMK 及其私有运行环境；不会安装或替换 Linux 操作系统、内核或宿主 glibc。文件名中的 `kernel-legacy` 表示兼容构建类型，不是回退到历史业务版本。
 
@@ -108,7 +108,7 @@ The TAR package includes the Linux compatibility guide, runtime inventory, signa
 | 独立安装目录 | RUN，先执行 --check |
 | 手动或离线解压 | TAR.GZ |
 
-这四个 EL8 安装包与 Windows、标准 Linux 一并列在 [1.0.2 主发行页](openketupamk-v1.0.2.md)。旧标签保留源码快照：[ZIP](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-kernel-legacy-v1.0.2.zip) / [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/openketupamk-kernel-legacy-v1.0.2.tar.gz)。
+这四个 EL8 安装包与 Windows、标准 Linux 一并列在 [1.0.2 主发行页](openketupamk-v1.0.2.md)。重复标签已撤下，原源码通过固定提交完整保留：[ZIP](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/51b623dae788a8d12e960ead6fe7681a733c6452.zip) / [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/51b623dae788a8d12e960ead6fe7681a733c6452.tar.gz)。
 
 ## 系统基线
 

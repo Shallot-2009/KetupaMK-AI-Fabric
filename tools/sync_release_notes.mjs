@@ -67,8 +67,17 @@ if (mode === '--apply') {
 
 async function verifyTags() {
   const refs = await api('/git/matching-refs/tags/');
-  const relevant = refs.filter((row) => tagMap.tags.some(({ tag }) => row.ref === `refs/tags/${tag}`));
-  assert.equal(relevant.length, tagMap.tags.length);
+  const retired = catalog.archives.filter((row) => row.tag_retired);
+  assert.equal(retired.length, 1);
+  assert.equal(retired[0].tag, 'openketupamk-kernel-legacy-v1.0.2');
+  assert.equal(retired[0].canonical_tag, 'openketupamk-v1.0.2');
+  assert.equal(retired[0].source_commit, tagMap.tags.find((row) => row.tag === retired[0].tag)?.commit);
+  assert.ok(!refs.some((row) => row.ref === `refs/tags/${retired[0].tag}`), 'Retired duplicate tag is still advertised');
+  const archivedCommit = await api(`/git/commits/${retired[0].source_commit}`);
+  assert.equal(archivedCommit.sha, retired[0].source_commit, 'Original EL8 source commit is unavailable');
+  const active = tagMap.tags.filter((row) => !retired.some(({ tag }) => row.tag === tag));
+  const relevant = refs.filter((row) => active.some(({ tag }) => row.ref === `refs/tags/${tag}`));
+  assert.equal(relevant.length, active.length);
   for (const row of relevant) {
     let ref = row.object;
     for (let depth = 0; ref.type === 'tag' && depth < 4; depth++)
