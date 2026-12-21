@@ -1,0 +1,20 @@
+{
+  "pkg": {
+    "channels": 20,
+    "completed": 20,
+    "failed": 0,
+    "worker_elapsed_sum_seconds": 18196.651157,
+    "source": "logs/global/progress.log",
+    "excerpt_lines": 113,
+    "mode": 0
+  },
+  "slt-pcb": {
+    "channels": 20,
+    "completed": 20,
+    "failed": 0,
+    "worker_elapsed_sum_seconds": 13743.39136,
+    "source": "logs/global/progress.log",
+    "excerpt_lines": 113,
+    "mode": 0
+  }
+}

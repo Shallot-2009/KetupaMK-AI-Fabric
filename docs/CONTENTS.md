@@ -55,6 +55,19 @@ Recommended order: install/authorize → first project → batch workflow → re
 | [可直接改写的 AI 提示词 / Adaptable AI prompts](ai/PROMPTS.md) | Maintained · `1.0.4-examples` |
 | [接入 AI/LLM，或独立自动化 / AI/LLM integration or standalone automation](ai/README.md) | Maintained · `1.0.4-examples` |
 
+## Measured engineering cases
+
+| Document | Status / scope |
+| --- | --- |
+| [从自然语言任务到工程交付](engineering-case-studies/ARCHITECTURE.md) | Maintained · `see-document` |
+| [工程任务参考提示词](engineering-case-studies/PROMPTS.md) | Maintained · `see-document` |
+| [材料与脱敏说明](engineering-case-studies/PUBLICATION.md) | Maintained · `see-document` |
+| [KetupaMK 工程实测案例](engineering-case-studies/README.md) | Maintained · `see-document` |
+| [运行过程、资源与结果](engineering-case-studies/RUN_RESULTS.md) | Maintained · `see-document` |
+| [实际运行日志与测量数据](engineering-case-studies/logs/README.md) | Maintained · `see-document` |
+| [PKG_DEMO LPDDR 封装模型自动提取与 DDR 通道仿真报告](engineering-case-studies/reports/REPORT_LPDDR_PKG.md) | Maintained · `see-document` |
+| [PCB_SLT LPDDR PCB 模型自动提取与 DDR 通道仿真报告](engineering-case-studies/reports/REPORT_SLT_PCB.md) | Maintained · `see-document` |
+
 ## Diagnosis and security
 
 | Document | Status / scope |
@@ -161,6 +174,19 @@ Recommended order: install/authorize → first project → batch workflow → re
 | [LLM 工程契约 / LLM engineering contract](ai/LLM_GUIDE.md) | 维护中 · `1.0.4-examples` |
 | [可直接改写的 AI 提示词 / Adaptable AI prompts](ai/PROMPTS.md) | 维护中 · `1.0.4-examples` |
 | [接入 AI/LLM，或独立自动化 / AI/LLM integration or standalone automation](ai/README.md) | 维护中 · `1.0.4-examples` |
+
+## 工程实测案例
+
+| 文档 | 状态 / 范围 |
+| --- | --- |
+| [从自然语言任务到工程交付](engineering-case-studies/ARCHITECTURE.md) | 维护中 · `see-document` |
+| [工程任务参考提示词](engineering-case-studies/PROMPTS.md) | 维护中 · `see-document` |
+| [材料与脱敏说明](engineering-case-studies/PUBLICATION.md) | 维护中 · `see-document` |
+| [KetupaMK 工程实测案例](engineering-case-studies/README.md) | 维护中 · `see-document` |
+| [运行过程、资源与结果](engineering-case-studies/RUN_RESULTS.md) | 维护中 · `see-document` |
+| [实际运行日志与测量数据](engineering-case-studies/logs/README.md) | 维护中 · `see-document` |
+| [PKG_DEMO LPDDR 封装模型自动提取与 DDR 通道仿真报告](engineering-case-studies/reports/REPORT_LPDDR_PKG.md) | 维护中 · `see-document` |
+| [PCB_SLT LPDDR PCB 模型自动提取与 DDR 通道仿真报告](engineering-case-studies/reports/REPORT_SLT_PCB.md) | 维护中 · `see-document` |
 
 ## 排障与安全
 

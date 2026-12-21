@@ -40,6 +40,11 @@
       "docs/ai/README.md",
       "docs/ai/PROMPTS.md"
     ],
+    "measured_engineering_cases": [
+      "docs/engineering-case-studies/README.md",
+      "docs/engineering-case-studies/RUN_RESULTS.md",
+      "docs/engineering-case-studies/PROMPTS.md"
+    ],
     "diagnose": [
       "docs/troubleshooting/README.md",
       "SECURITY.md"
@@ -152,6 +157,62 @@
       "role": "ai",
       "status": "maintained",
       "version_scope": "1.0.4-examples"
+    },
+    {
+      "path": "docs/engineering-case-studies/ARCHITECTURE.md",
+      "title": "从自然语言任务到工程交付",
+      "role": "case-study",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/engineering-case-studies/PROMPTS.md",
+      "title": "工程任务参考提示词",
+      "role": "case-study",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/engineering-case-studies/PUBLICATION.md",
+      "title": "材料与脱敏说明",
+      "role": "case-study",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/engineering-case-studies/README.md",
+      "title": "KetupaMK 工程实测案例",
+      "role": "case-study",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/engineering-case-studies/RUN_RESULTS.md",
+      "title": "运行过程、资源与结果",
+      "role": "case-study",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/engineering-case-studies/logs/README.md",
+      "title": "实际运行日志与测量数据",
+      "role": "case-study",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/engineering-case-studies/reports/REPORT_LPDDR_PKG.md",
+      "title": "PKG_DEMO LPDDR 封装模型自动提取与 DDR 通道仿真报告",
+      "role": "case-study",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/engineering-case-studies/reports/REPORT_SLT_PCB.md",
+      "title": "PCB_SLT LPDDR PCB 模型自动提取与 DDR 通道仿真报告",
+      "role": "case-study",
+      "status": "maintained",
+      "version_scope": "see-document"
     },
     {
       "path": "docs/governance/README.md",

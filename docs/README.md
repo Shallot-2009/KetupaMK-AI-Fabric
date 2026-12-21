@@ -22,6 +22,7 @@ KetupaMK is an engineering automation platform with optional AI/LLM orchestratio
 | Batch extraction, Signoff, BBS, HSPICE and ADS | [Workflow guide](workflows/README.md) and [commands](workflows/COMMANDS.md) |
 | Review eye reports, Mask annotations and acceptance | [Results checklist](workflows/RESULTS.md) |
 | Connect an AI/LLM | [AI integration](ai/README.md), [input/evidence contract](ai/LLM_GUIDE.md), [prompts](ai/PROMPTS.md) |
+| Inspect measured engineering runs | [Case studies](engineering-case-studies/README.md), [resources and evidence](engineering-case-studies/RUN_RESULTS.md), [task prompts](engineering-case-studies/PROMPTS.md) |
 | Diagnose a failure | [Stage-by-stage troubleshooting](troubleshooting/README.md) |
 | Download and activate the public client license | [License guide](../licenses/README.md) |
 | Find a project or documentation folder | [Project map](PROJECT_MAP.md) |
@@ -58,6 +59,7 @@ KetupaMK 是可选接入 AI/LLM 的工程自动化平台。按任务依次完成
 | 批量提取、Signoff、BBS、HSPICE、ADS | [工作流指南](workflows/README.md)与[命令](workflows/COMMANDS.md) |
 | 检查眼图、Mask 与验收 | [结果验收清单](workflows/RESULTS.md) |
 | 接入 AI/LLM | [AI 接入](ai/README.md)、[输入/结果契约](ai/LLM_GUIDE.md)、[提示词](ai/PROMPTS.md) |
+| 查看实际过程、资源与结果 | [工程案例](engineering-case-studies/README.md)、[运行记录](engineering-case-studies/RUN_RESULTS.md)、[任务提示词](engineering-case-studies/PROMPTS.md) |
 | 排查失败 | [分阶段排障](troubleshooting/README.md) |
 | 下载与激活公开客户端 LIC | [许可证指南](../licenses/README.md) |
 | 查找工程或文档目录 | [项目结构](PROJECT_MAP.md) |

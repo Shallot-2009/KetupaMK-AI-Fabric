@@ -29,6 +29,9 @@ ROUTES = {
     'batch_channels_signoff_bbs_hspice_ads': ['docs/workflows/README.md', 'docs/workflows/COMMANDS.md'],
     'eye_mask_acceptance': ['docs/workflows/RESULTS.md'],
     'connect_llm': ['docs/ai/README.md', 'docs/ai/PROMPTS.md'],
+    'measured_engineering_cases': ['docs/engineering-case-studies/README.md',
+                                   'docs/engineering-case-studies/RUN_RESULTS.md',
+                                   'docs/engineering-case-studies/PROMPTS.md'],
     'diagnose': ['docs/troubleshooting/README.md', 'SECURITY.md'],
     'maintain_publication': ['AGENTS.md', 'docs/governance/README.md', 'tools/README.md'],
     'historical_records': ['history/README.md', 'docs/provenance/README.md'],
@@ -39,6 +42,7 @@ LABELS = {
     'installation': ('Installation and authorization', '安装与授权'),
     'workflow': ('Engineering workflow and acceptance', '工程流程与验收'),
     'ai': ('AI/LLM connection and contracts', 'AI/LLM 接入与契约'),
+    'case-study': ('Measured engineering cases', '工程实测案例'),
     'troubleshooting': ('Diagnosis and security', '排障与安全'),
     'release': ('Version-specific distribution record', '逐版本发行记录'),
     'maintenance': ('Maintenance and source records', '维护与来源记录'),
@@ -58,6 +62,8 @@ def role(path):
         return 'installation'
     if path.startswith(('docs/workflows/', 'docs/quickstart/')):
         return 'workflow'
+    if path.startswith('docs/engineering-case-studies/'):
+        return 'case-study'
     if path.startswith('docs/ai/'):
         return 'ai'
     if path == 'SECURITY.md' or path.startswith('docs/troubleshooting/'):

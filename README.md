@@ -46,6 +46,14 @@ The Windows, Ubuntu 22.04 / 24.04 and EL8-compatible packages were refreshed. Wi
 
 These are configured workflows, not claims that every project or standard has passed acceptance. Compatible EDA software, vendor licenses, approved inputs and version-scoped KetupaMK entitlements remain required. [Capabilities and limits](docs/product/README.md) · [Batch workflow guide](docs/workflows/README.md) · [Result acceptance](docs/workflows/RESULTS.md).
 
+## Measured engineering cases
+
+[Process, resources and results](docs/engineering-case-studies/README.md) · [Agent architecture](docs/engineering-case-studies/ARCHITECTURE.md) · [Prompt templates](docs/engineering-case-studies/PROMPTS.md)
+
+- Two Mode 0 batches on an 8-core laptop with 30.8 GB RAM delivered **40 LPDDR channel models and 2,960 ports**, using two workers with no failed channels. Package and SLT PCB modeling took about 2 h 36 min and 1 h 57 min.
+- A separate HSPICE example generated **8 netlists in about 1 s**, ran four cases concurrently in about 1 h 22 min, and exported **36 eye images and 8 summaries** for workflow validation and relative comparison.
+- The cases include original log excerpts, channel timings, the architecture from presentation slide 8, and anonymized images.
+
 ## How to use
 
 1. Choose a [Windows or Linux installer](#downloads). Current 1.0.4 provides Windows, modern Linux (Ubuntu 22/24) and EL8/glibc 2.28 installers. Legacy compatibility packages are also retained for 1.0.3 and 1.0.2. Use the package and license for your actual version.

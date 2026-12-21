@@ -15,6 +15,7 @@ This checkout holds documentation, manifests, the designated public client licen
 | `docs/quickstart/` | First project and include-relative input preparation | [Quickstart](quickstart/README.md) |
 | `docs/workflows/` | Batch processing, commands and result acceptance | [Workflows](workflows/README.md), [results](workflows/RESULTS.md) |
 | `docs/ai/` | Optional LLM connection, input/evidence contract and prompts | [AI integration](ai/README.md) |
+| `docs/engineering-case-studies/` | Measured modeling and simulation cases, prompts and sanitized evidence | [Case studies](engineering-case-studies/README.md) |
 | `docs/troubleshooting/` | Diagnose the earliest failed stage | [Troubleshooting](troubleshooting/README.md) |
 | `AGENTS.md`, `llms.txt`, `docs/navigation.json` | Human/LLM reading and routing contract | [LLM instructions](../AGENTS.md), [complete index](CONTENTS.md) |
 | `docs/releases/` | Version notes, exact downloads, tag order and source snapshots | [Downloads](releases/README.md), [tags and archives](releases/TAGS.md) |
@@ -51,6 +52,7 @@ Do not move customer projects, private entitlements, activation records, signing
 | `docs/quickstart/` | 首个工程与 include 相对路径 | [分步入门](quickstart/README.md) |
 | `docs/workflows/` | 批量处理、命令和结果验收 | [工作流](workflows/README.md)、[验收](workflows/RESULTS.md) |
 | `docs/ai/` | 可选 LLM 接入、输入/结果契约及提示词 | [AI 接入](ai/README.md) |
+| `docs/engineering-case-studies/` | 实际建模与仿真案例、提示词和脱敏记录 | [工程案例](engineering-case-studies/README.md) |
 | `docs/troubleshooting/` | 从最早失败阶段排障 | [排障](troubleshooting/README.md) |
 | `AGENTS.md`、`llms.txt`、`docs/navigation.json` | 人和 LLM 的阅读/路由约定 | [LLM 约定](../AGENTS.md)、[完整索引](CONTENTS.md) |
 | `docs/releases/` | 版本说明、准确下载链接、标签顺序及源码快照 | [发行索引](releases/README.md)、[标签与归档](releases/TAGS.md) |

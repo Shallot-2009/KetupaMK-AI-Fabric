@@ -1,0 +1,240 @@
+# 原始 progress.log 节选
+# 仅保留资源分配、通道执行和结果统计，省略其他行。
+# 以下带时间的行及数值保持源日志原文。
+
+# 源日志第 11 行起
+  Mode         : 0
+
+# 源日志第 87 行起
+  Concurrent workers: 2
+Host resource allocation
+
+# 源日志第 91 行起
+  CPU: Intel(R) Core(TM) Ultra 7 258V; 8 physical / 8 logical; load 4.5%
+  Memory: 30.8 GB total; 18.1 GB available; process 0.09 GB
+  GPU: not detected
+  Reserve: 1 CPU cores and 3.1 GB memory
+  HFSS allocation: 2 workers; 3 CPU cores and 6.0 GB per worker
+  Limiting resource: request
+
+# 源日志第 122 行起
+Queued 20 isolated worker projects.
+Started A|M0|CHIP1 (PID 206277, AEDT port 57061)
+Started B|M0|CHIP1 (PID 206278, AEDT port 57071)
+
+# 源日志第 139 行起
+[A|M0|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+[B|M0|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 158 行起
+[B|M0|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[B|M0|CHIP1] Worker completed successfully: B|M0|CHIP1
+
+# 源日志第 163 行起
+Completed B|M0|CHIP1 at 2026-11-27 12:21:03; elapsed 0:14:24.272141
+Started A|M1|CHIP1 (PID 210608, AEDT port 57081)
+
+# 源日志第 189 行起
+[A|M0|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[A|M0|CHIP1] Worker completed successfully: A|M0|CHIP1
+
+# 源日志第 194 行起
+Completed A|M0|CHIP1 at 2026-11-27 12:22:06; elapsed 0:15:27.523937
+Started B|M1|CHIP1 (PID 211902, AEDT port 57091)
+[A|M1|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 204 行起
+[B|M1|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 222 行起
+[A|M1|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[A|M1|CHIP1] Worker completed successfully: A|M1|CHIP1
+
+# 源日志第 227 行起
+Completed A|M1|CHIP1 at 2026-11-27 12:36:17; elapsed 0:15:14.327309
+Started A|M2|CHIP1 (PID 215113, AEDT port 57101)
+
+# 源日志第 253 行起
+[B|M1|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[B|M1|CHIP1] Worker completed successfully: B|M1|CHIP1
+
+# 源日志第 258 行起
+Completed B|M1|CHIP1 at 2026-11-27 12:37:21; elapsed 0:15:15.306930
+Started B|M2|CHIP1 (PID 216414, AEDT port 57111)
+[A|M2|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 268 行起
+[B|M2|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 286 行起
+[A|M2|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[A|M2|CHIP1] Worker completed successfully: A|M2|CHIP1
+
+# 源日志第 291 行起
+Completed A|M2|CHIP1 at 2026-11-27 12:51:21; elapsed 0:15:03.326615
+Started A|M3|CHIP1 (PID 219690, AEDT port 57121)
+
+# 源日志第 317 行起
+[B|M2|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[B|M2|CHIP1] Worker completed successfully: B|M2|CHIP1
+
+# 源日志第 322 行起
+Completed B|M2|CHIP1 at 2026-11-27 12:52:16; elapsed 0:14:54.321460
+Started B|M3|CHIP1 (PID 220959, AEDT port 57131)
+[A|M3|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 332 行起
+[B|M3|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 350 行起
+[A|M3|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[A|M3|CHIP1] Worker completed successfully: A|M3|CHIP1
+
+# 源日志第 355 行起
+Completed A|M3|CHIP1 at 2026-11-27 13:06:28; elapsed 0:15:07.341581
+Started A|M4|CHIP1 (PID 224155, AEDT port 57141)
+
+# 源日志第 378 行起
+[B|M3|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[B|M3|CHIP1] Worker completed successfully: B|M3|CHIP1
+
+# 源日志第 383 行起
+Completed B|M3|CHIP1 at 2026-11-27 13:07:08; elapsed 0:14:52.324008
+
+# 源日志第 385 行起
+Started B|M4|CHIP1 (PID 225394, AEDT port 57151)
+
+# 源日志第 392 行起
+[A|M4|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 396 行起
+[B|M4|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 414 行起
+[A|M4|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[A|M4|CHIP1] Worker completed successfully: A|M4|CHIP1
+
+# 源日志第 419 行起
+Completed A|M4|CHIP1 at 2026-11-27 13:20:13; elapsed 0:13:45.297307
+Started A|M5|CHIP1 (PID 228461, AEDT port 57161)
+
+# 源日志第 428 行起
+[A|M5|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 446 行起
+[B|M4|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[B|M4|CHIP1] Worker completed successfully: B|M4|CHIP1
+
+# 源日志第 451 行起
+Completed B|M4|CHIP1 at 2026-11-27 13:22:16; elapsed 0:15:08.320500
+Started B|M5|CHIP1 (PID 229868, AEDT port 57171)
+
+# 源日志第 460 行起
+[B|M5|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 478 行起
+[A|M5|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[A|M5|CHIP1] Worker completed successfully: A|M5|CHIP1
+
+# 源日志第 483 行起
+Completed A|M5|CHIP1 at 2026-11-27 13:35:40; elapsed 0:15:26.345289
+Started A|M6|CHIP1 (PID 232970, AEDT port 57181)
+
+# 源日志第 509 行起
+[B|M5|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[B|M5|CHIP1] Worker completed successfully: B|M5|CHIP1
+
+# 源日志第 514 行起
+Completed B|M5|CHIP1 at 2026-11-27 13:36:42; elapsed 0:14:25.311815
+Started B|M6|CHIP1 (PID 234260, AEDT port 57191)
+[A|M6|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 524 行起
+[B|M6|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 542 行起
+[A|M6|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[A|M6|CHIP1] Worker completed successfully: A|M6|CHIP1
+
+# 源日志第 547 行起
+Completed A|M6|CHIP1 at 2026-11-27 13:51:14; elapsed 0:15:34.337527
+Started A|M7|CHIP1 (PID 237592, AEDT port 57201)
+
+# 源日志第 573 行起
+[B|M6|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[B|M6|CHIP1] Worker completed successfully: B|M6|CHIP1
+
+# 源日志第 578 行起
+Completed B|M6|CHIP1 at 2026-11-27 13:52:14; elapsed 0:15:32.349946
+Started B|M7|CHIP1 (PID 238868, AEDT port 57211)
+[A|M7|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 588 行起
+[B|M7|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 606 行起
+[A|M7|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[A|M7|CHIP1] Worker completed successfully: A|M7|CHIP1
+
+# 源日志第 611 行起
+Completed A|M7|CHIP1 at 2026-11-27 14:06:47; elapsed 0:15:32.323259
+Started A|M8|CHIP1 (PID 242100, AEDT port 57221)
+
+# 源日志第 634 行起
+[B|M7|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[B|M7|CHIP1] Worker completed successfully: B|M7|CHIP1
+
+# 源日志第 640 行起
+Completed B|M7|CHIP1 at 2026-11-27 14:07:32; elapsed 0:15:17.319028
+
+# 源日志第 643 行起
+Started B|M8|CHIP1 (PID 243453, AEDT port 57231)
+
+# 源日志第 648 行起
+[A|M8|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 652 行起
+[B|M8|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 670 行起
+[A|M8|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[A|M8|CHIP1] Worker completed successfully: A|M8|CHIP1
+
+# 源日志第 675 行起
+Completed A|M8|CHIP1 at 2026-11-27 14:22:34; elapsed 0:15:47.345388
+Started A|M9|CHIP1 (PID 247498, AEDT port 57241)
+
+# 源日志第 698 行起
+[B|M8|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[B|M8|CHIP1] Worker completed successfully: B|M8|CHIP1
+
+# 源日志第 703 行起
+Completed B|M8|CHIP1 at 2026-11-27 14:23:06; elapsed 0:15:34.343059
+Started B|M9|CHIP1 (PID 248722, AEDT port 57251)
+
+# 源日志第 712 行起
+[A|M9|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 716 行起
+[B|M9|CHIP1] Applied Port module to 2 RefDes values and 37 Excel nets: 74 ports
+
+# 源日志第 734 行起
+[A|M9|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[A|M9|CHIP1] Worker completed successfully: A|M9|CHIP1
+
+# 源日志第 739 行起
+Completed A|M9|CHIP1 at 2026-11-27 14:37:28; elapsed 0:14:54.310952
+
+# 源日志第 757 行起
+[B|M9|CHIP1] Simulation skipped because KETUPA_SELECTED_MODE = 0
+[B|M9|CHIP1] Worker completed successfully: B|M9|CHIP1
+
+# 源日志第 762 行起
+Completed B|M9|CHIP1 at 2026-11-27 14:39:06; elapsed 0:16:00.303106
+Parallel PCB extraction summary: 20 completed, 0 failed
+
+# 源日志第 865 行起
+Merged PCB AEDT project completed in 02min 25.6s
+
+# 源日志第 868 行起
+Script total elapsed time: 02h 36min 17.2s

@@ -46,6 +46,14 @@ Windows、Ubuntu 22.04 / 24.04 和旧内核 Linux 安装包均已更新。Window
 
 上述是按配置运行的工作流，不代表所有工程或标准均已验收通过。需要兼容的 EDA 软件、厂商许可、获准的输入与适用版本的 KetupaMK 授权。[功能与限制](docs/product/README.md) · [批量工作流](docs/workflows/README.md) · [结果验收](docs/workflows/RESULTS.md)。
 
+## 工程实测案例
+
+[查看实际过程、资源与结果](docs/engineering-case-studies/README.md) · [架构与 Agent 分工](docs/engineering-case-studies/ARCHITECTURE.md) · [参考提示词](docs/engineering-case-studies/PROMPTS.md)
+
+- 8 核、30.8 GB 笔记本，2 并发完成两批共 **40 个 LPDDR 通道模型、2,960 个端口**，均无失败。封装与 SLT PCB 建模分别用时 2 小时 36 分、1 小时 57 分。
+- 独立 HSPICE 示例约 **1 秒生成 8 份网表**，4 并发运行约 1 小时 22 分，导出 **36 张眼图、8 份眼宽统计**。
+- 案例附原始日志节选、逐通道数据、演示文稿第 8 页架构和脱敏图片。两批建模为 Mode 0；时域示例用于流程验证与相对比较。
+
 ## 怎么使用
 
 1. 选择 [Windows 或 Linux 安装包](#downloads)。当前 1.0.4 提供 Windows、Ubuntu 22/24 现代 Linux 和 EL8/glibc 2.28 兼容包；1.0.3、1.0.2 的兼容包保留。安装包及许可证必须与实际版本对应。

@@ -16,6 +16,8 @@
 - [Results and acceptance](docs/workflows/RESULTS.md)
 - [AI connection](docs/ai/README.md)
 - [Prompt examples](docs/ai/PROMPTS.md)
+- [Measured engineering case studies](docs/engineering-case-studies/README.md)
+- [Measured run records](docs/engineering-case-studies/RUN_RESULTS.md)
 - [Troubleshooting](docs/troubleshooting/README.md)
 - [Versions and downloads](docs/releases/README.md)
 
