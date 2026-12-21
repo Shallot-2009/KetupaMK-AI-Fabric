@@ -21,6 +21,8 @@ This directory preserves earlier public records as evidence. Historical URLs, na
 
 The three original Markdown snapshots are preserved documents, not maintained installation instructions. Their old links may no longer resolve. The historical v0.0.3 snapshot has a separate [archive manifest](../../history/archive-manifest.json).
 
+For human or LLM readers: use these records to verify origin, not to discover current commands or execution permissions. The [complete index](../CONTENTS.md) marks frozen originals explicitly; current automation/AI instructions start at the [documentation entry](../README.md).
+
 [Migration record](../MIGRATION.md) · [Current release data](../../releases/manifest.json) · [Current third-party guide](../../third-party/README.md)
 
 </details>
@@ -41,6 +43,8 @@ The three original Markdown snapshots are preserved documents, not maintained in
 | [已保全安装包清单](release-manifest.before-review.json) | 5 个已迁移发行组的原始清单基准；新增版本无需改写此保全依据 |
 
 三个原始 Markdown 快照作为原件保留，不作为现行安装指南；原链接可能已失效。v0.0.3 历史项目另有独立的[归档清单](../../history/archive-manifest.json)。
+
+人和 LLM 均应将这些资料用于核对来源，而不是推断当前命令或执行权限。[完整索引](../CONTENTS.md)明确标出冻结原件；现行自动化/AI 用法从[文档入口](../README.md)开始。
 
 [迁移记录](../MIGRATION.md) · [当前发行数据](../../releases/manifest.json) · [当前第三方说明](../../third-party/README.md)
 

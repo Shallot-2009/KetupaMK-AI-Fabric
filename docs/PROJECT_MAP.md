@@ -12,6 +12,11 @@ This checkout holds documentation, manifests, the designated public client licen
 | Root README files | English/Chinese product entry points | [English](../README.md), [Chinese](../README.zh-CN.md) |
 | `docs/product/` | Engineering domains and version-specific capability boundaries | [Domains](product/DOMAINS.md), [capabilities](product/README.md) |
 | `docs/installation/` | Platform selection, installation and verification | [Installation](installation/README.md) |
+| `docs/quickstart/` | First project and include-relative input preparation | [Quickstart](quickstart/README.md) |
+| `docs/workflows/` | Batch processing, commands and result acceptance | [Workflows](workflows/README.md), [results](workflows/RESULTS.md) |
+| `docs/ai/` | Optional LLM connection, input/evidence contract and prompts | [AI integration](ai/README.md) |
+| `docs/troubleshooting/` | Diagnose the earliest failed stage | [Troubleshooting](troubleshooting/README.md) |
+| `AGENTS.md`, `llms.txt`, `docs/navigation.json` | Human/LLM reading and routing contract | [LLM instructions](../AGENTS.md), [complete index](CONTENTS.md) |
 | `docs/releases/` | Version notes, exact downloads, tag order and source snapshots | [Downloads](releases/README.md), [tags and archives](releases/TAGS.md) |
 | `releases/` | Editorial catalog, installer manifest, tag map and prior evidence | [Metadata guide](../releases/README.md) |
 | `licenses/` | Single designated public client LIC, verification and activation | [Client LIC guide](../licenses/README.md) |
@@ -43,6 +48,11 @@ Do not move customer projects, private entitlements, activation records, signing
 | 根目录 README | 中英文产品主页 | [英文](../README.md)、[中文](../README.zh-CN.md) |
 | `docs/product/` | 技术方向、各版本能力与范围 | [技术方向](product/DOMAINS.md)、[产品功能](product/README.md) |
 | `docs/installation/` | 平台选择、安装和检查 | [安装说明](installation/README.md) |
+| `docs/quickstart/` | 首个工程与 include 相对路径 | [分步入门](quickstart/README.md) |
+| `docs/workflows/` | 批量处理、命令和结果验收 | [工作流](workflows/README.md)、[验收](workflows/RESULTS.md) |
+| `docs/ai/` | 可选 LLM 接入、输入/结果契约及提示词 | [AI 接入](ai/README.md) |
+| `docs/troubleshooting/` | 从最早失败阶段排障 | [排障](troubleshooting/README.md) |
+| `AGENTS.md`、`llms.txt`、`docs/navigation.json` | 人和 LLM 的阅读/路由约定 | [LLM 约定](../AGENTS.md)、[完整索引](CONTENTS.md) |
 | `docs/releases/` | 版本说明、准确下载链接、标签顺序及源码快照 | [发行索引](releases/README.md)、[标签与归档](releases/TAGS.md) |
 | `releases/` | 展示目录、安装包清单、标签映射与历史证据 | [元数据说明](../releases/README.md) |
 | `licenses/` | 唯一公开客户端 LIC、校验与激活 | [客户端 LIC 说明](../licenses/README.md) |

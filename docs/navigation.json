@@ -1,0 +1,395 @@
+{
+  "schema_version": 1,
+  "runtime_examples": "1.0.4",
+  "operating_modes": [
+    "human-configured-automation",
+    "llm-assisted-controlled-orchestration"
+  ],
+  "read_order": [
+    "README.zh-CN.md",
+    "docs/product/README.md",
+    "docs/installation/README.md",
+    "licenses/README.md",
+    "docs/quickstart/README.md",
+    "docs/workflows/README.md",
+    "docs/workflows/RESULTS.md",
+    "docs/ai/README.md",
+    "docs/ai/LLM_GUIDE.md"
+  ],
+  "routes": {
+    "install_windows": [
+      "docs/installation/WINDOWS.md",
+      "docs/releases/README.md"
+    ],
+    "install_linux": [
+      "docs/installation/LINUX.md",
+      "docs/releases/README.md"
+    ],
+    "prepare_project": [
+      "docs/quickstart/README.md",
+      "docs/ai/LLM_GUIDE.md"
+    ],
+    "batch_channels_signoff_bbs_hspice_ads": [
+      "docs/workflows/README.md",
+      "docs/workflows/COMMANDS.md"
+    ],
+    "eye_mask_acceptance": [
+      "docs/workflows/RESULTS.md"
+    ],
+    "connect_llm": [
+      "docs/ai/README.md",
+      "docs/ai/PROMPTS.md"
+    ],
+    "diagnose": [
+      "docs/troubleshooting/README.md",
+      "SECURITY.md"
+    ],
+    "maintain_publication": [
+      "AGENTS.md",
+      "docs/governance/README.md",
+      "tools/README.md"
+    ],
+    "historical_records": [
+      "history/README.md",
+      "docs/provenance/README.md"
+    ]
+  },
+  "documents": [
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "title": "Change / 变更",
+      "role": "maintenance",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "AGENTS.md",
+      "title": "AI 与维护者阅读约定 / Instructions for AI and maintainers",
+      "role": "entry",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "EULA.md",
+      "title": "最终用户许可协议 / End User License Agreement",
+      "role": "legal",
+      "status": "frozen",
+      "version_scope": "historical-or-legal"
+    },
+    {
+      "path": "LICENSE.md",
+      "title": "许可范围 / License scope",
+      "role": "legal",
+      "status": "frozen",
+      "version_scope": "historical-or-legal"
+    },
+    {
+      "path": "README.md",
+      "title": "KetupaMK-AI-Fabric",
+      "role": "entry",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "title": "KetupaMK-AI-Fabric",
+      "role": "entry",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "SECURITY.md",
+      "title": "安全报告 / Security reporting",
+      "role": "troubleshooting",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/CONTENTS.md",
+      "title": "全部文档索引 / Complete documentation index",
+      "role": "entry",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/MIGRATION.md",
+      "title": "迁移记录 / Migration record",
+      "role": "maintenance",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/PROJECT_MAP.md",
+      "title": "项目结构导航 / Project map",
+      "role": "entry",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/README.md",
+      "title": "文档 / Documentation",
+      "role": "entry",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/ai/LLM_GUIDE.md",
+      "title": "LLM 工程契约 / LLM engineering contract",
+      "role": "ai",
+      "status": "maintained",
+      "version_scope": "1.0.4-examples"
+    },
+    {
+      "path": "docs/ai/PROMPTS.md",
+      "title": "可直接改写的 AI 提示词 / Adaptable AI prompts",
+      "role": "ai",
+      "status": "maintained",
+      "version_scope": "1.0.4-examples"
+    },
+    {
+      "path": "docs/ai/README.md",
+      "title": "接入 AI/LLM，或独立自动化 / AI/LLM integration or standalone automation",
+      "role": "ai",
+      "status": "maintained",
+      "version_scope": "1.0.4-examples"
+    },
+    {
+      "path": "docs/governance/README.md",
+      "title": "仓库与发行规范 / Repository and release policy",
+      "role": "maintenance",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/governance/REVIEW.md",
+      "title": "仓库审查与商业交付 / Repository review and commercial delivery",
+      "role": "maintenance",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/installation/LINUX.md",
+      "title": "Linux 安装步骤 / Linux installation",
+      "role": "installation",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/installation/README.md",
+      "title": "安装与核验 / Installation and verification",
+      "role": "installation",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/installation/WINDOWS.md",
+      "title": "Windows 安装步骤 / Windows installation",
+      "role": "installation",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/product/DOMAINS.md",
+      "title": "技术方向 / Engineering domains",
+      "role": "product",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/product/README.md",
+      "title": "产品说明 / Product scope",
+      "role": "product",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/provenance/Ketupa-AI-Fabric-README.before-migration.md",
+      "title": "KetupaMK · Official Distribution",
+      "role": "historical",
+      "status": "frozen",
+      "version_scope": "historical-or-legal"
+    },
+    {
+      "path": "docs/provenance/README.md",
+      "title": "来源记录 / Provenance records",
+      "role": "maintenance",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/provenance/internal-test-README.before-flattening.md",
+      "title": "KetupaMK 12 周内测许可证 / 12-Week Internal Test License",
+      "role": "historical",
+      "status": "frozen",
+      "version_scope": "historical-or-legal"
+    },
+    {
+      "path": "docs/provenance/third-party-README.before-review.md",
+      "title": "第三方许可与对应源码 / Third-party notices and corresponding source",
+      "role": "historical",
+      "status": "frozen",
+      "version_scope": "historical-or-legal"
+    },
+    {
+      "path": "docs/quickstart/README.md",
+      "title": "首个工程：从输入到结果 / First project: inputs to results",
+      "role": "workflow",
+      "status": "maintained",
+      "version_scope": "1.0.4-examples"
+    },
+    {
+      "path": "docs/releases/README.md",
+      "title": "版本与下载 / Releases and downloads",
+      "role": "release",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/releases/TAGS.md",
+      "title": "标签与归档 / Tags and archives",
+      "role": "release",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/releases/openketupamk-beta.md",
+      "title": "KetupaMK Beta",
+      "role": "release",
+      "status": "maintained",
+      "version_scope": "exact-release-only"
+    },
+    {
+      "path": "docs/releases/openketupamk-kernel-legacy-v1.0.2.md",
+      "title": "KetupaMK 1.0.2 · 旧版 Linux 兼容环境 / Legacy Linux environment",
+      "role": "release",
+      "status": "maintained",
+      "version_scope": "exact-release-only"
+    },
+    {
+      "path": "docs/releases/openketupamk-kernel-legacy-v1.0.3.md",
+      "title": "KetupaMK 1.0.3 · Legacy Linux",
+      "role": "release",
+      "status": "maintained",
+      "version_scope": "exact-release-only"
+    },
+    {
+      "path": "docs/releases/openketupamk-runtime-v1.0.0.md",
+      "title": "KetupaMK Runtime 1.0.0",
+      "role": "release",
+      "status": "maintained",
+      "version_scope": "exact-release-only"
+    },
+    {
+      "path": "docs/releases/openketupamk-v1.0.0.md",
+      "title": "KetupaMK 1.0.0",
+      "role": "release",
+      "status": "maintained",
+      "version_scope": "exact-release-only"
+    },
+    {
+      "path": "docs/releases/openketupamk-v1.0.1.md",
+      "title": "KetupaMK 1.0.1",
+      "role": "release",
+      "status": "maintained",
+      "version_scope": "exact-release-only"
+    },
+    {
+      "path": "docs/releases/openketupamk-v1.0.2.md",
+      "title": "KetupaMK 1.0.2 · Windows / Linux / EL8",
+      "role": "release",
+      "status": "maintained",
+      "version_scope": "exact-release-only"
+    },
+    {
+      "path": "docs/releases/openketupamk-v1.0.3.md",
+      "title": "KetupaMK 1.0.3",
+      "role": "release",
+      "status": "maintained",
+      "version_scope": "exact-release-only"
+    },
+    {
+      "path": "docs/releases/openketupamk-v1.0.4.md",
+      "title": "KetupaMK 1.0.4 · Windows / Ubuntu / Linux EL8",
+      "role": "release",
+      "status": "maintained",
+      "version_scope": "exact-release-only"
+    },
+    {
+      "path": "docs/troubleshooting/README.md",
+      "title": "按阶段排查问题 / Stage-by-stage troubleshooting",
+      "role": "troubleshooting",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "docs/workflows/COMMANDS.md",
+      "title": "命令与执行阶段 / Commands and execution stages",
+      "role": "workflow",
+      "status": "maintained",
+      "version_scope": "1.0.4-examples"
+    },
+    {
+      "path": "docs/workflows/README.md",
+      "title": "批量仿真与信道处理 / Batch simulation and channel processing",
+      "role": "workflow",
+      "status": "maintained",
+      "version_scope": "1.0.4-examples"
+    },
+    {
+      "path": "docs/workflows/RESULTS.md",
+      "title": "结果判定与交付验收 / Results and delivery acceptance",
+      "role": "workflow",
+      "status": "maintained",
+      "version_scope": "1.0.4-examples"
+    },
+    {
+      "path": "history/Ketupa_v0.0.3/README.md",
+      "title": "[Notes]  Feed Patch_antenna and Transmission Line",
+      "role": "historical",
+      "status": "frozen",
+      "version_scope": "historical-or-legal"
+    },
+    {
+      "path": "history/ORIGIN.md",
+      "title": "项目沿革与依据 / Project history and provenance",
+      "role": "maintenance",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "history/README.md",
+      "title": "Ketupa_v0.0.3 — 项目起源与基础 / Project foundation",
+      "role": "maintenance",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "licenses/README.md",
+      "title": "公开客户端许可 / Public client license",
+      "role": "installation",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "releases/README.md",
+      "title": "发行元数据 / Release metadata",
+      "role": "maintenance",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "third-party/README.md",
+      "title": "第三方许可与对应源码 / Third-party notices and source",
+      "role": "maintenance",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
+      "path": "tools/README.md",
+      "title": "仓库检查 / Repository checks",
+      "role": "maintenance",
+      "status": "maintained",
+      "version_scope": "see-document"
+    }
+  ]
+}

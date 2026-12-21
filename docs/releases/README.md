@@ -5,7 +5,7 @@
 <details name="readme-language">
 <summary><strong>English</strong></summary>
 
-Download one package from the version row. Standard and EL8-compatible Linux are alternative builds, not interchangeable installs. Ordered source snapshots and archived tags are in the [tag index](TAGS.md).
+Choose a version, select one platform/ABI and one package format, then compare its SHA-256 in the version guide. Standard and EL8-compatible Linux are alternative builds, not interchangeable installs. Follow [installation](../installation/README.md) → [first project](../quickstart/README.md) → [CLI workflows](../workflows/README.md) or [AI/LLM orchestration](../ai/README.md). Source snapshots are not installers; see the [tag index](TAGS.md).
 
 <a id="legacy-linux-en"></a>
 
@@ -26,7 +26,7 @@ Download one package from the version row. Standard and EL8-compatible Linux are
 <details name="readme-language" open>
 <summary><strong>简体中文</strong></summary>
 
-按版本选择一个安装包。标准 Linux 与 EL8 兼容版是不同构建，不混装。源码快照和历史标签见[标签索引](TAGS.md)。
+先选版本，再选平台/ABI 与一种格式，对照版本页 SHA-256。标准 Linux 和 EL8 是不同构建，不混装。随后按[安装](../installation/README.md) → [首个工程](../quickstart/README.md) → [命令行工作流](../workflows/README.md)或 [AI/LLM 编排](../ai/README.md)操作。源码快照不是安装包，见[标签索引](TAGS.md)。
 
 <a id="legacy-linux-zh"></a>
 

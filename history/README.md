@@ -41,6 +41,8 @@ The project began in **2023**, with early project commits in **May–June 2024**
 
 ## Historical environment
 
+For current work, do not execute historical AI/automation scripts as if they were the installed product. Start at [the first-project guide](../docs/quickstart/README.md) and [current AI integration](../docs/ai/README.md). The historical archive is evidence of project development, not a complete current dependency bundle.
+
 Original clone URLs, `./Ketupa/` paths, package names, and script spellings may be obsolete. The dependency file says `pytorch==2.2.2`, and the README references `Auto_desk.py` while the actual file is `Auto_desktop.py`. These original records remain unchanged. Windows COM, HFSS, SI9000, MATLAB, and engineering-file rights require compatible environments and separate permissions.
 
 Original first-party source retains its archived license; earlier BSD-2-Clause grants remain effective. Third-party artifacts retain their own rights. Use the [current product downloads](../README.md#downloads-en) for present distributions.
@@ -83,6 +85,8 @@ git clone --branch legacy-v0.0.3 https://github.com/Shallot-2009/KetupaMK-AI-Fab
 项目始于 **2023 年**；维护者确认 **2024 年 5—6 月**已有早期项目提交。当前迁入仓库保留的最早 Git 提交日期为 **2025-06-20**，原 README 记载 v0.0.3 初始发行日期为 **2025-08-14**。这些日期分别描述不同事件，详见[沿革与依据](ORIGIN.md)。历史功能说明和计划保留为记录，不作为现行产品的验收声明。
 
 ## 历史运行环境
+
+当前工程不要把历史 AI/自动化脚本当作已安装产品直接执行。请从[首个工程](../docs/quickstart/README.md)和[现行 AI 接入](../docs/ai/README.md)开始。历史归档用于记录项目演进，不是当前产品的完整依赖包。
 
 原克隆地址、`./Ketupa/` 路径、依赖名称及脚本拼写可能过时。例如依赖文件写作 `pytorch==2.2.2`，README 引用 `Auto_desk.py`，实际文件是 `Auto_desktop.py`。这些原始记录保持不变。Windows COM、HFSS、SI9000、MATLAB 及工程文件需要兼容环境和独立适用的使用权。
 

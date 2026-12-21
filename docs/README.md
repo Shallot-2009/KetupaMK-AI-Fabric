@@ -7,7 +7,7 @@
 <details name="readme-language">
 <summary><strong>English</strong></summary>
 
-Start with the action you need. Guides offer English and Simplified Chinese on the same page; the product homepage has separate [English](../README.md) and [Chinese](../README.zh-CN.md) files.
+KetupaMK is an engineering automation platform with optional AI/LLM orchestration. Start with your task: install → activate → prepare inputs → check → execute an approved workflow → inspect evidence. AI assists intent, configuration and orchestration; native tools perform the engineering operations. Guides are bilingual; the homepage has separate [English](../README.md) and [Chinese](../README.zh-CN.md) files.
 
 ### Use KetupaMK
 
@@ -18,6 +18,11 @@ Start with the action you need. Guides offer English and Simplified Chinese on t
 | Choose another version or older Linux build | [Release index](releases/README.md) |
 | Find a pinned tag or source ZIP/TAR.GZ | [Tag and archive index](releases/TAGS.md) |
 | Install and verify the client | [Installation guide](installation/README.md) |
+| Prepare the first CIR project | [Step-by-step quickstart](quickstart/README.md) |
+| Batch extraction, Signoff, BBS, HSPICE and ADS | [Workflow guide](workflows/README.md) and [commands](workflows/COMMANDS.md) |
+| Review eye reports, Mask annotations and acceptance | [Results checklist](workflows/RESULTS.md) |
+| Connect an AI/LLM | [AI integration](ai/README.md), [input/evidence contract](ai/LLM_GUIDE.md), [prompts](ai/PROMPTS.md) |
+| Diagnose a failure | [Stage-by-stage troubleshooting](troubleshooting/README.md) |
 | Download and activate the public client license | [License guide](../licenses/README.md) |
 | Find a project or documentation folder | [Project map](PROJECT_MAP.md) |
 
@@ -31,14 +36,14 @@ Start with the action you need. Guides offer English and Simplified Chinese on t
 | Migration and source records | [Migration](MIGRATION.md) and [provenance](provenance/README.md) |
 | Security issue | [Private reporting](../SECURITY.md) |
 
-The root README is the product entry point. `docs/` explains use and maintenance; `releases/` holds machine-readable distribution metadata. Binary installers are attached to GitHub Releases. Neither a Git clone nor a source ZIP installs the current product.
+The root README is the product entry point. `docs/` explains use and maintenance; `releases/` holds machine-readable distribution metadata. Binary installers are attached to GitHub Releases. Neither a Git clone nor a source ZIP installs the current product. [Complete Markdown inventory](CONTENTS.md) · [Machine-readable navigation](navigation.json) · [LLM entry](../llms.txt).
 
 </details>
 
 <details name="readme-language" open>
 <summary><strong>简体中文</strong></summary>
 
-按要完成的事项选择入口。指南在同一页提供中文和英文；产品主页分别提供[英文](../README.md)和[中文](../README.zh-CN.md)文件。
+KetupaMK 是可选接入 AI/LLM 的工程自动化平台。按任务依次完成：安装 → 激活 → 准备输入 → 检查 → 执行获准工作流 → 审核依据。AI 辅助意图理解、配置与编排，工程操作由原生工具完成。指南同页双语，主页提供[英文](../README.md)和[中文](../README.zh-CN.md)。
 
 ### 使用 KetupaMK
 
@@ -49,6 +54,11 @@ The root README is the product entry point. `docs/` explains use and maintenance
 | 选择其他版本或旧版 Linux 环境 | [发行索引](releases/README.md) |
 | 查固定标签或源码 ZIP/TAR.GZ | [标签与归档索引](releases/TAGS.md) |
 | 安装并检查客户端 | [安装指南](installation/README.md) |
+| 准备第一个 CIR 工程 | [分步入门](quickstart/README.md) |
+| 批量提取、Signoff、BBS、HSPICE、ADS | [工作流指南](workflows/README.md)与[命令](workflows/COMMANDS.md) |
+| 检查眼图、Mask 与验收 | [结果验收清单](workflows/RESULTS.md) |
+| 接入 AI/LLM | [AI 接入](ai/README.md)、[输入/结果契约](ai/LLM_GUIDE.md)、[提示词](ai/PROMPTS.md) |
+| 排查失败 | [分阶段排障](troubleshooting/README.md) |
 | 下载与激活公开客户端 LIC | [许可证指南](../licenses/README.md) |
 | 查找工程或文档目录 | [项目结构](PROJECT_MAP.md) |
 
@@ -62,6 +72,6 @@ The root README is the product entry point. `docs/` explains use and maintenance
 | 迁移与来源资料 | [迁移说明](MIGRATION.md)与[来源记录](provenance/README.md) |
 | 安全问题 | [私密报告](../SECURITY.md) |
 
-根目录 README 是产品入口，`docs/` 说明使用与维护，`releases/` 保存机器可读的发行元数据。二进制安装包位于 GitHub Releases；克隆仓库或下载源码 ZIP 不会安装现行产品。
+根目录 README 是产品入口，`docs/` 说明使用与维护，`releases/` 保存机器可读发行元数据。安装包位于 GitHub Releases，克隆仓库或源码 ZIP 不会安装现行产品。[全部 Markdown](CONTENTS.md) · [机器导航](navigation.json) · [LLM 入口](../llms.txt)。
 
 </details>

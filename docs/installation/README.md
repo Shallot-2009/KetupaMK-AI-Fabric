@@ -9,6 +9,8 @@
 
 ## Select and download
 
+For the shortest current-version path, follow [Windows steps](WINDOWS.md) or [Linux steps](LINUX.md), then the [first-project guide](../quickstart/README.md). This page retains cross-version package details, including the explicitly historical 1.0.2 section. After installation, choose direct CIR/CLI automation or [optional AI/LLM orchestration](../ai/README.md); both require the same valid engineering environment.
+
 Use the [release index](../releases/README.md) to select a version and a suitable installer. For the [current 1.0.4 preview](../releases/openketupamk-v1.0.4.md), choose Windows EXE, an Ubuntu standard build or an EL8-compatible build. Choose one format and do not mix standard and EL8 in one installation. Runtime 1.0.0 is independent of product 1.0.0. Source ZIP/TAR.GZ snapshots are not installers.
 
 Use the checksums from the selected release guide. [Download and verification index](../releases/README.md)
@@ -110,6 +112,8 @@ Include the product version, operating system, package filename, checksum result
 <summary><strong>简体中文</strong></summary>
 
 ## 选择并下载
+
+现行版本的最短路径见 [Windows 分步说明](WINDOWS.md)或 [Linux 分步说明](LINUX.md)，安装后进入[首个工程](../quickstart/README.md)。本页保留跨版本安装细节，1.0.2 小节仅适用于对应历史包。安装后可直接使用 CIR/命令行自动化，或[接入 AI/LLM 编排](../ai/README.md)，两者均需有效工程环境。
 
 从[发行索引](../releases/README.md)选择版本和安装包。[当前 1.0.4 预览版](../releases/openketupamk-v1.0.4.md)提供 Windows EXE、Ubuntu 标准 Linux 和 EL8 兼容构建。每次安装选一种格式，标准与 EL8 不混装。Runtime 1.0.0 独立于产品 1.0.0；源码 ZIP/TAR.GZ 不是安装包。
 

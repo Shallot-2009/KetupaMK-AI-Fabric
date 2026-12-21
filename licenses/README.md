@@ -15,10 +15,10 @@ The signed cutoff is **2027-02-08 16:00 UTC** (2027-02-09 00:00 Beijing time, ex
 
 1. Open the file link and select **Download raw file** on GitHub to save the `.lic`.
 2. Use the license manager or activation workflow in your installed KetupaMK version. Follow the device and server prompts.
-3. On Linux versions with CLI activation, use `ketupa license machine` to find the device address, then `ketupa license install <file.lic> --mac <local-MAC>` and `ketupa license status`.
+3. In current 1.0.4 CLI activation, inspect `ketupa license activate --help`, use `ketupa license machine` for the actual device address, then `ketupa license activate customer.lic --mac AA:BB:CC:DD:EE:FF` and `ketupa license status`. Replace both example values. Older versions must follow their own installed help, not assumed aliases.
 4. Confirm that the client reports valid entitlement for the modules you need. Follow the [installation guide](../docs/installation/README.md) for your package. EDA tools require separate installation and licensing.
 
-Downloading or copying a file does not restart its validity period. For optional file verification, use [SHA256SUMS](SHA256SUMS). See the [software terms](../LICENSE.md) or [contact the maintainer](mailto:asenjoaupa@gmail.com) about license scope and compatibility.
+Downloading or copying a file does not restart its validity period. A runtime LIC, model API key and vendor EDA license are separate; connecting an LLM does not replace activation. For optional file verification, use [SHA256SUMS](SHA256SUMS). See [software terms](../LICENSE.md) or [contact the maintainer](mailto:asenjoaupa@gmail.com) about scope and compatibility.
 
 </details>
 
@@ -35,9 +35,9 @@ Downloading or copying a file does not restart its validity period. For optional
 
 1. 打开对应文件链接，在 GitHub 文件页点击 **Download raw file** 保存 `.lic`。
 2. 使用已安装版本的许可证管理器或激活流程，按提示填写设备信息和连接服务器。
-3. Linux 如支持命令行激活，先用 `ketupa license machine` 查看本机地址，再运行 `ketupa license install <file.lic> --mac <local-MAC>` 和 `ketupa license status`。
+3. 现行 1.0.4 CLI 先看 `ketupa license activate --help`，用 `ketupa license machine` 查看真实设备地址，再执行 `ketupa license activate customer.lic --mac AA:BB:CC:DD:EE:FF` 和 `ketupa license status`。示例文件名与 MAC 都要替换；旧版本按本机帮助操作，不假定别名通用。
 4. 确认客户端显示所需模块已获有效授权。各格式操作见[安装说明](../docs/installation/README.md)。EDA 工具需另行安装和授权。
 
-重新下载或复制文件不会重置有效期。如需核对文件，使用 [SHA256SUMS](SHA256SUMS)。适用条款见[软件许可说明](../LICENSE.md)，授权范围和兼容性问题请[联系维护者](mailto:asenjoaupa@gmail.com)。
+重新下载或复制文件不会重置有效期。运行环境 LIC、模型 API Key 与外部 EDA 许可互相独立，接入 LLM 不能替代激活。文件核对见 [SHA256SUMS](SHA256SUMS)，条款见[软件许可说明](../LICENSE.md)，范围与兼容性请[联系维护者](mailto:asenjoaupa@gmail.com)。
 
 </details>

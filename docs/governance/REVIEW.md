@@ -24,6 +24,8 @@ The [download index](../releases/README.md) lists the available installers. See 
 
 These are specific delivery requirements, not claims that contracts, privacy mechanisms, certification, or legal review have already been completed. Preserve the evidence for the actual version and transaction rather than relying on a general README statement.
 
+For AI-enabled delivery, identify the model/client, data destination, tool permissions and human approval boundary. For conventional automation, identify the same native tool/input/result contracts. In either mode, use the [per-artifact acceptance checklist](../workflows/RESULTS.md); a generated netlist, eye image or Mask overlay alone does not establish compliance.
+
 </details>
 
 <details name="readme-language" open>
@@ -45,5 +47,7 @@ These are specific delivery requirements, not claims that contracts, privacy mec
 | 商业运营 | 私密联系渠道及专项书面协议优先规则 | 约定支持周期、交付/验收标准、适用的付款退款条款及特定法域义务 |
 
 以上是具体交付要求，不表示合同、隐私机制、认证或法律审查已经完成。应保存实际版本和交易的依据，不能用通用 README 声明替代。
+
+AI 接入交付另需明确模型/客户端、资料目的地、工具权限和人工批准边界；常规自动化同样须明确原生工具、输入及结果契约。两种方式都按[逐产物验收清单](../workflows/RESULTS.md)核验，网表、眼图图片或 Mask 标注本身不能证明合规。
 
 </details>

@@ -2,7 +2,9 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [文档](docs/README.md) · [版本下载](docs/releases/README.md) · [标签与归档](docs/releases/TAGS.md)
 
-KetupaMK 是面向**模拟 IC、信道算法、先进封装、Interposer 中介层，以及信号完整性与电源完整性（SI/PI）**的 CIR 工程自动化平台，连接 PCB/封装/互连工作流、Touchstone 信道分析与 AI 辅助输入准备，提供 Windows 和 Linux 发行环境。
+KetupaMK 是面向 PCB、封装与高速互连分析的工程自动化平台，支持 Windows 和 Linux。通过 CIR 工作流，组织批量仿真、信道提取与 S 参数导出、按规范执行 Signoff、BBS 转换、HSPICE 网表生成及基于模板的 ADS 工程/算例准备。
+
+支持两种使用方式：**人工编写 CIR、配置命令，平台自动执行工程流程；接入 AI/LLM 后，由模型理解自然语言，通过 Skill、Agent 或 MCP 接口准备工程、传递参数并编排获准的任务。** 两者使用同一执行内核；LLM 不替代求解器、真实输入和工程判据。[AI 协同与常规自动化的区别](docs/ai/README.md)。
 
 本仓库用于公开发行与说明。专有核心源码单独维护；安装包放在 GitHub Releases，指南、指定公开的客户端 LIC 和第三方材料保存在仓库内。
 
@@ -32,22 +34,24 @@ Windows、Ubuntu 22.04 / 24.04 和旧内核 Linux 安装包均已更新。Window
 
 ## 主要功能
 
-| 领域 | 可用工作流 |
+| 要完成的工作 | 输入 → 操作 → 输出 |
 | --- | --- |
-| CIR 工作流管理 | 统一入口、工程 include、工程队列与网络 worker，组织既有 PKG、PCB 和 Merge 工作流 |
-| 封装与互连配置 | bump、solderball、芯片朝向、端口阻抗、混合单位扫频及可追溯输出命名 |
-| DDR 报告 | `.tap` 读取 Touchstone、显式端口映射与规范，向 Excel 输出 S21 延迟和相对 skew |
-| AI 集成 | 网络清单、分类映射、Excel 预处理，以及可选的 Skill/Agent/MCP 接入 |
-| 操作接口 | Windows Launcher、Linux CLI，以及带鉴权的本地 HTTPS 接口和前端 SDK |
-| GDS Interposer | 导入辅助；当前公开范围不包含求解或电气签核 |
+| 批量仿真、提取信道和 S 参数 | 版图、对应 XML 层叠及审核后的网络数据 → PKG/PCB/Merge 建模与原生求解 → 工程文件、信道 Touchstone 和运行记录 |
+| 一键 Signoff | Touchstone、获批端口映射与规范 → 批量执行已声明检查 → 指标、报告及 PASS/FAIL/UNVERIFIED 状态；不是无条件认证 |
+| 转换 BBS 格式 | 经审核的信道数据及原生 Broadband SPICE 工具 → 转换 → BBS 模型与记录；拟合精度须另行核验 |
+| 批量生成 HSPICE 网表 | BBS、端子顺序、器件模型与模板 → 生成网表，可选调用已授权仿真器 → 网表及实际仿真结果 |
+| 批量准备 ADS 工程/算例 | 已审核的 ChannelSim 文本网表模板及信道组合 → 生成算例并调用原生 ADS → 算例文件与数据集；不等于凭空生成任意 GUI 工作区 |
+| 批量眼图报告与 Mask 标注 | 原生波形/数据集及分析模板 → 眼图测量与报告；Mask 叠加须由工具/模板支持，并提供明确的 Mask 定义 |
+| 接入 AI/LLM | 自然语言 → 输入核对、CIR 编写、参数传递与受控任务编排；不接 AI 也能执行命令行自动化 |
 
-涉及外部工程工具的工作流需要兼容的 EDA 软件、厂商许可、获准使用的工程输入，以及适用版本的 KetupaMK 授权。各功能的版本范围见[产品说明](docs/product/README.md)。
+上述是按配置运行的工作流，不代表所有工程或标准均已验收通过。需要兼容的 EDA 软件、厂商许可、获准的输入与适用版本的 KetupaMK 授权。[功能与限制](docs/product/README.md) · [批量工作流](docs/workflows/README.md) · [结果验收](docs/workflows/RESULTS.md)。
 
 ## 怎么使用
 
 1. 选择 [Windows 或 Linux 安装包](#downloads)。当前 1.0.4 提供 Windows、Ubuntu 22/24 现代 Linux 和 EL8/glibc 2.28 兼容包；1.0.3、1.0.2 的兼容包保留。安装包及许可证必须与实际版本对应。
 2. 配置[有效授权](licenses/README.md)和工作流所需的 EDA 工具。使用 `ketupa --version` 和 `ketupa license status` 查看已安装版本及授权。
-3. 准备真实工程输入，在 `main.cir` 写全局工作流设置，在 include 模块写具体工程输入。先执行 `ketupa run -sh main.cir check` 检查配置，再按工程需要执行建模或分析。输入要求见[产品说明](docs/product/README.md)，文档位置见[项目结构](docs/PROJECT_MAP.md)。
+3. 按[首个工程教程](docs/quickstart/README.md)准备真实输入、配置 `main.cir` 和 include，并运行 `ketupa run -sh main.cir check`；检查不启动仿真。
+4. 选择[命令行自动化](docs/workflows/COMMANDS.md)或[AI/LLM 协同](docs/ai/README.md)，执行获准阶段，检查实际产物并归档依据。
 
 <a id="licenses"></a>
 <a id="licenses-zh"></a>
@@ -72,7 +76,7 @@ Windows、Ubuntu 22.04 / 24.04 和旧内核 Linux 安装包均已更新。Window
 
 ```text
 KetupaMK-AI-Fabric/
-├── docs/          产品、安装、发行说明、维护规范与来源记录
+├── docs/          入门、安装、工作流、AI、结果验收与排障
 ├── history/       Ketupa_v0.0.3 基础项目、起源记录和保全清单
 ├── licenses/      唯一公开客户端 LIC、使用说明与校验值
 ├── releases/      安装包清单与固定标签映射
@@ -81,7 +85,7 @@ KetupaMK-AI-Fabric/
 └── .github/       自动检查与问题模板
 ```
 
-`main` 维护当前文档与发行导航。标签固定历史快照：`legacy-v0.0.3` 保存原项目，`openketupamk-v*` 对应产品发行，`openketupamk-runtime-v*` 对应 Runtime，`openketupamk-kernel-legacy-v*` 对应旧版 Linux 兼容环境。标签是固定引用，不是分支。详见[分支与发行规范](docs/governance/README.md)。
+`main` 维护当前文档与发行导航，标签保存历史快照而非工作分支。重复的 EL8 1.0.2 标签已撤下，固定源码提交仍随主发行记录保留。[目录地图](docs/PROJECT_MAP.md) · [全部文档](docs/CONTENTS.md) · [LLM 阅读约定](AGENTS.md) · [发行规范](docs/governance/README.md)。
 
 ## 文档与联系
 

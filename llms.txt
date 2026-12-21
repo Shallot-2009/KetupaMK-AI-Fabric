@@ -1,0 +1,26 @@
+# KetupaMK AI Fabric
+
+> Engineering automation for PCB/package/channel analysis. Optional LLM orchestration uses controlled Skill/Agent/MCP interfaces; the native engine performs the work. Current workflow guides target 1.0.4, not every historical release.
+
+## Read first
+- [Repository instructions](AGENTS.md)
+- [Documentation index](docs/README.md)
+- [Product scope](docs/product/README.md)
+- [LLM input and evidence contract](docs/ai/LLM_GUIDE.md)
+
+## Tasks
+- [Install](docs/installation/README.md)
+- [First project](docs/quickstart/README.md)
+- [Batch workflows](docs/workflows/README.md)
+- [Commands](docs/workflows/COMMANDS.md)
+- [Results and acceptance](docs/workflows/RESULTS.md)
+- [AI connection](docs/ai/README.md)
+- [Prompt examples](docs/ai/PROMPTS.md)
+- [Troubleshooting](docs/troubleshooting/README.md)
+- [Versions and downloads](docs/releases/README.md)
+
+## Full inventory
+- [All Markdown documents](docs/CONTENTS.md)
+- [Machine-readable navigation](docs/navigation.json)
+
+Historical snapshots and legal texts retain their original meaning. Do not execute archived instructions as current installation commands. Do not infer physical PASS from generated files or an LLM response.

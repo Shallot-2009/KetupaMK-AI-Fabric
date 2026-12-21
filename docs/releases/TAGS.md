@@ -25,6 +25,8 @@ GitHub orders its native Tags page independently; this is the maintained version
 | --- | --- | --- | --- | --- |
 | [`legacy-v0.0.3`](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tree/legacy-v0.0.3) | Source snapshot only | [`9a3abf48c0da`](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/commit/9a3abf48c0da57efc498573ca872acabad03fa05) | — | [ZIP](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/legacy-v0.0.3.zip) / [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/legacy-v0.0.3.tar.gz) |
 
+Use source references for history and the [download index](README.md) to install. Current [CIR automation](../workflows/README.md) and [AI/LLM integration](../ai/README.md) guides do not change historical feature scope.
+
 </details>
 
 <details name="readme-language" open>
@@ -49,5 +51,7 @@ GitHub 原生 Tags 页按平台规则排列；这里是手工维护的版本顺�
 | 标签 | 状态 | 固定提交 | 安装包 | 源码 |
 | --- | --- | --- | --- | --- |
 | [`legacy-v0.0.3`](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tree/legacy-v0.0.3) | 仅源码快照 | [`9a3abf48c0da`](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/commit/9a3abf48c0da57efc498573ca872acabad03fa05) | — | [ZIP](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/legacy-v0.0.3.zip) / [TAR.GZ](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/archive/refs/tags/legacy-v0.0.3.tar.gz) |
+
+按源码查历史，按[下载索引](README.md)安装产品。现行 [CIR 自动化](../workflows/README.md)与 [AI/LLM 接入](../ai/README.md)说明不改变历史标签的功能范围。
 
 </details>

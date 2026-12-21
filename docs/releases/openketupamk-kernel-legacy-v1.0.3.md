@@ -5,6 +5,12 @@
 <details name="readme-language">
 <summary><strong>English</strong></summary>
 
+<!-- version-reading:start -->
+This is a historical version-specific download and scope record. Use that installer's help/templates; current 1.0.4 workflow instructions do not backport features.
+
+[Installation](../installation/README.md) · [First project](../quickstart/README.md) · [Optional AI/LLM integration](../ai/README.md)
+<!-- version-reading:end -->
+
 The [complete 1.0.3 release](openketupamk-v1.0.3.md) groups Windows, standard Linux and EL8 in one place, with downloads and SHA-256. Choose one compatible package format and do not mix ABIs.
 
 <!-- current-assets:start -->
@@ -29,6 +35,12 @@ The [complete 1.0.3 release](openketupamk-v1.0.3.md) groups Windows, standard Li
 
 <details name="readme-language" open>
 <summary><strong>简体中文</strong></summary>
+
+<!-- version-reading:start -->
+本页是指定旧版本的下载与范围记录，使用该版本随包帮助和模板；不要把现行 1.0.4 工作流直接当作旧版接口。
+
+[安装步骤](../installation/README.md) · [首个工程](../quickstart/README.md) · [可选 AI/LLM 接入](../ai/README.md)
+<!-- version-reading:end -->
 
 [完整 1.0.3 发布页](openketupamk-v1.0.3.md) 已集中列出 Windows、标准 Linux 与 EL8 的下载和 SHA-256。按实际系统选一种格式，不混装 ABI。
 

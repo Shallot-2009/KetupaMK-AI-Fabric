@@ -5,6 +5,12 @@
 <details name="readme-language">
 <summary><strong>English</strong></summary>
 
+<!-- version-reading:start -->
+This page identifies the exact version, packages, checksums and verification scope. Choose one format, verify it, then install and activate.
+
+[Installation](../installation/README.md) · [First project](../quickstart/README.md) · [Optional AI/LLM integration](../ai/README.md)
+<!-- version-reading:end -->
+
 **Preview.** Seven refreshed packages update initial online activation clock handling. Signed license end dates do not change. The Windows installer and payload were verified; full installed acceptance is pending.
 
 Complete online activation in the Ketupa client.
@@ -41,6 +47,12 @@ d2f186752090253c13151546e405d5b80b4818fac4bb6c0aa1dd9306b0d8ee47  ketupa-ai-fabr
 
 <details name="readme-language" open>
 <summary><strong>简体中文</strong></summary>
+
+<!-- version-reading:start -->
+本页记录这一版本的准确安装包、校验值和验证范围。先选一种格式，再校验、安装和激活。
+
+[安装步骤](../installation/README.md) · [首个工程](../quickstart/README.md) · [可选 AI/LLM 接入](../ai/README.md)
+<!-- version-reading:end -->
 
 **预览版。** 七个安装包均包含首次在线激活的时钟处理修复，不改变已有签名许可的截止时间。Windows 安装包和内部载荷已核验，完整实装验收待完成。
 

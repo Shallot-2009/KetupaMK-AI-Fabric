@@ -7,6 +7,12 @@
 <details name="readme-language">
 <summary><strong>English</strong></summary>
 
+<!-- version-reading:start -->
+This is a historical version-specific download and scope record. Use that installer's help/templates; current 1.0.4 workflow instructions do not backport features.
+
+[Installation](../installation/README.md) · [First project](../quickstart/README.md) · [Optional AI/LLM integration](../ai/README.md)
+<!-- version-reading:end -->
+
 **Pre-release · Linux x86_64 / amd64 · application and runtime environment**
 
 Release: [`openketupamk-v1.0.2`](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/tag/openketupamk-v1.0.2) · Original EL8 source: [`51b623dae788`](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tree/51b623dae788a8d12e960ead6fe7681a733c6452) · [All tags](https://github.com/Shallot-2009/KetupaMK-AI-Fabric/tags)
@@ -81,6 +87,12 @@ The TAR package includes the Linux compatibility guide, runtime inventory, signa
 
 <details name="readme-language" open>
 <summary><strong>简体中文</strong></summary>
+
+<!-- version-reading:start -->
+本页是指定旧版本的下载与范围记录，使用该版本随包帮助和模板；不要把现行 1.0.4 工作流直接当作旧版接口。
+
+[安装步骤](../installation/README.md) · [首个工程](../quickstart/README.md) · [可选 AI/LLM 接入](../ai/README.md)
+<!-- version-reading:end -->
 
 **预发布 · Linux x86_64 / amd64 · 应用与运行环境安装包**
 

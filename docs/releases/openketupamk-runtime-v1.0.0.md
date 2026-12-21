@@ -7,6 +7,12 @@
 <details name="readme-language">
 <summary><strong>English</strong></summary>
 
+<!-- version-reading:start -->
+This is a historical version-specific download and scope record. Use that installer's help/templates; current 1.0.4 workflow instructions do not backport features.
+
+[Installation](../installation/README.md) · [First project](../quickstart/README.md) · [Optional AI/LLM integration](../ai/README.md)
+<!-- version-reading:end -->
+
 **Historical release** · Windows / Linux x64 · Tag: `openketupamk-runtime-v1.0.0`
 
 <!-- current-assets:start -->
@@ -39,6 +45,12 @@ af2376192647540cf9cb1372cf00ce11fc9638462b98fc164044a9be4b222abf  ketupa-runtime
 
 <details name="readme-language" open>
 <summary><strong>简体中文</strong></summary>
+
+<!-- version-reading:start -->
+本页是指定旧版本的下载与范围记录，使用该版本随包帮助和模板；不要把现行 1.0.4 工作流直接当作旧版接口。
+
+[安装步骤](../installation/README.md) · [首个工程](../quickstart/README.md) · [可选 AI/LLM 接入](../ai/README.md)
+<!-- version-reading:end -->
 
 **历史正式发行** · Windows / Linux x64 · 标签：`openketupamk-runtime-v1.0.0`
 

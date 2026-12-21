@@ -162,15 +162,28 @@ def tag_index(catalog, tags, lang):
     if standalone:
         table.extend(('', '### 独立历史归档' if zh else '### Standalone archives', '', heading, '| --- | --- | --- | --- | --- |'))
         table.extend(row(archive['tag'], archive['state'], '—') for archive in standalone)
-    return '\n'.join((order, '', platform, '', *table))
+    use = ('按源码查历史，按[下载索引](README.md)安装产品。现行 [CIR 自动化](../workflows/README.md)与 [AI/LLM 接入](../ai/README.md)说明不改变历史标签的功能范围。' if zh else
+           'Use source references for history and the [download index](README.md) to install. Current [CIR automation](../workflows/README.md) and [AI/LLM integration](../ai/README.md) guides do not change historical feature scope.')
+    return '\n'.join((order, '', platform, '', *table, '', use))
 
 
-def guide_blocks(text, assets, seed_missing=False):
+def guide_blocks(text, assets, seed_missing=False, guide_tag=None):
     ordered = [(group, fmt, row) for group, packages in groups(assets).items() for fmt, row in packages]
 
     def normalize(match):
         lang = 'zh' if match[2] == '简体中文' else 'en'
         body = match[3]
+        if guide_tag:
+            current = guide_tag == 'openketupamk-v1.0.4'
+            intro = ('本页记录这一版本的准确安装包、校验值和验证范围。先选一种格式，再校验、安装和激活。' if current else
+                     '本页是指定旧版本的下载与范围记录，使用该版本随包帮助和模板；不要把现行 1.0.4 工作流直接当作旧版接口。') if lang == 'zh' else (
+                     'This page identifies the exact version, packages, checksums and verification scope. Choose one format, verify it, then install and activate.' if current else
+                     'This is a historical version-specific download and scope record. Use that installer\'s help/templates; current 1.0.4 workflow instructions do not backport features.')
+            next_links = ('[安装步骤](../installation/README.md) · [首个工程](../quickstart/README.md) · [可选 AI/LLM 接入](../ai/README.md)' if lang == 'zh' else
+                          '[Installation](../installation/README.md) · [First project](../quickstart/README.md) · [Optional AI/LLM integration](../ai/README.md)')
+            note = '<!-- version-reading:start -->\n' + intro + '\n\n' + next_links + '\n<!-- version-reading:end -->'
+            body = re.sub(r'\s*<!-- version-reading:start -->.*?<!-- version-reading:end -->\s*', '\n\n', body, flags=re.S)
+            body = '\n\n' + note + '\n\n' + body.lstrip()
         table = ['<!-- current-assets:start -->',
                  '| 环境 | 格式 | 安装包 | 字节数 |' if lang == 'zh' else '| Environment | Format | Installer | Bytes |',
                  '| --- | --- | --- | ---: |']
@@ -224,8 +237,8 @@ def document_outputs(root):
         output[filename] = text
     index_links = (f'[Project / 项目主页](../../README.md) · [Documentation / 文档](../README.md) · '
                    f'[Tag index / 标签索引](TAGS.md) · [GitHub Releases]({BASE}/releases)')
-    info = {'en': 'Download one package from the version row. Standard and EL8-compatible Linux are alternative builds, not interchangeable installs. Ordered source snapshots and archived tags are in the [tag index](TAGS.md).',
-            'zh': '按版本选择一个安装包。标准 Linux 与 EL8 兼容版是不同构建，不混装。源码快照和历史标签见[标签索引](TAGS.md)。'}
+    info = {'en': 'Choose a version, select one platform/ABI and one package format, then compare its SHA-256 in the version guide. Standard and EL8-compatible Linux are alternative builds, not interchangeable installs. Follow [installation](../installation/README.md) → [first project](../quickstart/README.md) → [CLI workflows](../workflows/README.md) or [AI/LLM orchestration](../ai/README.md). Source snapshots are not installers; see the [tag index](TAGS.md).',
+            'zh': '先选版本，再选平台/ABI 与一种格式，对照版本页 SHA-256。标准 Linux 和 EL8 是不同构建，不混装。随后按[安装](../installation/README.md) → [首个工程](../quickstart/README.md) → [命令行工作流](../workflows/README.md)或 [AI/LLM 编排](../ai/README.md)操作。源码快照不是安装包，见[标签索引](TAGS.md)。'}
     output['docs/releases/README.md'] = ('# 版本与下载 / Releases and downloads\n\n' + index_links + '\n\n' + details(*[
         '\n\n'.join((info[lang], '<a id="legacy-linux-' + lang + '"></a>',
                     choose_public_rows(catalog, releases, lang, ''),
@@ -243,7 +256,7 @@ def document_outputs(root):
         else:
             canonical = 'openketupamk-v1.0.2' if tag == LEGACY_102 else 'openketupamk-v1.0.3'
             assets = [row for row in releases[canonical]['assets'] if 'kernel-legacy' in row['name']]
-        output[path] = guide_blocks(source, assets, seed_missing=tag == 'openketupamk-kernel-legacy-v1.0.3')
+        output[path] = guide_blocks(source, assets, seed_missing=tag == 'openketupamk-kernel-legacy-v1.0.3', guide_tag=tag)
     output['releases/manifest.json'] = json.dumps(manifest, ensure_ascii=False, indent=2) + '\n'
     output['releases/github-notes.json'] = json.dumps(github_notes(root), ensure_ascii=False, indent=2) + '\n'
     return output

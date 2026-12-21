@@ -9,6 +9,8 @@
 
 Date: 2026-11-18
 
+Reading scope: this is a historical migration record, not an installation procedure or current feature list. For use today, follow [installation](installation/README.md) → [first project](quickstart/README.md); optional [AI/LLM connection](ai/README.md) is documented separately. Later download/tag consolidation is recorded in the [current tag index](releases/TAGS.md), without changing the historical facts below.
+
 | Role / 角色 | Original / 原名称 | Final / 最终名称 | GitHub repository ID |
 | --- | --- | --- | --- |
 | Continuing primary repository / 延续主仓库 | `Shallot-2009/Ketupa_v0.0.3` | `Shallot-2009/KetupaMK-AI-Fabric` | `1005327414` |
@@ -36,6 +38,8 @@ Historical Apache-2.0 rights, earlier BSD-2-Clause grants, current proprietary t
 <summary><strong>简体中文</strong></summary>
 
 日期：2026-11-18
+
+阅读范围：本页记录历史迁移，不作为安装流程或当前功能清单。实际使用按[安装](installation/README.md) → [首个工程](quickstart/README.md)操作，可选 [AI/LLM 接入](ai/README.md)单独说明。后续下载/标签整合见[当前标签索引](releases/TAGS.md)，不改写下方历史事实。
 
 | Role / 角色 | Original / 原名称 | Final / 最终名称 | GitHub repository ID |
 | --- | --- | --- | --- |

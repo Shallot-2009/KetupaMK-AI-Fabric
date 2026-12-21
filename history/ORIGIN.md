@@ -9,6 +9,8 @@
 
 ## Project timeline
 
+Read this page for provenance and evidence categories. For current capabilities and either CLI or AI/LLM operation, use [product scope](../docs/product/README.md) and [the user documentation](../docs/README.md), not historical dates or research plans.
+
 | Period | Event | Recorded basis |
 | --- | --- | --- |
 | **2023** | The maintainer began research and development on this project | Project-history statement confirmed by the maintainer on 2026-11-18; recorded as the project beginning |
@@ -36,6 +38,8 @@ This history records provenance; it asserts no additional ownership transfer, th
 <summary><strong>简体中文</strong></summary>
 
 ## 项目时间线
+
+本页用于核对来源及依据类别。当前功能和命令行/AI 两种用法见[产品范围](../docs/product/README.md)与[使用文档](../docs/README.md)，不从历史日期或研究计划推断功能。
 
 | 时期 | 事件 | 记录依据 |
 | --- | --- | --- |

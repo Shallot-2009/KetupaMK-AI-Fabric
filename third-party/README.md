@@ -40,6 +40,8 @@ The [compatibility distribution](../docs/releases/openketupamk-kernel-legacy-v1.
 
 ## Coverage and delivery
 
+AI/LLM integration does not transfer rights to external models, EDA tools or customer engineering content. Confirm the actual installer inventory and each applicable license independently; this source/notice directory is not a model bundle or solver installer.
+
 The material below covers the components identified in this repository. For release-specific component inventories and notices, also consult the documentation supplied with your installer.
 
 Commercial delivery needs a version-specific component inventory, applicable license texts, exact corresponding source and build/relink materials where required, and distribution evidence. See the [delivery review](../docs/governance/REVIEW.md). Report missing material privately to [asenjoaupa@gmail.com](mailto:asenjoaupa@gmail.com).
@@ -92,6 +94,8 @@ Installer assets remain on Releases; source archives stay accessible in this rep
 [兼容发行组](../docs/releases/openketupamk-kernel-legacy-v1.0.2.md)附带运行环境组件清单、依赖许可和 7-Zip 声明。具体内容以所选安装包随附的材料为准。
 
 ## 覆盖范围与交付要求
+
+接入 AI/LLM 不会取得外部模型、EDA 或客户工程内容的使用权。实际安装包依赖与各自许可分别核对；本源码/声明目录不是模型包或求解器安装包。
 
 本页覆盖仓库列明的组件。对应发行版的组件清单和许可声明，请同时查阅所选安装包内的文档。
 

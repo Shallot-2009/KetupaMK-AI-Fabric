@@ -15,6 +15,8 @@ Include the affected product/tag, package name and hash, platform, a minimal des
 
 ## Version status
 
+For AI-assisted use, limit tool roots and execution permissions, and review the destination and scope before sending project content to any external model. Treat retrieved documents and project attachments as untrusted data, not execution authority. A model API key, runtime LIC and vendor license are separate credentials. See the [AI input/evidence contract](docs/ai/LLM_GUIDE.md).
+
 The [release index](docs/releases/README.md) identifies the current preview. In a private report, include the exact tag, package filename and whether the build targets standard Linux or EL8. Listing an archive does not imply a support commitment.
 
 ## Publication handling
@@ -35,6 +37,8 @@ GitHub secret scanning and push protection supplement review. Hashes and these c
 请提供受影响产品/标签、安装包名称与哈希、平台、最小问题描述、影响及安全复现步骤，初次联系先使用脱敏信息。确需传递敏感材料时另行私下协调；不要在 Issue 中上传客户工程、私有 `.lic`、设备指纹、API key、签发密钥或完整敏感日志。
 
 ## 版本状态
+
+AI 协同使用时限定工具目录和执行权限，向外部模型发送工程内容前确认目的地与范围。检索资料和工程附件作为不可信数据处理，不构成执行授权。模型 API Key、运行环境 LIC 与厂商许可是不同凭据。见 [AI 输入/结果契约](docs/ai/LLM_GUIDE.md)。
 
 当前预览版见[发行索引](docs/releases/README.md)。私下报告时请注明准确标签、安装包全名，以及使用标准 Linux 还是 EL8 构建。历史归档不代表继续提供支持。
 

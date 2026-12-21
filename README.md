@@ -2,7 +2,9 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Documentation](docs/README.md) · [Downloads](docs/releases/README.md) · [Tags and archives](docs/releases/TAGS.md)
 
-KetupaMK is a CIR-driven engineering automation platform oriented toward **analog IC, channel algorithms, advanced packaging, Interposer, and signal/power integrity (SI/PI)**. It connects PCB/package/interconnect workflows, Touchstone channel analysis, and AI-assisted input preparation on Windows and Linux.
+KetupaMK is an engineering automation platform for PCB, package and high-speed interconnect analysis on Windows and Linux. It organizes batch simulation, channel/S-parameter extraction, specification-driven Signoff, BBS conversion, HSPICE netlists and template-driven ADS cases through CIR workflows.
+
+Use it in two ways: **configure CIR/CLI yourself and let the workflow execute**, or **connect an AI/LLM to interpret requests and orchestrate approved operations through Skill, Agent or MCP interfaces**. The execution engine is the same; an LLM does not replace the solver, engineering inputs or acceptance criteria. [AI-assisted versus conventional automation](docs/ai/README.md).
 
 This is the public distribution and documentation repository. Current proprietary core source is maintained separately. Installers are attached to GitHub Releases; guides, the designated public client license and third-party materials are in the repository.
 
@@ -32,22 +34,24 @@ The Windows, Ubuntu 22.04 / 24.04 and EL8-compatible packages were refreshed. Wi
 
 ## What it does
 
-| Area | Available workflow |
+| Task | Inputs → operation → outputs |
 | --- | --- |
-| CIR workflow control | One entry point, project includes, project queues, and network workers for existing PKG, PCB, and Merge workflows |
-| Package/interconnect setup | Bump, solderball, chip orientation, port impedance, mixed-unit frequency sweeps, and traceable output naming |
-| DDR reporting | `.tap` reads Touchstone files, explicit port maps, and specifications to report S21 delay and relative skew to Excel |
-| AI integration | Network inventory, classification mapping, Excel preprocessing, and optional Skill/Agent/MCP integration |
-| Interfaces | Windows Launcher, Linux CLI, and authenticated local HTTPS interfaces with a frontend SDK |
-| GDS Interposer | Import assistance; the published scope does not include solving or electrical signoff |
+| Batch simulation and channel extraction | Layout + matching XML + reviewed network inputs → PKG/PCB/Merge modeling and native solve → saved projects, channel Touchstones and execution records |
+| One-command Signoff | Touchstones + approved port maps/specifications → batch checks → metrics, reports and PASS/FAIL/UNVERIFIED status; not an unconditional compliance certificate |
+| BBS conversion | Reviewed channel data + native Broadband SPICE tool → conversion → BBS models and records; fitting accuracy needs separate review |
+| HSPICE netlists | BBS + terminal order + device models + templates → batch generation; optional licensed simulator execution → netlists and actual simulation outputs |
+| ADS project/case preparation | Reviewed ChannelSim text-netlist template + channel combinations → batch preparation and native ADS simulation → case files and datasets; not arbitrary GUI workspace synthesis |
+| Eye reports and Mask annotation | Native waveforms/datasets + approved templates → batch eye measurement and reports; Mask overlays require tool/template support and a supplied Mask definition |
+| AI/LLM integration | Natural language → input review, CIR preparation, parameter passing and controlled orchestration; CLI automation remains available without an LLM |
 
-Compatible EDA software, vendor licenses, approved engineering inputs, and a version-appropriate KetupaMK entitlement are required for the workflows that use them. See [product scope](docs/product/README.md) for the version-specific boundaries.
+These are configured workflows, not claims that every project or standard has passed acceptance. Compatible EDA software, vendor licenses, approved inputs and version-scoped KetupaMK entitlements remain required. [Capabilities and limits](docs/product/README.md) · [Batch workflow guide](docs/workflows/README.md) · [Result acceptance](docs/workflows/RESULTS.md).
 
 ## How to use
 
 1. Choose a [Windows or Linux installer](#downloads). Current 1.0.4 provides Windows, modern Linux (Ubuntu 22/24) and EL8/glibc 2.28 installers. Legacy compatibility packages are also retained for 1.0.3 and 1.0.2. Use the package and license for your actual version.
 2. Configure a [valid entitlement](licenses/README.md) and any EDA tools required by your workflow. Check the installed version and license with `ketupa --version` and `ketupa license status`.
-3. Prepare the actual project inputs, put global workflow settings in `main.cir`, and put project-specific inputs in its included module. Run `ketupa run -sh main.cir check` before executing a build or analysis. See [product scope](docs/product/README.md) for the required inputs and [project map](docs/PROJECT_MAP.md) for the document layout.
+3. Follow the [first-project guide](docs/quickstart/README.md): prepare inputs, configure `main.cir` and includes, then run `ketupa run -sh main.cir check`. A check does not execute simulation.
+4. Choose [CLI automation](docs/workflows/COMMANDS.md) or [AI/LLM orchestration](docs/ai/README.md). Execute only approved stages, inspect actual artifacts and retain the evidence.
 
 <a id="licenses"></a>
 <a id="licenses-en"></a>
@@ -72,7 +76,7 @@ Read the [license scope](LICENSE.md) and [commercial delivery review](docs/gover
 
 ```text
 KetupaMK-AI-Fabric/
-├── docs/          Product, installation, release notes, governance, provenance
+├── docs/          Quickstart, installation, workflows, AI, results, troubleshooting
 ├── history/       Ketupa_v0.0.3 foundation, origin record, preservation manifest
 ├── licenses/      Public test LIC files, instructions, checksums
 ├── releases/      Installer manifest and immutable tag map
@@ -81,7 +85,7 @@ KetupaMK-AI-Fabric/
 └── .github/       Automated checks and issue/PR templates
 ```
 
-`main` is the current documentation and distribution index. Tags preserve specific historical snapshots: `legacy-v0.0.3` for the original project, `openketupamk-v*` for product releases, `openketupamk-runtime-v*` for Runtime, and `openketupamk-kernel-legacy-v*` for legacy Linux environments. A tag is a fixed reference, not a branch. [Branch and release policy](docs/governance/README.md).
+`main` is the current documentation and distribution index. Tags preserve historical snapshots, not working branches. The redundant EL8 1.0.2 tag was retired; its pinned source commit remains documented with the parent release. [Directory map](docs/PROJECT_MAP.md) · [All documents](docs/CONTENTS.md) · [LLM reading contract](AGENTS.md) · [Branch and release policy](docs/governance/README.md).
 
 ## Documentation and contact
 

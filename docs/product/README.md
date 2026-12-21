@@ -9,11 +9,11 @@
 
 ## Purpose
 
-KetupaMK is oriented toward analog IC, channel algorithms, advanced packaging, Interposer and SI/PI engineering. CIR configuration organizes PCB, package and interconnect workflows, input preparation, compatible external tools and traceable outputs. See [engineering domains](DOMAINS.md) for the application directions and their current boundaries. This public repository distributes packaged products and documentation; current proprietary core source is maintained separately.
+KetupaMK is an engineering automation platform for PCB, package, interconnect and channel analysis. Engineers can configure CIR/CLI directly, or connect an AI/LLM to interpret intent, prepare parameters and orchestrate authorized tasks through Skill/Agent/MCP. Both modes use the same runtime and native tools; AI does not replace a solver or engineering acceptance. See [operating modes](../ai/README.md) and [engineering domains](DOMAINS.md). This repository distributes packages and documentation, not current proprietary core source.
 
 ## What it can do
 
-The [1.0.4 preview guide](../releases/openketupamk-v1.0.4.md) documents current installer coverage. The engineering details below were documented for 1.0.2; check the [version index](../releases/README.md) and your actual installation before applying those details to another version.
+The [1.0.4 preview guide](../releases/openketupamk-v1.0.4.md) states package coverage and acceptance limits. The [batch workflow guide](../workflows/README.md) covers current channel extraction, S-parameter export, one-command Signoff, BBS conversion, batch HSPICE netlists, template-driven ADS cases and eye reports. Mask annotation requires explicit tool/template support and an approved Mask definition; universal automatic Mask generation is not asserted. The baseline contracts below also appear in 1.0.2 records; apply each version's own help/templates, not a mixed-version interface.
 
 | Capability | Scope and required inputs |
 | --- | --- |
@@ -29,7 +29,7 @@ The [1.0.4 preview guide](../releases/openketupamk-v1.0.4.md) documents current 
 | GDS Interposer | Import-only assistance, without solver execution or electrical signoff |
 | Platforms | Windows Launcher and Linux CLI; valid version-scoped licensing is required |
 
-The detailed scope comes from the [1.0.2 release guide](../releases/openketupamk-v1.0.2.md). The fifteen entries do not establish physical acceptance for every scenario.
+The [1.0.2 guide](../releases/openketupamk-v1.0.2.md) preserves the historical baseline. Fifteen entries do not establish physical acceptance for every scenario. A generated model/netlist, a completed native simulation and a reviewed Signoff are different claims; use the [result acceptance checklist](../workflows/RESULTS.md).
 
 ## How to use a workflow
 
@@ -65,11 +65,11 @@ The [Legacy Linux 1.0.2 environment](../releases/openketupamk-kernel-legacy-v1.0
 
 ## 产品用途
 
-KetupaMK 面向模拟 IC、信道算法、先进封装、Interposer 与 SI/PI 工程，通过 CIR 配置组织 PCB、封装和互连工作流，衔接输入准备、兼容的外部工具与可追溯输出。各技术方向及当前范围见[技术方向](DOMAINS.md)。本公开仓库提供产品发行与文档，现行专有核心源码单独维护。
+KetupaMK 是面向 PCB、封装、互连和信道分析的工程自动化平台。工程师可直接配置 CIR/命令，也可接入 AI/LLM 理解意图、准备参数，通过 Skill/Agent/MCP 编排获准任务。两种方式使用同一内核与原生工具，AI 不替代求解器或工程验收。[操作方式](../ai/README.md) · [技术方向](DOMAINS.md)。本仓库提供发行包和文档，不公开现行专有核心源码。
 
 ## 能做什么
 
-当前安装包和验证范围见 [1.0.4 预览版说明](../releases/openketupamk-v1.0.4.md)。下文工程功能细节以 1.0.2 文档为依据；用于其他版本前，请对照[版本索引](../releases/README.md)和实际安装结果。
+安装包覆盖与验收限制见 [1.0.4 预览版说明](../releases/openketupamk-v1.0.4.md)。[批量工作流指南](../workflows/README.md)具体说明现行信道提取、S 参数导出、一键 Signoff、BBS 转换、批量 HSPICE 网表、模板驱动 ADS 算例和眼图报告。Mask 标注需工具/模板明确支持及获批定义，不承诺任意场景通用自动生成。下列基础契约也见于 1.0.2 历史记录；不同版本使用自身帮助和模板，不拼接接口。
 
 | 功能 | 范围与输入要求 |
 | --- | --- |
@@ -85,7 +85,7 @@ KetupaMK 面向模拟 IC、信道算法、先进封装、Interposer 与 SI/PI �
 | GDS Interposer | 仅提供导入辅助，不包含求解或电气签核 |
 | 平台 | Windows Launcher、Linux CLI；执行需要适用版本的有效授权 |
 
-详细范围依据 [1.0.2 发行说明](../releases/openketupamk-v1.0.2.md)。15 种入口本身不表示所有场景都已完成真实物理验收。
+[1.0.2 说明](../releases/openketupamk-v1.0.2.md)保留历史依据。15 种入口不表示各场景均已物理验收。生成模型/网表、完成原生仿真和通过审核后的 Signoff 是不同结论，按[结果验收清单](../workflows/RESULTS.md)分别记录。
 
 ## 怎么使用工作流
 
