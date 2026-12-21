@@ -114,8 +114,22 @@ def verify_current_publication(root, require, git, language_sections, checksum_m
         require(update['download_url'] == asset['download_url'], 'Revision must preserve canonical download filenames')
         pinned_assets.append(update)
     current = current_releases[CLOCK_TAG]
-    require(current['assets'] == pinned_assets and current['prerelease'] and current['artifact_revision'] == FANIN_REVISION,
-            'Current 1.0.4 release does not match the verified fan-in revision and unchanged platform assets')
+    require(len(pinned_assets) == 7, 'Previous fan-in revision no longer resolves all reviewed assets')
+    refresh = pinned_json(root, 'releases/fanin-all-104.json', '26c274958cf1f4b65c0f1b24310cd1c1ab90ecd1ee65823016681fc427dcaf85')
+    require(refresh['repository'] == repository and refresh['tag'] == CLOCK_TAG
+            and refresh['revision'] == 'serdes-fanin-all104'
+            and refresh['previous_revision'] == FANIN_REVISION, 'Unexpected cross-platform fan-in identity')
+    assets = refresh['packages']
+    previous = {a['name']: a for a in pinned_assets}
+    require(len(assets) == 7 and {a['name'] for a in assets} == set(previous)
+            and len({a['github_asset_id'] for a in assets}) == 7,
+            'Cross-platform refresh must preserve all seven canonical names')
+    require(all(a['download_url'] == previous[a['name']]['download_url']
+                and a['sha256'] != previous[a['name']]['sha256']
+                and a['github_asset_id'] != previous[a['name']]['github_asset_id'] for a in assets),
+            'Cross-platform refresh changed a URL or retained an old package')
+    require(current['assets'] == assets and current['prerelease'] and current['artifact_revision'] == refresh['revision'],
+            'Current 1.0.4 release does not match the seven pinned cross-platform installers')
     require(all(current_releases[tag]['name'] == permitted_metadata[tag]['name'] for tag in editorial['public_order']),
             'Release titles do not match the catalog presentation')
     observed = {}

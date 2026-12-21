@@ -14,57 +14,57 @@
       "assets": [
         {
           "name": "Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe",
-          "size_bytes": 414818207,
-          "sha256": "6855ab44e2d392fb8972dc3241bca58e39f3ccac0c9587869f8b869906473ceb",
+          "size_bytes": 414845917,
+          "sha256": "ab0a918501a571a5c8f930c3050d738d44e3592be008a8b6d5ad3df597e4f338",
           "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/Ketupa-Windows-Environment-1.0.4-Windows-x64-Setup.exe",
-          "github_asset_id": 909338023
-        },
-        {
-          "name": "ketupa-ai-fabric-linux-1.0.4-x64.tar.gz",
-          "size_bytes": 393479653,
-          "sha256": "29f197520c8f758303248a7b9ec39d610a01c7d52d0b1e9caff5ce91862b0c79",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux-1.0.4-x64.tar.gz",
-          "github_asset_id": 915414616
+          "github_asset_id": 916839036
         },
         {
           "name": "ketupa-ai-fabric-linux_1.0.4_amd64.deb",
-          "size_bytes": 393376186,
-          "sha256": "ae2ee5cbbdef03b241735488fb31ea2b50dc2914ac8d7e661c6777a0f2e87d90",
+          "size_bytes": 393350074,
+          "sha256": "e89fbd06f77dd46ee485203b7180b2a3536a8fefad2f8999c61ab490fc1b3f42",
           "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux_1.0.4_amd64.deb",
-          "github_asset_id": 915414618
+          "github_asset_id": 916893244
         },
         {
-          "name": "ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz",
-          "size_bytes": 392722293,
-          "sha256": "7c4735db21a9d16956a544ea95df1c647fac1aef5385b2413b34735b99e16298",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz",
-          "github_asset_id": 909289322
-        },
-        {
-          "name": "ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run",
-          "size_bytes": 392723176,
-          "sha256": "d2f186752090253c13151546e405d5b80b4818fac4bb6c0aa1dd9306b0d8ee47",
-          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run",
-          "github_asset_id": 909335550
+          "name": "ketupa-ai-fabric-linux-1.0.4-x64.tar.gz",
+          "size_bytes": 393504406,
+          "sha256": "85a4405997a0cd88dc66335ec5615bf97cd696bc6e85d3213011ce6304ebddf4",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux-1.0.4-x64.tar.gz",
+          "github_asset_id": 916893241
         },
         {
           "name": "ketupa-ai-fabric-kernel-legacy-1.0.4-1.x86_64.rpm",
-          "size_bytes": 346657983,
-          "sha256": "6a81f4f294abfb53bb9797e3c3fbb2a7667d41528a37d6c972dc959cd0d639d6",
+          "size_bytes": 346674106,
+          "sha256": "18327f0eed5d1e62f3b82fb70390044b486ea06e672ddc14983d2f5d54b07040",
           "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-1.x86_64.rpm",
-          "github_asset_id": 909341444
+          "github_asset_id": 916938239
         },
         {
           "name": "ketupa-ai-fabric-kernel-legacy_1.0.4_amd64.deb",
-          "size_bytes": 392369490,
-          "sha256": "2eaf2a5fa65529076aa9d5dfcd3245607e49d4b4b6eacc99bb06360b66d9e3db",
+          "size_bytes": 392398576,
+          "sha256": "1f11dc2ac81124c5dd4daf3be63660acb5fd1c4bd4c5b4fe57cbcf2e2c1ab843",
           "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy_1.0.4_amd64.deb",
-          "github_asset_id": 909359143
+          "github_asset_id": 916938241
+        },
+        {
+          "name": "ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz",
+          "size_bytes": 392736771,
+          "sha256": "28784d10feae5189c13c79b21be159d45f7a717ee4854232b6973724a75d77e4",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.tar.gz",
+          "github_asset_id": 916941597
+        },
+        {
+          "name": "ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run",
+          "size_bytes": 392737654,
+          "sha256": "5fa3f1453f8edfe4f8dc1ced3ed0e8ecba809830c19e8e149eb7bc69a8254352",
+          "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run",
+          "github_asset_id": 916943727
         }
       ],
-      "qualification_scope": "Preview: standard Ubuntu fan-in r1 passed package integrity checks on Ubuntu 24.04 and 22.04 WSL. The identical native fan-in module passed SerDes PCB, PKG and Merge Mode 0 modeling on Ubuntu 24.04. Windows and Rocky EL8 packages are unchanged; solver and electrical signoff are outside this revision's acceptance scope.",
+      "qualification_scope": "Current preview. Windows, standard Ubuntu and EL8 now merge staged copies of worker projects, preventing AEDT from rewriting delivered artifacts. The Windows installer payload was verified; both Ubuntu formats were checked on 24.04 and 22.04 WSL, and the four legacy formats on Rocky Linux 8. Full installed Windows acceptance and new Mode 1 solver/signoff runs are outside this revision's validation.",
       "original_published_at": "2026-12-19T10:21:09Z",
-      "artifact_revision": "serdes-fanin-public-r1"
+      "artifact_revision": "serdes-fanin-all104"
     },
     {
       "tag": "openketupamk-v1.0.3",
