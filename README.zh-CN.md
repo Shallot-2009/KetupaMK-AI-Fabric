@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [文档](docs/README.md) · [版本下载](docs/releases/README.md) · [标签与归档](docs/releases/TAGS.md)
 
-KetupaMK 是面向 PCB、封装与高速互连分析的工程自动化平台，支持 Windows 和 Linux。通过 CIR 工作流，组织批量仿真、信道提取与 S 参数导出、按规范执行 Signoff、BBS 转换、HSPICE 网表生成及基于模板的 ADS 工程/算例准备。
+KetupaMK 是面向模拟 IC、信道建模与算法分析、先进封装、Interposer 中介层，以及信号完整性与电源完整性（SI/PI）的工程自动化与 AI 协同平台，支持 Windows 和 Linux。平台以 CIR 工作流连接 PCB、封装与高速互连的工程输入、兼容 EDA 工具和可追溯结果，组织批量仿真、信道提取与 S 参数导出、按规范执行 Signoff、BBS 转换、HSPICE 网表生成及基于模板的 ADS 工程/算例准备。
 
 支持两种使用方式：**人工编写 CIR、配置命令，平台自动执行工程流程；接入 AI/LLM 后，由模型理解自然语言，通过 Skill、Agent 或 MCP 接口准备工程、传递参数并编排获准的任务。** 两者使用同一执行内核；LLM 不替代求解器、真实输入和工程判据。[AI 协同与常规自动化的区别](docs/ai/README.md)。
 

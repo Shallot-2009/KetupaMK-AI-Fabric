@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Documentation](docs/README.md) · [Downloads](docs/releases/README.md) · [Tags and archives](docs/releases/TAGS.md)
 
-KetupaMK is an engineering automation platform for PCB, package and high-speed interconnect analysis on Windows and Linux. It organizes batch simulation, channel/S-parameter extraction, specification-driven Signoff, BBS conversion, HSPICE netlists and template-driven ADS cases through CIR workflows.
+KetupaMK is an engineering automation and AI collaboration platform oriented toward analog IC, channel modeling and algorithmic analysis, advanced packaging, Interposer structures, and signal/power integrity (SI/PI), with Windows and Linux support. CIR workflows connect PCB, package and high-speed interconnect inputs, compatible EDA tools and traceable results to organize batch simulation, channel/S-parameter extraction, specification-driven Signoff, BBS conversion, HSPICE netlist generation and template-driven ADS project/case preparation.
 
 Use it in two ways: **configure CIR/CLI yourself and let the workflow execute**, or **connect an AI/LLM to interpret requests and orchestrate approved operations through Skill, Agent or MCP interfaces**. The execution engine is the same; an LLM does not replace the solver, engineering inputs or acceptance criteria. [AI-assisted versus conventional automation](docs/ai/README.md).
 

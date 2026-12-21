@@ -1,6 +1,6 @@
 # KetupaMK AI Fabric
 
-> Engineering automation for PCB/package/channel analysis. Optional LLM orchestration uses controlled Skill/Agent/MCP interfaces; the native engine performs the work. Current workflow guides target 1.0.4, not every historical release.
+> Engineering automation and AI collaboration oriented toward analog IC, channel modeling and algorithmic analysis, advanced packaging, Interposer and SI/PI. CIR workflows connect PCB/package/interconnect inputs and native EDA tools. Optional LLM orchestration uses controlled Skill/Agent/MCP interfaces; the native engine performs the work. Current workflow guides target 1.0.4, not every historical release.
 
 ## Read first
 - [Repository instructions](AGENTS.md)

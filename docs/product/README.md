@@ -9,7 +9,7 @@
 
 ## Purpose
 
-KetupaMK is an engineering automation platform for PCB, package, interconnect and channel analysis. Engineers can configure CIR/CLI directly, or connect an AI/LLM to interpret intent, prepare parameters and orchestrate authorized tasks through Skill/Agent/MCP. Both modes use the same runtime and native tools; AI does not replace a solver or engineering acceptance. See [operating modes](../ai/README.md) and [engineering domains](DOMAINS.md). This repository distributes packages and documentation, not current proprietary core source.
+KetupaMK is an engineering automation and AI collaboration platform oriented toward analog IC, channel modeling and algorithmic analysis, advanced packaging, Interposer structures, and SI/PI, with Windows and Linux support. CIR workflows connect PCB, package and high-speed interconnect inputs, compatible EDA tools and traceable results. Engineers can configure CIR/CLI directly, or connect an AI/LLM to interpret intent, prepare parameters and orchestrate authorized tasks through Skill/Agent/MCP. Both modes use the same runtime and native tools; AI does not replace a solver or engineering acceptance. See [operating modes](../ai/README.md) and [engineering domains](DOMAINS.md). This repository distributes packages and documentation, not current proprietary core source.
 
 ## What it can do
 
@@ -65,7 +65,7 @@ The [Legacy Linux 1.0.2 environment](../releases/openketupamk-kernel-legacy-v1.0
 
 ## 产品用途
 
-KetupaMK 是面向 PCB、封装、互连和信道分析的工程自动化平台。工程师可直接配置 CIR/命令，也可接入 AI/LLM 理解意图、准备参数，通过 Skill/Agent/MCP 编排获准任务。两种方式使用同一内核与原生工具，AI 不替代求解器或工程验收。[操作方式](../ai/README.md) · [技术方向](DOMAINS.md)。本仓库提供发行包和文档，不公开现行专有核心源码。
+KetupaMK 是面向模拟 IC、信道建模与算法分析、先进封装、Interposer 中介层，以及 SI/PI 的工程自动化与 AI 协同平台，支持 Windows 和 Linux。平台以 CIR 工作流连接 PCB、封装与高速互连的工程输入、兼容 EDA 工具和可追溯结果。工程师可直接配置 CIR/命令，也可接入 AI/LLM 理解意图、准备参数，通过 Skill/Agent/MCP 编排获准任务。两种方式使用同一内核与原生工具，AI 不替代求解器或工程验收。[操作方式](../ai/README.md) · [技术方向](DOMAINS.md)。本仓库提供发行包和文档，不公开现行专有核心源码。
 
 ## 能做什么
 
