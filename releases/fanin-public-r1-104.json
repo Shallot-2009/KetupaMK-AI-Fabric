@@ -1,0 +1,21 @@
+{
+  "repository": "Shallot-2009/KetupaMK-AI-Fabric",
+  "tag": "openketupamk-v1.0.4",
+  "revision": "serdes-fanin-public-r1",
+  "packages": [
+    {
+      "name": "ketupa-ai-fabric-linux-1.0.4-x64.tar.gz",
+      "size_bytes": 393479653,
+      "sha256": "29f197520c8f758303248a7b9ec39d610a01c7d52d0b1e9caff5ce91862b0c79",
+      "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux-1.0.4-x64.tar.gz",
+      "github_asset_id": 915414616
+    },
+    {
+      "name": "ketupa-ai-fabric-linux_1.0.4_amd64.deb",
+      "size_bytes": 393376186,
+      "sha256": "ae2ee5cbbdef03b241735488fb31ea2b50dc2914ac8d7e661c6777a0f2e87d90",
+      "download_url": "https://github.com/Shallot-2009/KetupaMK-AI-Fabric/releases/download/openketupamk-v1.0.4/ketupa-ai-fabric-linux_1.0.4_amd64.deb",
+      "github_asset_id": 915414618
+    }
+  ]
+}

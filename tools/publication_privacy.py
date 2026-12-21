@@ -24,6 +24,11 @@ CLOCK_ASSETS = {
     'ketupa-ai-fabric-kernel-legacy-1.0.4-1.x86_64.rpm': (346657983, '6a81f4f294abfb53bb9797e3c3fbb2a7667d41528a37d6c972dc959cd0d639d6'),
     'ketupa-ai-fabric-kernel-legacy-1.0.4-x64.run': (392723176, 'd2f186752090253c13151546e405d5b80b4818fac4bb6c0aa1dd9306b0d8ee47'),
 }
+FANIN_REVISION = 'serdes-fanin-public-r1'
+FANIN_ASSETS = {
+    'ketupa-ai-fabric-linux-1.0.4-x64.tar.gz': (393479653, '29f197520c8f758303248a7b9ec39d610a01c7d52d0b1e9caff5ce91862b0c79', 915414616),
+    'ketupa-ai-fabric-linux_1.0.4_amd64.deb': (393376186, 'ae2ee5cbbdef03b241735488fb31ea2b50dc2914ac8d7e661c6777a0f2e87d90', 915414618),
+}
 
 
 def pinned_json(root, name, digest):
@@ -96,8 +101,21 @@ def verify_current_publication(root, require, git, language_sections, checksum_m
     require(all({**row, **permitted_metadata.get(key, {})} == current_releases[key]
                 for key, row in old_releases.items() if key != CLOCK_TAG),
             'An older release or its archived mirror identity changed')
-    require(current_releases[CLOCK_TAG]['assets'] == dated['packages'] and current_releases[CLOCK_TAG]['prerelease'],
-            'Current 1.0.4 release does not match the verified preview refresh')
+    fanin = json.loads((root / 'releases/fanin-public-r1-104.json').read_text('utf-8'))
+    require(fanin['repository'] == repository and fanin['tag'] == CLOCK_TAG and fanin['revision'] == FANIN_REVISION,
+            'Unexpected fan-in publication identity')
+    require(len(fanin['packages']) == 2 and
+            {a['name']: (a['size_bytes'], a['sha256'], a['github_asset_id']) for a in fanin['packages']} == FANIN_ASSETS,
+            'Current Ubuntu revision must match both reviewed, staged GitHub assets')
+    updates = {a['name']: a for a in fanin['packages']}
+    pinned_assets = []
+    for asset in dated['packages']:
+        update = updates.get(asset['name'], asset)
+        require(update['download_url'] == asset['download_url'], 'Revision must preserve canonical download filenames')
+        pinned_assets.append(update)
+    current = current_releases[CLOCK_TAG]
+    require(current['assets'] == pinned_assets and current['prerelease'] and current['artifact_revision'] == FANIN_REVISION,
+            'Current 1.0.4 release does not match the verified fan-in revision and unchanged platform assets')
     require(all(current_releases[tag]['name'] == permitted_metadata[tag]['name'] for tag in editorial['public_order']),
             'Release titles do not match the catalog presentation')
     observed = {}
