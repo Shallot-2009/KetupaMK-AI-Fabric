@@ -15,7 +15,13 @@ KetupaMK connects optional AI Agents, CIR workflows and native EDA tools to deli
 
 The two modeling batches used an 8-core laptop with 30.8 GB detected memory and Mode 0. They did not solve HFSS or generate Touchstones. The separate HSPICE example supports workflow validation and relative comparison, with device-model correspondence still to be confirmed.
 
-[Architecture based on slide 8](ARCHITECTURE.md), [prompt templates](PROMPTS.md), [resources and results](RUN_RESULTS.md), [package report](reports/REPORT_LPDDR_PKG.md), [SLT PCB report](reports/REPORT_SLT_PCB.md), [publication scope](PUBLICATION.md).
+[Engineering gallery](GALLERY.md), [architecture based on slide 8](ARCHITECTURE.md), [prompt templates](PROMPTS.md), [resources and results](RUN_RESULTS.md), [package report](reports/REPORT_LPDDR_PKG.md), [SLT PCB report](reports/REPORT_SLT_PCB.md), [publication scope](PUBLICATION.md).
+
+Original modeling and execution screenshots are restored with localized pixel masking of sensitive fields.
+
+![Package channel geometry](assets/report-images/images_pkg/06_3d_all_layers.png)
+
+![PCB channel geometry](assets/report-images/images_pcb/06_3d_all_layers.png)
 
 ![Agent workflow from slide 8](assets/01-agent-workflow.png)
 
@@ -30,7 +36,7 @@ These are personally developed project materials. The current repository distrib
 
 本案例展示 KetupaMK 如何连接 AI Agent、CIR 工作流与 EDA 工具，自动完成批量建模、资源调度、时域仿真和结果整理。材料来自实际运行日志、已保存的工程和技术报告，项目标识已匿名化。
 
-[官网](https://asen-tech.com) · [GitHub](https://github.com/Shallot-2009/KetupaMK-AI-Fabric) · [参考提示词](PROMPTS.md) · [详细运行记录](RUN_RESULTS.md) · [演示文稿](KetupaMK_自动化效果展示.pptx)
+[官网](https://asen-tech.com) · [GitHub](https://github.com/Shallot-2009/KetupaMK-AI-Fabric) · [工程图集](GALLERY.md) · [参考提示词](PROMPTS.md) · [详细运行记录](RUN_RESULTS.md) · [演示文稿](KetupaMK_自动化效果展示.pptx)
 
 ## 实测成果
 
@@ -79,6 +85,14 @@ SLT PCB 的 20 通道建模实测约 1.95 小时。相对单人手工 6.7–10 �
 
 ## 代表性效果
 
+### 封装与 PCB 通道模型
+
+![封装通道三维结构](assets/report-images/images_pkg/06_3d_all_layers.png)
+
+![PCB 通道三维结构](assets/report-images/images_pcb/06_3d_all_layers.png)
+
+恢复多层布线、BGA/C4、端口及工程设置的原始截图，仅局部遮盖敏感标识。[工程图集](GALLERY.md)还展示 Agent 建模过程、独立 LSF 求解资源记录与领域模型接入界面。
+
 ### 写方向眼图
 
 ![LPDDR5 写方向眼图，DRAM die 端，WCK 触发](assets/03-lpddr-write-eye.png)
@@ -101,6 +115,7 @@ SLT PCB 的 20 通道建模实测约 1.95 小时。相对单人手工 6.7–10 �
 
 | 文档 | 内容 |
 |---|---|
+| [工程图集](GALLERY.md) | 原始建模、Agent 执行、资源记录及模型接入截图，敏感信息局部遮盖 |
 | [架构说明](ARCHITECTURE.md) | 第 8 页架构、Agent、领域模型、工作流与 EDA 的职责 |
 | [参考提示词](PROMPTS.md) | 输入检查、20 通道建模、时域仿真、集群调度与报告整理 |
 | [运行结果](RUN_RESULTS.md) | 资源、阶段时间、效率与证据对应关系 |

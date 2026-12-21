@@ -60,6 +60,7 @@ Recommended order: install/authorize → first project → batch workflow → re
 | Document | Status / scope |
 | --- | --- |
 | [从自然语言任务到工程交付](engineering-case-studies/ARCHITECTURE.md) | Maintained · `see-document` |
+| [工程过程与效果 / Engineering gallery](engineering-case-studies/GALLERY.md) | Maintained · `see-document` |
 | [工程任务参考提示词](engineering-case-studies/PROMPTS.md) | Maintained · `see-document` |
 | [材料与脱敏说明](engineering-case-studies/PUBLICATION.md) | Maintained · `see-document` |
 | [KetupaMK 工程实测案例](engineering-case-studies/README.md) | Maintained · `see-document` |
@@ -180,6 +181,7 @@ Recommended order: install/authorize → first project → batch workflow → re
 | 文档 | 状态 / 范围 |
 | --- | --- |
 | [从自然语言任务到工程交付](engineering-case-studies/ARCHITECTURE.md) | 维护中 · `see-document` |
+| [工程过程与效果 / Engineering gallery](engineering-case-studies/GALLERY.md) | 维护中 · `see-document` |
 | [工程任务参考提示词](engineering-case-studies/PROMPTS.md) | 维护中 · `see-document` |
 | [材料与脱敏说明](engineering-case-studies/PUBLICATION.md) | 维护中 · `see-document` |
 | [KetupaMK 工程实测案例](engineering-case-studies/README.md) | 维护中 · `see-document` |

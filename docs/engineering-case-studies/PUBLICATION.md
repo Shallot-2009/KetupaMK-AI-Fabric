@@ -9,7 +9,7 @@ The architecture image is rendered from slide 8 of the sanitized deck. Timeline 
 
 Progress excerpts contain selected source lines with original line numbers. Summary logs retain actual state transitions. CSV start times are reconstructed from completion time minus elapsed. Prompt templates are newly authored examples, not executed transcripts.
 
-Project identifiers, private paths and internal screenshots are anonymized; SLT is retained. Original layouts, engineering databases, device models and entitlements are excluded. The current documentation task did not execute modeling, solving or physical acceptance.
+Original screenshots are restored with localized permanent pixel masks over project/company identifiers, private paths, credentials and machine identities; SLT is retained. The masked rasters replace the source media inside the deck, with no removable cover hiding an unmasked image. See the [engineering gallery](GALLERY.md). Original layouts, engineering databases, device models and entitlements are excluded. The current documentation task did not execute modeling, solving or physical acceptance.
 
 [Case overview](README.md) · [Evidence and limits](RUN_RESULTS.md)
 
@@ -38,7 +38,7 @@ Project identifiers, private paths and internal screenshots are anonymized; SLT 
 
 ## 公开范围
 
-项目编号、公司工程名称、私有路径及相关文件标识采用通用名称，保留 SLT。内部工程和配置截图使用独立占位图，原图不随材料交付。图片及演示文稿的隐藏元数据已经清理。
+正文中的项目编号、公司工程名称、私有路径及相关文件标识采用通用名称，保留 SLT。截图恢复原有建模、配置、执行与结果画面，仅对敏感文字进行不可逆的局部像素遮盖。演示文稿直接嵌入已遮盖图片，不以可移除的覆盖层隐藏原图。[查看工程图集](GALLERY.md)。图片及演示文稿的隐藏元数据已经清理。
 
 原始版图、完整工程数据库、器件模型、私有网络与许可证文件不在本目录。这里的日志为选行节录，省略部分通过注释标出，未补写仿真输出。
 

@@ -7,7 +7,7 @@
 
 This report preserves the anonymized package modeling process, settings and execution statistics. The batch completed 20 LPDDR channel models, 740 nets and 1,480 ports with two workers in 2 h 36 min 17 s, with zero failed channels. It used Mode 0 and did not run HFSS solving.
 
-Section 9 describes the separate 8-case HSPICE example used for workflow validation and relative comparison. Internal project screenshots have been replaced with placeholders, while generic settings and eye plots are retained. The detailed source-language report follows below.
+Section 9 describes the separate 8-case HSPICE example used for workflow validation and relative comparison. Original screenshots are restored with localized permanent pixel masks over sensitive fields; settings and eye plots are retained. The detailed source-language report follows below.
 
 [Case overview](../README.md) · [Progress log excerpt](../logs/pkg-progress.excerpt.log)
 
@@ -16,7 +16,7 @@ Section 9 describes the separate 8-case HSPICE example used for workflow validat
 <details name="readme-language" open>
 <summary><strong>简体中文</strong></summary>
 
-> **公开脱敏版**　用于展示自动化效果与运行统计。工程名称、输入文件标识及本地路径已匿名化，涉及工程身份或内部配置的截图已替换为隐藏占位图。SLT 名称保留。数值、耗时和验收范围沿用原报告。
+> **公开脱敏版**　用于展示自动化效果与运行统计。工程名称、输入文件标识及本地路径已匿名化，原始截图已恢复，仅对项目、公司、路径等敏感信息作局部像素遮盖。SLT 名称保留。数值、耗时和验收范围沿用原报告。
 
 | 项目       | 内容                                                             |
 | -------- | -------------------------------------------------------------- |
@@ -246,7 +246,7 @@ AI 自动化由以下部分组成。工程师通过自然语言与 AI Agent 交�
 
 ## 5. 模型与设置展示
 
-本节涉及工程身份的图片已隐藏，保留求解设置的通用截图。第 9 节保留眼图效果。
+本节恢复原始工程截图，仅局部遮盖敏感标识，保留建模细节与求解设置。第 9 节眼图效果保持原样。
 
 以下原始截图来自本次交付的 AEDT 工程（Ansys Electronics Desktop 2026 R1 / HFSS 3D Layout），以通道 **M0_CHA_CHIP1** 为例；其余 19 个通道的结构和设置相同。图片位于 `images_pkg/`。
 

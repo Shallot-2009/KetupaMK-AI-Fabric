@@ -166,6 +166,13 @@
       "version_scope": "see-document"
     },
     {
+      "path": "docs/engineering-case-studies/GALLERY.md",
+      "title": "工程过程与效果 / Engineering gallery",
+      "role": "case-study",
+      "status": "maintained",
+      "version_scope": "see-document"
+    },
+    {
       "path": "docs/engineering-case-studies/PROMPTS.md",
       "title": "工程任务参考提示词",
       "role": "case-study",
