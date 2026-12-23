@@ -128,8 +128,22 @@ def verify_current_publication(root, require, git, language_sections, checksum_m
                 and a['sha256'] != previous[a['name']]['sha256']
                 and a['github_asset_id'] != previous[a['name']]['github_asset_id'] for a in assets),
             'Cross-platform refresh changed a URL or retained an old package')
-    require(current['assets'] == assets and current['prerelease'] and current['artifact_revision'] == refresh['revision'],
-            'Current 1.0.4 release does not match the seven pinned cross-platform installers')
+    networks = pinned_json(root, 'releases/customer-netnames-104.json', '1006423ea2ba96d48e292b542bddbf8c2f60f4f9f62d926bfcd6efdebf2d08d1')
+    require(networks['repository'] == repository and networks['tag'] == CLOCK_TAG
+            and networks['previous_revision'] == refresh['revision']
+            and networks['revision'] == 'customer-netnames104',
+            'Unexpected customer network maintenance publication identity')
+    published = networks['packages']
+    previous_networks = {a['name']: a for a in assets}
+    require(len(published) == 7 and {a['name'] for a in published} == set(previous_networks)
+            and len({a['github_asset_id'] for a in published}) == 7,
+            'The network update must preserve all seven canonical installer names')
+    require(all(a['download_url'] == previous_networks[a['name']]['download_url']
+                and a['sha256'] != previous_networks[a['name']]['sha256']
+                and a['github_asset_id'] != previous_networks[a['name']]['github_asset_id'] for a in published),
+            'The network update changed an existing URL or retained an old attachment')
+    require(current['assets'] == published and current['prerelease'] and current['artifact_revision'] == networks['revision'],
+            'Current 1.0.4 release does not match the seven pinned network maintenance installers')
     require(all(current_releases[tag]['name'] == permitted_metadata[tag]['name'] for tag in editorial['public_order']),
             'Release titles do not match the catalog presentation')
     observed = {}

@@ -14,8 +14,8 @@
       "label": "1.0.4",
       "state": "current-preview",
       "description": {
-        "en": "Current preview. Windows, standard Ubuntu and EL8 now merge staged copies of worker projects, preventing AEDT from rewriting delivered artifacts. The Windows installer payload was verified; both Ubuntu formats were checked on 24.04 and 22.04 WSL, and the four legacy formats on Rocky Linux 8. Full installed Windows acceptance and new Mode 1 solver/signoff runs are outside this revision's validation.",
-        "zh": "1.0.4 预览维护更新：Windows、Ubuntu 和旧内核版本在合并时均使用工作副本，避免 AEDT 回写已交付的分支工程。已验证安装包及载荷；本修订未进行全平台实装和求解验收。"
+        "en": "1.0.4 preview maintenance update: adds support for PCIe M/P differential pairs and DDR numeric channels with bracketed bit indices while retaining existing naming rules. Improves package BGA/C4 role binding and LPDDR CKE sorting and report mapping.",
+        "zh": "1.0.4 预览维护更新：新增 PCIe M/P 差分对和 DDR 数字通道、方括号位号识别，兼容既有网络命名。支持明确区分封装 BGA 和芯片侧 C4 引脚，修正 LPDDR CKE 排序和报告映射。"
       }
     },
     "openketupamk-v1.0.3": {
