@@ -142,8 +142,21 @@ def verify_current_publication(root, require, git, language_sections, checksum_m
                 and a['sha256'] != previous_networks[a['name']]['sha256']
                 and a['github_asset_id'] != previous_networks[a['name']]['github_asset_id'] for a in published),
             'The network update changed an existing URL or retained an old attachment')
-    require(current['assets'] == published and current['prerelease'] and current['artifact_revision'] == networks['revision'],
-            'Current 1.0.4 release does not match the seven pinned network maintenance installers')
+    ports = pinned_json(root, 'releases/port-names-104.json', '8af781485092d6f6524d51456ae5f2521985168fce3dbcc61250ade692bb14a5')
+    require(ports['repository'] == repository and ports['tag'] == CLOCK_TAG
+            and ports['previous_revision'] == networks['revision'] and ports['revision'] == 'port-names104-final',
+            'Unexpected port naming release')
+    prior_ports = {a['name']: a for a in published}
+    published = ports['packages']
+    require(len(published) == 7 and {a['name'] for a in published} == set(prior_ports)
+            and len({a['github_asset_id'] for a in published}) == 7,
+            'Port naming update must preserve all seven canonical formats')
+    require(all(a['download_url'] == prior_ports[a['name']]['download_url']
+                and a['sha256'] != prior_ports[a['name']]['sha256']
+                and a['github_asset_id'] != prior_ports[a['name']]['github_asset_id'] for a in published),
+            'Port naming maintenance changed a canonical URL or kept the previous installer')
+    require(current['assets'] == published and current['prerelease'] and current['artifact_revision'] == ports['revision'],
+            'Current 1.0.4 release is not bound to the signed port naming installers')
     require(all(current_releases[tag]['name'] == permitted_metadata[tag]['name'] for tag in editorial['public_order']),
             'Release titles do not match the catalog presentation')
     observed = {}

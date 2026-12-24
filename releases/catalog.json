@@ -1,5 +1,18 @@
 {
-  "schema_version": 1,
+  "archives": [
+    {
+      "canonical_tag": "openketupamk-v1.0.2",
+      "original_tag_object": "2cf1fc2e8f50b7d8980286e01bdef9957accc83c",
+      "source_commit": "51b623dae788a8d12e960ead6fe7681a733c6452",
+      "state": "draft-archive",
+      "tag": "openketupamk-kernel-legacy-v1.0.2",
+      "tag_retired": true
+    },
+    {
+      "state": "source-archive",
+      "tag": "legacy-v0.0.3"
+    }
+  ],
   "public_order": [
     "openketupamk-v1.0.4",
     "openketupamk-v1.0.3",
@@ -10,75 +23,62 @@
     "openketupamk-beta"
   ],
   "releases": {
-    "openketupamk-v1.0.4": {
-      "label": "1.0.4",
-      "state": "current-preview",
-      "description": {
-        "en": "1.0.4 preview maintenance update: adds support for PCIe M/P differential pairs and DDR numeric channels with bracketed bit indices while retaining existing naming rules. Improves package BGA/C4 role binding and LPDDR CKE sorting and report mapping.",
-        "zh": "1.0.4 预览维护更新：新增 PCIe M/P 差分对和 DDR 数字通道、方括号位号识别，兼容既有网络命名。支持明确区分封装 BGA 和芯片侧 C4 引脚，修正 LPDDR CKE 排序和报告映射。"
-      }
-    },
-    "openketupamk-v1.0.3": {
-      "label": "1.0.3",
-      "state": "historical-preview",
-      "description": {
-        "en": "Historical preview. CIR workflows, Touchstone and DDR reporting, and optional Skill/Agent/MCP input preparation. Standard and EL8-compatible Linux are separate builds within this release.",
-        "zh": "历史预览版。提供 CIR 工作流、Touchstone 与 DDR 报告，以及可选的 Skill/Agent/MCP 输入准备。同一发行页提供标准 Linux 和 EL8 兼容构建。"
-      }
-    },
-    "openketupamk-v1.0.2": {
-      "label": "1.0.2",
-      "state": "historical-preview",
-      "description": {
-        "en": "Historical preview. One 1.0.2 release contains Windows, standard Linux and four EL8 formats. The former standalone EL8 tag is retired; its original source commit is preserved.",
-        "zh": "历史预览版。1.0.2 统一提供 Windows、标准 Linux 和四种 EL8 格式。原独立 EL8 标签已合并撤下，原源码提交完整保留。"
-      }
-    },
-    "openketupamk-v1.0.1": {
-      "label": "1.0.1",
-      "state": "historical-preview",
-      "description": {
-        "en": "Historical product preview for Windows and standard Linux. Check the version-specific guide and entitlement requirements before use.",
-        "zh": "面向 Windows 与标准 Linux 的历史产品预览版。使用前核对本版本指南及许可要求。"
-      }
-    },
-    "openketupamk-v1.0.0": {
-      "label": "1.0.0",
-      "state": "historical-release",
-      "description": {
-        "en": "Historical product distribution. This is not the separately published Runtime 1.0.0.",
-        "zh": "历史产品发行版，与单独发布的 Runtime 1.0.0 不是同一套安装包。"
-      }
-    },
-    "openketupamk-runtime-v1.0.0": {
-      "label": "Runtime 1.0.0",
-      "state": "historical-runtime",
-      "description": {
-        "en": "Historical standalone Runtime distribution. Use the Runtime-specific guide; product 1.0.0 is a separate release.",
-        "zh": "独立的历史 Runtime 发行。请按 Runtime 专用说明操作，产品 1.0.0 是另一套发行。"
-      }
-    },
     "openketupamk-beta": {
-      "label": "Beta",
-      "state": "historical-beta",
       "description": {
         "en": "Historical Beta environment. Keep its installation and project instructions separate from the numbered product releases.",
         "zh": "历史 Beta 环境，安装和工程用法请按 Beta 专用说明，不与数字版混用。"
-      }
+      },
+      "label": "Beta",
+      "state": "historical-beta"
+    },
+    "openketupamk-runtime-v1.0.0": {
+      "description": {
+        "en": "Historical standalone Runtime distribution. Use the Runtime-specific guide; product 1.0.0 is a separate release.",
+        "zh": "独立的历史 Runtime 发行。请按 Runtime 专用说明操作，产品 1.0.0 是另一套发行。"
+      },
+      "label": "Runtime 1.0.0",
+      "state": "historical-runtime"
+    },
+    "openketupamk-v1.0.0": {
+      "description": {
+        "en": "Historical product distribution. This is not the separately published Runtime 1.0.0.",
+        "zh": "历史产品发行版，与单独发布的 Runtime 1.0.0 不是同一套安装包。"
+      },
+      "label": "1.0.0",
+      "state": "historical-release"
+    },
+    "openketupamk-v1.0.1": {
+      "description": {
+        "en": "Historical product preview for Windows and standard Linux. Check the version-specific guide and entitlement requirements before use.",
+        "zh": "面向 Windows 与标准 Linux 的历史产品预览版。使用前核对本版本指南及许可要求。"
+      },
+      "label": "1.0.1",
+      "state": "historical-preview"
+    },
+    "openketupamk-v1.0.2": {
+      "description": {
+        "en": "Historical preview. One 1.0.2 release contains Windows, standard Linux and four EL8 formats. The former standalone EL8 tag is retired; its original source commit is preserved.",
+        "zh": "历史预览版。1.0.2 统一提供 Windows、标准 Linux 和四种 EL8 格式。原独立 EL8 标签已合并撤下，原源码提交完整保留。"
+      },
+      "label": "1.0.2",
+      "state": "historical-preview"
+    },
+    "openketupamk-v1.0.3": {
+      "description": {
+        "en": "Historical preview. CIR workflows, Touchstone and DDR reporting, and optional Skill/Agent/MCP input preparation. Standard and EL8-compatible Linux are separate builds within this release.",
+        "zh": "历史预览版。提供 CIR 工作流、Touchstone 与 DDR 报告，以及可选的 Skill/Agent/MCP 输入准备。同一发行页提供标准 Linux 和 EL8 兼容构建。"
+      },
+      "label": "1.0.3",
+      "state": "historical-preview"
+    },
+    "openketupamk-v1.0.4": {
+      "description": {
+        "en": "1.0.4 preview maintenance: broader DDR/PCIe chip suffix recognition. Ports use actual Bump, Solderball or PCB reference-designator prefixes; physical names and channels are preserved. Package and source checks are not solver signoff.",
+        "zh": "1.0.4 预览维护更新：支持更多 DDR/PCIe 芯片后缀；端口按实际 Bump、Solderball 或 PCB 位号命名。保留原网络名及通道。已检查安装包和源代码回归，不把这些检查视为真实版图求解或全量实装验收。"
+      },
+      "label": "1.0.4",
+      "state": "current-preview"
     }
   },
-  "archives": [
-    {
-      "tag": "openketupamk-kernel-legacy-v1.0.2",
-      "state": "draft-archive",
-      "canonical_tag": "openketupamk-v1.0.2",
-      "tag_retired": true,
-      "source_commit": "51b623dae788a8d12e960ead6fe7681a733c6452",
-      "original_tag_object": "2cf1fc2e8f50b7d8980286e01bdef9957accc83c"
-    },
-    {
-      "tag": "legacy-v0.0.3",
-      "state": "source-archive"
-    }
-  ]
+  "schema_version": 1
 }
